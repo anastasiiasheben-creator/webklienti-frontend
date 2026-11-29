@@ -584,10 +584,11 @@ Google Search Console a Google Analytics poskytujú informácie, ktoré pomáhaj
   },
   'kolko-stoji-webstranka-na-slovensku': {
     title: 'Koľko stojí webstránka? Cena webu na Slovensku 2026',
-    metaTitle: 'Cena webstránky 2026: Koľko stojí web na Slovensku?',
-    excerpt: 'Cena webstránky na Slovensku začína približne od 200 € a pri zložitejších projektoch rastie na tisíce. Pozrite si reálne cenové kategórie a náklady.',
+    metaTitle: 'Cena webstránky 2026: reálne ceny z 38 cenníkov na Slovensku',
+    excerpt: 'Koľko stojí webstránka na Slovensku? Porovnali sme 38 verejných cenníkov: landing page má medián 299 €, web-vizitka 520 €. Čo je v cene a na čo si dať pozor.',
     date: '30. mája 2026',
     iso: '2026-05-30',
+    modified: '2026-11-29',
     readTime: '9 min čítania',
     content: `Ak hľadáte cenu webstránky, pravdepodobne ste narazili na ponuky od niekoľkých stoviek až po tisíce eur. Koľko stojí web pre firmu, závisí od rozsahu, funkcií, obsahu a skúseností dodávateľa. Pre jednoduchý firemný web je realistická cena približne od 249 €, zatiaľ čo e-shop alebo riešenie na mieru môže stáť výrazne viac.
 
@@ -617,11 +618,24 @@ Internetový obchod, rezervačný systém alebo web s individuálnymi funkciami 
 
 Veľké reklamné a marketingové agentúry účtujú výrazne vyššie sumy aj za bežný firemný web. Časť ceny tu tvorí kvalitná práca, no značná časť ide aj na réžiu agentúry, projektový manažment a marketingové oddelenie, ktoré s reálnou tvorbou webu nemá takmer nič spoločné.
 
-## Prípad z praxe: keď lacnejšia voľba vyšla drahšie
+## Reálne ceny: prieskum 38 cenníkov (november 2026)
 
-Majiteľ malej stavebnej firmy z okolia Žiliny si pred pár rokmi objednal web od agentúry za 350 €. Web vyzeral navonok v poriadku, no bol postavený na preplnenej šablóne, načítaval sa pomaly a na mobile sa zle ovládal. Za dva roky mu z webu neprišiel prakticky žiadny dopyt — všetkých klientov získaval naďalej len z odporúčaní.
+V novembri 2026 sme prešli verejné cenníky slovenských webových štúdií, menších agentúr a freelancerov a zapísali iba ceny, ktoré boli priamo uvedené na ich stránkach. Konštruktory typu „urob si sám" a e-shopy sme nezapočítali.
 
-Keď sme mu web prerobili na mieru s dôrazom na rýchlosť, jasnú štruktúru a mobilné zobrazenie, do troch mesiacov mu web priniesol prvých 8 nových dopytov, ktoré predtým jednoducho nemal odkiaľ získať. Rozdiel nebol v cene webu, ale v tom, že druhý web bol postavený tak, aby skutočne fungoval — nie len aby existoval.
+**Landing page (jedna stránka, 22 ponúk):**
+
+- najnižšia cena: 99 €, najvyššia: 800 €
+- medián (stredná cena): **299 €**
+- štúdiá a agentúry: medián 349 €
+- freelanceri: medián 249 €
+
+**Web-vizitka (3 – 6 podstránok, 16 ponúk):**
+
+- najnižšia cena: 290 €, najvyššia: 1 000 €
+- medián: **520 €**
+- polovica ponúk je medzi 350 € a 599 €
+
+Čo z toho vyplýva: ak vám niekto za jednoduchú vizitku ponúka 1 500 € a viac, opýtajte sa, čo presne je navyše. A ak je ponuka pod 150 €, overte si, či nejde len o šablónu bez úprav. Pozor aj na to, že ponuky obsahujú rôzne veci — niektoré už doménu, hosting alebo texty, iné nie.
 
 ## Prečo lacný web môže byť v konečnom dôsledku najdrahší
 
@@ -639,7 +653,12 @@ Vysoká cena sama osebe negarantuje kvalitu ani výsledky. Kľúčové je pýta�
 
 ## Čo v roku 2026 dostanete za rozumnú cenu
 
-Vďaka moderným nástrojom a efektívnejším pracovným postupom dnes vzniká kvalitný web rýchlejšie a za nižšiu cenu než pred pár rokmi — bez toho, aby to znamenalo kompromis v kvalite. U nás vychádza profesionálny firemný web od **249 €**, hotový do 3 pracovných dní, s mobilnou verziou, základnou SEO optimalizáciou a bez skrytých mesačných poplatkov.
+Vďaka moderným nástrojom a efektívnejším pracovným postupom dnes vzniká kvalitný web rýchlejšie a za nižšiu cenu než pred pár rokmi — bez toho, aby to znamenalo kompromis v kvalite. ## Koľko stojí web u nás
+
+- **Web-vizitka (landing page) — od 249 €:** jedna prehľadná stránka, mobilná verzia, kontaktný formulár, prepojenie na telefón, e-mail, WhatsApp a mapu, základné SEO, cookies lišta a nastavenie Google Business profilu. Odovzdanie od 3 pracovných dní.
+- **Biznis web na dopyty — od 499 €:** všetko z vizitky a k tomu až 5 podstránok (služby, o nás, referencie…), galéria projektov, SEO podľa toho, čo vaši zákazníci hľadajú na Google, a meranie, koľko ľudí vám z webu zavolalo alebo napísalo. Odovzdanie do 5 pracovných dní.
+
+Bez skrytých mesačných poplatkov za web — doménu a hosting platíte zvlášť a pomôžeme vám ich nastaviť. Obe ceny sú pod mediánom trhu z prieskumu vyššie. Pozrite si [cenník a balíky](/#pricing) alebo nám rovno [napíšte](/#contact).
 
 Ak zvažujete práve túto cenovú kategóriu, prečítajte si aj podrobnejší rozbor v článku [web za 249 € – je to dobrá voľba?](/blog/web-za-149-eur), kde rozoberáme, pre koho je toto riešenie ideálne a kedy sa oplatí investovať viac.
 
@@ -653,7 +672,7 @@ Bežná chyba je rozhodovať sa o webe výlučne podľa najnižšej ponuky bez t
 
 ## Ako sa cena webu vyvíjala za posledné roky
 
-Ešte pred pár rokmi bol web na mieru pre malú firmu často nedostupný luxus – dodávatelia účtovali stovky hodín ručnej práce na dizajn aj programovanie, čo sa premietalo do cien niekoľko tisíc eur aj za jednoduchú prezentáciu. Vďaka efektívnejším nástrojom, automatizácii opakujúcich sa úloh a skúsenostiam nazbieraným pri stovkách podobných projektov sa dnes dá rovnaká kvalita dosiahnuť za zlomok pôvodného času – a teda aj za zlomok pôvodnej ceny. To je hlavný dôvod, prečo dnešný trh ponúka kvalitné weby už od 249 €, bez toho, aby to znamenalo ústupok v rýchlosti či dizajne.
+Ešte pred pár rokmi bol web na mieru pre malú firmu často nedostupný luxus – dodávatelia účtovali stovky hodín ručnej práce na dizajn aj programovanie, čo sa premietalo do cien niekoľko tisíc eur aj za jednoduchú prezentáciu. Vďaka efektívnejším nástrojom, automatizácii opakujúcich sa úloh a skúsenostiam z mnohých podobných projektov v odvetví sa dnes dá rovnaká kvalita dosiahnuť za zlomok pôvodného času – a teda aj za zlomok pôvodnej ceny. To je hlavný dôvod, prečo dnešný trh ponúka kvalitné weby už od 249 €, bez toho, aby to znamenalo ústupok v rýchlosti či dizajne.
 
 ## Prečo sa oplatí porovnávať ponuky podľa obsahu, nie len podľa čísla
 
@@ -2218,7 +2237,7 @@ export default function BlogPost() {
     description: post.excerpt,
     image: `https://www.webklienti.com/og/blog/${slug}.jpg`,
     datePublished: post.iso,
-    dateModified: post.iso,
+    dateModified: post.modified || post.iso,
     inLanguage: 'sk-SK',
     url: `https://www.webklienti.com/blog/${slug}`,
     wordCount: post.content.split(/\s+/).length,
@@ -2340,6 +2359,7 @@ export default function BlogPost() {
       <article style={{ maxWidth: 720, margin: '0 auto', padding: '64px 40px' }}>
         <div style={{ display: 'flex', gap: 16, marginBottom: 20, fontSize: 13, color: C.textSub }}>
           <span>{post.date}</span>
+          {post.modified && <><span>·</span><span>Aktualizované {post.modified.split('-').reverse().map(Number).join('. ')}</span></>}
           <span>·</span>
           <span>{post.readTime}</span>
         </div>
