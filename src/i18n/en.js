@@ -6,7 +6,6 @@ const en = {
     "Contact"
   ],
   "navCta": "Get Free Design",
-  "heroBadge": "🔥 Limited Offer — 50% off until the end of the month",
   "heroTitle": "We build websites designed to bring in new customers",
   "heroSub": "Modern design + SEO so customers find you on Google.\nLive from 3 business days.",
   "heroBenefits": [

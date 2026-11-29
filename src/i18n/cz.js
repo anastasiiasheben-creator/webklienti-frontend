@@ -6,7 +6,6 @@ const cz = {
     "Kontakt"
   ],
   "navCta": "Získat návrh zdarma",
-  "heroBadge": "🔥 Akce — 50% sleva pouze do konce měsíce",
   "heroTitle": "Děláme weby navržené pro získávání nových zákazníků",
   "heroSub": "Moderní design + SEO, aby vás zákazníci našli na Googlu.\nHotovo už od 3 dnů.",
   "heroBenefits": [

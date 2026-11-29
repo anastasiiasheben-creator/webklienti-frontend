@@ -129,13 +129,6 @@ export default function Web149() {
         }
       `}</style>
 
-      {/* URGENCY BAR */}
-      <div style={{ background: C.blue, padding: '10px 24px', textAlign: 'center' }}>
-        <span style={{ fontSize: 13, fontWeight: 600, color: '#fff', letterSpacing: 0.2 }}>
-          🔥 Akcia — 50% zľava na spustenie projektu · Prijímame len 2 nové projekty týždenne
-        </span>
-      </div>
-
       {/* NAV */}
       <nav style={{ background: 'rgba(255,255,255,0.97)', backdropFilter: 'blur(8px)', borderBottom: `1px solid ${C.border}`, padding: '0 24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: 64, position: 'sticky', top: 0, zIndex: 100, gap: 12 }}>
         <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: 10, textDecoration: 'none', flexShrink: 0 }}>

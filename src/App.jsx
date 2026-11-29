@@ -215,13 +215,6 @@ function HomePage() {
         .nav-phone:hover { color: #2563EB; }
       `}</style>
 
-      {/* Urgency bar — plný solidný pás, nie pill */}
-      <div style={{ background: C.blue, padding: '12px 24px', textAlign: 'center' }}>
-        <span style={{ fontSize: 'clamp(15px, 2vw, 18px)', fontWeight: 700, color: '#fff', letterSpacing: 0.2 }}>
-          {t.heroBadge}
-        </span>
-      </div>
-
       {/* NAV */}
       <nav style={{ position: 'sticky', top: 0, zIndex: 100, background: 'rgba(255,255,255,0.97)', backdropFilter: 'blur(8px)', borderBottom: `1px solid ${C.border}`, padding: '0 24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: 64, boxShadow: navScrolled ? '0 4px 20px rgba(0,0,0,0.08)' : 'none', transition: 'box-shadow .2s', gap: 12 }}>
         <Link to="/" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} style={{ display: 'flex', alignItems: 'center', gap: 10, textDecoration: 'none' }}>
