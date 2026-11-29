@@ -18,6 +18,7 @@ import CaseStudySection from './components/home/CaseStudySection';
 import PricingSection from './components/home/PricingSection';
 import { RiskSection, FAQSection, FinalCtaSection } from './components/home/MiscSections';
 import ContactSection from './components/home/ContactSection';
+import AboutSection from './components/home/AboutSection';
 
 const Blog = lazy(() => import('./pages/Blog'));
 const Privacy = lazy(() => import('./pages/Privacy'));
@@ -186,6 +187,7 @@ function HomePage() {
           .problem-grid { grid-template-columns: 1fr !important; }
           .montwell-grid { grid-template-columns: 1fr !important; }
           .montwell-facts { grid-template-columns: 1fr 1fr !important; }
+          .about-grid { grid-template-columns: 1fr !important; gap: 24px !important; text-align: center; }
           .sticky-cta { display: flex !important; }
           .footer-links { flex-direction: column !important; gap: 8px !important; }          
           .trust-bullets { justify-content: flex-start !important; }
@@ -275,6 +277,7 @@ function HomePage() {
         <SolutionSection t={t} lang={lang} onCta={() => scrollTo('contact')} />
         <PricingSection t={t} onSelectPackage={handleSelectPackage} />
         <RiskSection t={t} />
+        <AboutSection lang={lang} />
         <FAQSection t={t} openFaq={openFaq} setOpenFaq={setOpenFaq} />
         {/* OPRAVA 2: pridané id="final-cta" pre IntersectionObserver */}
         <div id="final-cta">
