@@ -15,7 +15,7 @@ const C = {
 };
 
 export default function Web149() {
-  const [form, setForm] = useState({ name: '', email: '', phone: '', website: '', message: '', consent: false, package: 'Landing page — 149 €' });
+  const [form, setForm] = useState({ name: '', email: '', phone: '', website: '', message: '', consent: false, package: 'Landing page — 249 €' });
   const [formStatus, setFormStatus] = useState('idle');
   const [consentError, setConsentError] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
@@ -56,7 +56,7 @@ export default function Web149() {
         setFormStatus('success');
         window.dataLayer = window.dataLayer || [];
         window.dataLayer.push({ event: 'form_submit_success' });
-        setForm({ name: '', email: '', phone: '', website: '', message: '', consent: false, package: 'Landing page — 149 €' });
+        setForm({ name: '', email: '', phone: '', website: '', message: '', consent: false, package: 'Landing page — 249 €' });
       } else { setFormStatus('error'); }
     } catch { setFormStatus('error'); }
   };
@@ -76,19 +76,19 @@ export default function Web149() {
     <div style={{ fontFamily: "'Inter', -apple-system, sans-serif", background: C.white, color: C.text, minHeight: '100vh' }}>
 
       <Helmet>
-        <title>Landing page za 149 € – Webstránka od 3 dní | WebKlienti</title>
-        <meta name="description" content="Landing page od 149 €. Dizajn navrhnutý na získavanie zákazníkov, mobilná verzia, SEO základy a kontaktný formulár. Dodanie od 3 dní." />
-        <link rel="canonical" href="https://www.webklienti.com/web-149" />
-        <link rel="alternate" hreflang="sk" href="https://www.webklienti.com/web-149" />
-        <link rel="alternate" hreflang="x-default" href="https://www.webklienti.com/web-149" />
+        <title>Landing page za 249 € – Webstránka od 3 dní | WebKlienti</title>
+        <meta name="description" content="Landing page od 249 €. Dizajn navrhnutý na získavanie zákazníkov, mobilná verzia, SEO základy a kontaktný formulár. Dodanie od 3 dní." />
+        <link rel="canonical" href="https://www.webklienti.com/web-249" />
+        <link rel="alternate" hreflang="sk" href="https://www.webklienti.com/web-249" />
+        <link rel="alternate" hreflang="x-default" href="https://www.webklienti.com/web-249" />
         <meta property="og:type" content="website" />
-        <meta property="og:url" content="https://www.webklienti.com/web-149" />
-        <meta property="og:title" content="Landing page za 149 € – Webstránka od 3 dní" />
-        <meta property="og:description" content="Landing page od 149 €. Mobilná verzia, SEO, kontaktný formulár. Bez mesačných poplatkov. Dodanie od 3 dní." />
+        <meta property="og:url" content="https://www.webklienti.com/web-249" />
+        <meta property="og:title" content="Landing page za 249 € – Webstránka od 3 dní" />
+        <meta property="og:description" content="Landing page od 249 €. Mobilná verzia, SEO, kontaktný formulár. Bez mesačných poplatkov. Dodanie od 3 dní." />
         <meta property="og:image" content="https://www.webklienti.com/og-image.jpg" />
         <meta property="og:locale" content="sk_SK" />
         <meta name="twitter:card" content="summary_large_image" />
-        <script type="application/ld+json">{`{"@context":"https://schema.org","@type":"Product","name":"Landing page za 149 €","description":"Profesionálna landing page pre malé firmy. Mobilná verzia, SEO základy, kontaktný formulár, Google Maps. Dodanie od 3 dní.","image":"https://www.webklienti.com/og-image.jpg","brand":{"@type":"Brand","name":"WebKlienti"},"url":"https://www.webklienti.com/web-149","offers":{"@type":"Offer","price":"149","priceCurrency":"EUR","availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"WebKlienti","url":"https://www.webklienti.com"},"shippingDetails":{"@type":"OfferShippingDetails","shippingRate":{"@type":"MonetaryAmount","value":"0","currency":"EUR"},"shippingDestination":{"@type":"DefinedRegion","addressCountry":"SK"},"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":3,"maxValue":3,"unitCode":"DAY"}}},"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","returnPolicyCategory":"https://schema.org/MerchantReturnNotPermitted","applicableCountry":"SK"}},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"1","bestRating":"5","worstRating":"1"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Matus K."},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"Super služby! Som veľmi spokojný."}]}`}</script>
+        <script type="application/ld+json">{`{"@context":"https://schema.org","@type":"Product","name":"Landing page za 249 €","description":"Profesionálna landing page pre malé firmy. Mobilná verzia, SEO základy, kontaktný formulár, Google Maps. Dodanie od 3 dní.","image":"https://www.webklienti.com/og-image.jpg","brand":{"@type":"Brand","name":"WebKlienti"},"url":"https://www.webklienti.com/web-249","offers":{"@type":"Offer","price":"249","priceCurrency":"EUR","availability":"https://schema.org/InStock","seller":{"@type":"Organization","name":"WebKlienti","url":"https://www.webklienti.com"},"shippingDetails":{"@type":"OfferShippingDetails","shippingRate":{"@type":"MonetaryAmount","value":"0","currency":"EUR"},"shippingDestination":{"@type":"DefinedRegion","addressCountry":"SK"},"deliveryTime":{"@type":"ShippingDeliveryTime","handlingTime":{"@type":"QuantitativeValue","minValue":0,"maxValue":0,"unitCode":"DAY"},"transitTime":{"@type":"QuantitativeValue","minValue":3,"maxValue":3,"unitCode":"DAY"}}},"hasMerchantReturnPolicy":{"@type":"MerchantReturnPolicy","returnPolicyCategory":"https://schema.org/MerchantReturnNotPermitted","applicableCountry":"SK"}},"aggregateRating":{"@type":"AggregateRating","ratingValue":"5","reviewCount":"1","bestRating":"5","worstRating":"1"},"review":[{"@type":"Review","author":{"@type":"Person","name":"Matus K."},"reviewRating":{"@type":"Rating","ratingValue":"5","bestRating":"5"},"reviewBody":"Super služby! Som veľmi spokojný."}]}`}</script>
       </Helmet>
 
       <style>{`
@@ -170,7 +170,7 @@ export default function Web149() {
           </h1>
           <p style={{ fontSize: 17, color: C.textSub, lineHeight: 1.65, marginBottom: 28, maxWidth: 580, margin: '0 auto 28px' }}>
             Moderný dizajn navrhnutý na získavanie dopytov + silné SEO + kontaktný formulár a mapy — všetko v cene.<br />
-            <strong style={{ color: C.text }}>Hotovo už od 3 dní za 149 €.</strong>
+            <strong style={{ color: C.text }}>Hotovo už od 3 dní za 249 €.</strong>
           </p>
           <div className="benefit-list" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px 16px', maxWidth: 560, margin: '0 auto 28px', textAlign: 'left' }}>
             {[
@@ -198,7 +198,7 @@ export default function Web149() {
       <div id="cena" style={{ background: C.bg, padding: '64px 24px', borderBottom: `1px solid ${C.border}` }}>
         <div style={{ maxWidth: 900, margin: '0 auto' }}>
           <p className="section-label" style={{ textAlign: 'center' }}>Transparentné ceny</p>
-          <h2 style={{ fontSize: 'clamp(22px, 3vw, 36px)', fontWeight: 800, letterSpacing: -1, textAlign: 'center', marginBottom: 8 }}>Čo získate za 149 €</h2>
+          <h2 style={{ fontSize: 'clamp(22px, 3vw, 36px)', fontWeight: 800, letterSpacing: -1, textAlign: 'center', marginBottom: 8 }}>Čo získate za 249 €</h2>
           <p style={{ textAlign: 'center', color: C.textSub, fontSize: 15, marginBottom: 36 }}>Kompletné riešenie. Žiadne skryté poplatky. Nič navyše nepotrebujete.</p>
           <div className="what-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 12, marginBottom: 32 }}>
             {[
@@ -222,8 +222,7 @@ export default function Web149() {
             <div>
               <p style={{ fontSize: 13, fontWeight: 600, color: C.blue, textTransform: 'uppercase', letterSpacing: 1, marginBottom: 6 }}>Jednorazová cena · Žiadne mesačné poplatky</p>
               <div style={{ display: 'flex', alignItems: 'baseline', gap: 10 }}>
-                <span style={{ fontSize: 48, fontWeight: 800, color: C.text, letterSpacing: -2 }}>149 €</span>
-                <span style={{ fontSize: 16, color: C.textSub, textDecoration: 'line-through' }}>bežne 299 €</span>
+                <span style={{ fontSize: 48, fontWeight: 800, color: C.text, letterSpacing: -2 }}>249 €</span>
               </div>
               <p style={{ fontSize: 14, color: C.textSub, marginTop: 4 }}>Kompletné odovzdanie od 3 pracovných dní</p>
             </div>
@@ -487,7 +486,7 @@ export default function Web149() {
         transition: 'opacity .2s, visibility .2s'
       }}>
         <button onClick={scrollToForm} className="btn-primary" style={{ width: '100%', fontSize: 15, height: 50 }}>
-          Chcem landing page od 149 € →
+          Chcem landing page od 249 € →
         </button>
       </div>
 

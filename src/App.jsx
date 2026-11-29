@@ -105,7 +105,7 @@ function HomePage() {
     setMenuOpen(false);
   };
 
-  const acceptCookies = () => { localStorage.setItem('wk_cookie', '1'); setCookieVisible(false); };
+  const acceptCookies = () => { localStorage.setItem('wk_cookie', '1'); setCookieVisible(false); window.wkLoadGTM?.(); };
   const declineCookies = () => { localStorage.setItem('wk_cookie', '0'); setCookieVisible(false); };
 
   const handleSubmit = async () => {
@@ -371,8 +371,9 @@ export default function App() {
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogPost />} />
           <Route path="/privacy" element={<Privacy />} />
-          <Route path="/web-149" element={<Web149 />} />
-          <Route path="/web-299" element={<Navigate to="/web-149" replace />} />
+          <Route path="/web-249" element={<Web149 />} />
+          <Route path="/web-149" element={<Navigate to="/web-249" replace />} />
+          <Route path="/web-299" element={<Navigate to="/web-249" replace />} />
         </Routes>
       </Suspense>
     </>

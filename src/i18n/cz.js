@@ -65,8 +65,7 @@ const cz = {
       "tag": "Starter",
       "badge": null,
       "name": "Webová vizitka",
-      "price": "3 725 Kč",
-      "old": "běžně 15 000 Kč",
+      "price": "6 225 Kč",
       "forWhom": "Ideální pro živnostníky, řemeslníky a lokální služby",
       "features": [
         "Prodejní design na jedné přehledné straně",
@@ -86,7 +85,6 @@ const cz = {
       "badge": "Nejpopulárnější",
       "name": "Byznys web na poptávky",
       "price": "12 500 Kč",
-      "old": "běžně 25 000 Kč",
       "forWhom": "Nejlepší poměr cena/výsledek pro stabilní firmy na trhu",
       "features": [
         "Vše z balíčku Starter +",
@@ -104,7 +102,6 @@ const cz = {
       "badge": "Prodejní stroj",
       "name": "Kompletní E-shop",
       "price": "25 000 Kč",
-      "old": "standardně 50 000 Kč",
       "forWhom": "Pro ambiciózní projekty připravené prodávat produkty online",
       "features": [
         "Vše z balíčku Byznys +",
@@ -132,7 +129,7 @@ const cz = {
   "finalCtaTitle": "Chcete web, který bude pro vaši firmu reálně vydělávat?",
   "finalCtaSub": "Nečekejte, až vás konkurence předběhne úplně. Vyplňte formulář a zítra máte na stole řešení.",
   "finalCtaBtn": "Získat nezávazný návrh řešení →",
-  "stickyCtaBtn": "Chci nový web od 3 725 Kč →",
+  "stickyCtaBtn": "Chci nový web od 6 225 Kč →",
   "formLabel": "Rychlá poptávka",
   "formTitle": "Získejte profesionální návrh webu do 24 hodin zdarma",
   "formSub": "Napište nám základní detaily. Návrh je nezávazný — pokud se vám nebude líbit, nic neplatíte.",
@@ -159,17 +156,17 @@ const cz = {
   "packageLabel": "Zvolený balíček *",
   "packagePlaceholder": "— Vyberte si startovací pozici —",
   "packages": [
-    "Landing page — 3 725 Kč",
+    "Landing page — 6 225 Kč",
     "Byznys web na poptávky — 12 500 Kč",
     "Kompletní E-shop — 25 000 Kč"
   ],
   "intentNote": "Vyberte si balíček, který nejlépe odpovídá vašim aktuálním cílům.",
   "intentCards": [
     {
-      "value": "Landing page — 3 725 Kč",
+      "value": "Landing page — 6 225 Kč",
       "intent": "Chci jen moderní vizitku",
       "sub": "Potřebuji reprezentativní a rychlou stránku, aby mě klienti našli na internetu.",
-      "price": "3 725 Kč",
+      "price": "6 225 Kč",
       "badge": null
     },
     {
@@ -242,7 +239,7 @@ const cz = {
   "privacyTitle": "Zpracování osobních údajů",
   "privacyContent": "Provozovatel: WebKlienti, info@webklienti.com, +421 907 890 600\n\nJaké údaje sbíráme:\n• Jméno, příjmení, e-mail, telefonní číslo — výhradně při dobrovolném odeslání poptávkového formuláře.\n\nNa co je používáme:\nPříprava bezplatného návrhu, zpracování cenové nabídky, komunikace se zákazníkem a plnění smluvních závazků.\n\nDoba uchovávání:\nPo dobu trvání komunikace nebo smluvního vztahu a následně po dobu vyžadovanou platnými zákony.\n\nVaše práva:\nMáte plné právo na přístup ke svým údajům, jejich opravu, vymazání (právo na zapomnění) nebo omezení zpracování. Jakékoli žádosti posílejte na info@webklienti.com.\n\nAnalytika:\nPoužíváme anonymizovaný nástroj Google Analytics pro optimalizaci chodu webu a měření úspěšnosti reklamních kampaní.\n\nPlatné od: 1.1.2025",
   "statNote": "Každý projekt stavíme od první linie kódu pro maximální výkon a rychlost. Žádné pomalé, kupované šablony.",
-  "seoTitle": "Tvorba webových stránek pro malé firmy od 3 725 Kč | WebKlienti",
+  "seoTitle": "Tvorba webových stránek pro malé firmy od 6 225 Kč | WebKlienti",
   "seoDescription": "Vytvoříme vám web, díky kterému vás zákazníci najdou na Googlu. Hotovo už od 3 dnů, návrh do 24 hodin zdarma.",
   "seoUrl": "https://www.webklienti.com",
   "heroTag": "Výkonnostní webdesign pro malé a střední firmy",

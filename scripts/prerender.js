@@ -105,13 +105,19 @@ pages.push({
   ),
 });
 
-for (const [route, file] of [['/web-149', 'src/pages/Web149.jsx'], ['/privacy', 'src/pages/Privacy.jsx']]) {
+for (const [route, file] of [['/web-249', 'src/pages/Web149.jsx'], ['/privacy', 'src/pages/Privacy.jsx']]) {
   const meta = helmetMeta(file);
   pages.push({
     route,
     ...meta,
     body: shell(`<h1>${esc(meta.title.replace(/\s*\|\s*WebKlienti$/, ''))}</h1><p>${esc(meta.description)}</p>`),
   });
+}
+
+// staré adresy landing page presmerujú na /web-249
+{
+  const landing = pages.find((pg) => pg.route === '/web-249');
+  for (const from of ['/web-149', '/web-299']) pages.push({ ...landing, route: from, canonicalRoute: '/web-249', redirect: true });
 }
 
 for (const p of posts) {

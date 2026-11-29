@@ -24,7 +24,7 @@
     <link rel="preload" href="/logo.webp" as="image" type="image/webp" />
 
     <!-- ═══ SEO: ZÁKLADNÉ ═══ -->
-    <title>Tvorba webstránok pre malé firmy od 149 € | WebKlienti</title>
+    <title>Tvorba webstránok pre malé firmy od 249 € | WebKlienti</title>
     <meta name="description" content="Vytvoríme vám web, vďaka ktorému vás zákazníci nájdu na Google. Hotovo už od 3 dní, návrh do 24 hodín zdarma." />
     <meta name="keywords" content="tvorba webstránok, webstránka pre firmu, lacný web, web pre živnostníka, SEO web, webstránka Slovensko, tvorba webu Česko, webklienti" />
     <meta name="author" content="Web Klienti" />
@@ -39,12 +39,12 @@
     <!-- ═══ SEO: OPEN GRAPH ═══ -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://www.webklienti.com/" />
-    <meta property="og:title" content="Tvorba webstránok pre malé firmy od 149 €" />
+    <meta property="og:title" content="Tvorba webstránok pre malé firmy od 249 €" />
     <meta property="og:description" content="Vytvoríme vám web, vďaka ktorému vás zákazníci nájdu na Google. Hotovo už od 3 dní, návrh do 24 hodín zdarma." />
     <meta property="og:image" content="https://www.webklienti.com/og-image.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="WebKlienti – Profesionálne webstránky od 149 €" />
+    <meta property="og:image:alt" content="WebKlienti – Profesionálne webstránky od 249 €" />
     <meta property="og:locale" content="sk_SK" />
     <meta property="og:locale:alternate" content="cs_CZ" />
     <meta property="og:locale:alternate" content="en_US" />
@@ -53,7 +53,7 @@
     <!-- ═══ SEO: TWITTER CARD ═══ -->
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:site" content="@webklienti" />
-    <meta name="twitter:title" content="Tvorba webstránok pre malé firmy od 149 €" />
+    <meta name="twitter:title" content="Tvorba webstránok pre malé firmy od 249 €" />
     <meta name="twitter:description" content="Vytvoríme vám web, vďaka ktorému vás zákazníci nájdu na Google. Hotovo už od 3 dní, návrh do 24 hodín zdarma." />
     <meta name="twitter:image" content="https://www.webklienti.com/og-image.jpg" />
 
@@ -67,7 +67,7 @@
       "@context": "https://schema.org",
       "@type": "ProfessionalService",
       "name": "WebKlienti",
-      "description": "Tvorba webstránok pre malé firmy od 149 €. Zákazníci vás nájdu na Google. Hotovo už od 3 dní.",
+      "description": "Tvorba webstránok pre malé firmy od 249 €. Zákazníci vás nájdu na Google. Hotovo už od 3 dní.",
       "url": "https://www.webklienti.com",
       "logo": "https://www.webklienti.com/logo.webp",
       "image": "https://www.webklienti.com/og-image.jpg",
@@ -99,7 +99,7 @@
         "@type": "OfferCatalog",
         "name": "Tvorba webstránok",
         "itemListElement": [
-          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "One-page web" }, "price": "149", "priceCurrency": "EUR" },
+          { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "One-page web" }, "price": "249", "priceCurrency": "EUR" },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Prezentačný web" }, "price": "499", "priceCurrency": "EUR" },
           { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Internetový obchod" }, "price": "999", "priceCurrency": "EUR" }
         ]
@@ -118,7 +118,7 @@
           "name": "Koľko stojí tvorba webstránky?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Základná one-page webstránka stojí 149 €. Cena zahŕňa dizajn na mieru, mobilnú verziu, SEO základy, kontaktný formulár a Google Maps. Bez mesačných poplatkov."
+            "text": "Základná one-page webstránka stojí 249 €. Cena zahŕňa dizajn na mieru, mobilnú verziu, SEO základy, kontaktný formulár a Google Maps. Bez mesačných poplatkov."
           }
         },
         {
@@ -142,7 +142,7 @@
           "name": "Sú v cene zahrnuté mesačné poplatky za hosting?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Cena 149 € je jednorazová za tvorbu webu. Hosting a doména sa platia samostatne, ale pomôžeme vám s ich nastavením."
+            "text": "Cena 249 € je jednorazová za tvorbu webu. Hosting a doména sa platia samostatne, ale pomôžeme vám s ich nastavením."
           }
         }
       ]
@@ -178,27 +178,30 @@
             f.parentNode.insertBefore(j, f);
           })(window, document, 'script', 'dataLayer', 'GTM-N39N3BP9');
         }
-        var events = ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'];
-        function trigger() {
-          loadGTM();
-          events.forEach(function (e) { window.removeEventListener(e, trigger, { passive: true }); });
+        // GDPR: GTM (analytika, reklama) sa načíta iba po súhlase s cookies (wk_cookie = '1').
+        window.wkLoadGTM = loadGTM;
+        var consent = null;
+        try { consent = localStorage.getItem('wk_cookie'); } catch (e) {}
+        if (consent === '1') {
+          var events = ['scroll', 'mousemove', 'touchstart', 'keydown', 'click'];
+          var trigger = function () {
+            loadGTM();
+            events.forEach(function (e) { window.removeEventListener(e, trigger, { passive: true }); });
+          };
+          events.forEach(function (e) { window.addEventListener(e, trigger, { passive: true }); });
+          window.addEventListener('load', function () { setTimeout(loadGTM, 3500); });
         }
-        events.forEach(function (e) { window.addEventListener(e, trigger, { passive: true }); });
-        // poistka: ak používateľ neurobí nič, načítaj po 3.5s
-        window.addEventListener('load', function () { setTimeout(loadGTM, 3500); });
       })();
     </script>
 
   </head>
   <body>
-    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-N39N3BP9"
-    height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <noscript>Pre zobrazenie tejto stránky je potrebný JavaScript.</noscript>
     <!-- Obsah pre vyhľadávače, ktoré nespúšťajú JavaScript (napr. Bing). React ho po načítaní nahradí. -->
     <div id="root">
       <div class="prerender" style="font-family:Inter,-apple-system,sans-serif;max-width:720px;margin:0 auto;padding:96px 16px;color:#0f172a">
         <h1 style="font-size:36px;line-height:1.2;margin:0 0 16px">Robíme weby navrhnuté na získavanie nových zákazníkov</h1>
-        <p style="font-size:18px;color:#475569;line-height:1.6;margin:0 0 24px">WebKlienti – tvorba webstránok pre živnostníkov a malé firmy na Slovensku od 149 €. Moderný dizajn, web, ktorý funguje na mobile, a SEO, aby vás zákazníci našli na Google. Hotovo už od 3 dní.</p>
+        <p style="font-size:18px;color:#475569;line-height:1.6;margin:0 0 24px">WebKlienti – tvorba webstránok pre živnostníkov a malé firmy na Slovensku od 249 €. Moderný dizajn, web, ktorý funguje na mobile, a SEO, aby vás zákazníci našli na Google. Hotovo už od 3 dní.</p>
         <p style="margin:0"><a href="/blog" style="color:#2563eb">Blog</a> · <a href="/#contact" style="color:#2563eb">Kontakt</a></p>
       </div>
     </div>

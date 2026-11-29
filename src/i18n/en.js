@@ -65,8 +65,7 @@ const en = {
       "tag": "Starter",
       "badge": null,
       "name": "Business Card Website",
-      "price": "149 €",
-      "old": "regularly 299 €",
+      "price": "249 €",
       "forWhom": "Perfect for freelancers, local services, and tradesmen",
       "features": [
         "High-conversion layout on one high-impact page",
@@ -86,7 +85,6 @@ const en = {
       "badge": "Most Popular",
       "name": "Business Website",
       "price": "499 €",
-      "old": "regularly 999 €",
       "forWhom": "Best value for established companies looking to dominate local markets",
       "features": [
         "Everything in the Starter package +",
@@ -104,7 +102,6 @@ const en = {
       "badge": "Sales Machine",
       "name": "Full E-Commerce Store",
       "price": "999 €",
-      "old": "regularly 1,999 €",
       "forWhom": "For ambitious brands ready to sell products and scale revenue online",
       "features": [
         "Everything in the Business package +",
@@ -132,7 +129,7 @@ const en = {
   "finalCtaTitle": "Ready to own a website that works as hard as you do?",
   "finalCtaSub": "Don't let your competitors capture all the market traffic. Fill out the form and get your concept tomorrow.",
   "finalCtaBtn": "Get My Free Strategy & Draft →",
-  "stickyCtaBtn": "Get a Business Card Website from 149 € →",
+  "stickyCtaBtn": "Get a Business Card Website from 249 € →",
   "formLabel": "Quick Inquiry",
   "formTitle": "Get a professional website concept within 24 hours free",
   "formSub": "Share a few basic details. The draft is entirely non-binding — if it's not a perfect fit, you owe nothing.",
@@ -159,17 +156,17 @@ const en = {
   "packageLabel": "Selected Package *",
   "packagePlaceholder": "— Choose your starting position —",
   "packages": [
-    "Landing Page — 149 €",
+    "Landing Page — 249 €",
     "Business Lead Generator — 499 €",
     "Full E-Commerce Store — 999 €"
   ],
   "intentNote": "Choose the package that best fits your current goals.",
   "intentCards": [
     {
-      "value": "Landing Page — 149 €",
+      "value": "Landing Page — 249 €",
       "intent": "I want a clean, modern digital card",
       "sub": "I need a highly professional and fast online presence so local clients can verify my business.",
-      "price": "149 €",
+      "price": "249 €",
       "badge": null
     },
     {
@@ -242,7 +239,7 @@ const en = {
   "privacyTitle": "Personal Data Processing",
   "privacyContent": "Operator: WebKlienti, info@webklienti.com, +421 907 890 600\n\nWhat data we collect:\n• First name, last name, email address, phone number — exclusively via voluntary submission of the inquiry form.\n\nPurpose of processing:\nPreparation of the free design concept, calculating custom quotes, client communication, and fulfilling contract obligations.\n\nData retention:\nFor the duration of the communication or contractual agreement, and subsequently for the period required by applicable legal frameworks.\n\nYour rights:\nYou hold full rights to access your data, request corrections, demand complete erasure (the right to be forgotten), or restrict processing. Send all compliance requests to info@webklienti.com.\n\nAnalytics:\nWe deploy anonymized Google Analytics properties to monitor system health and evaluate ad campaign performance.\n\nEffective date: January 1, 2025",
   "statNote": "Every project is architected from line one of code for maximum core web vitals and speed. Zero slow, bloated marketplace themes.",
-  "seoTitle": "Websites for Small Businesses from 149 € | WebKlienti",
+  "seoTitle": "Websites for Small Businesses from 249 € | WebKlienti",
   "seoDescription": "We build websites that help customers find you on Google. Live from 3 business days, free draft within 24 hours.",
   "seoUrl": "https://www.webklienti.com",
   "heroTag": "Performance Web Design for Small and Medium Enterprises",

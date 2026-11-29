@@ -1252,7 +1252,7 @@ Na začiatok áno. Jedna dobre spravená stránka so službami, regiónom, oprá
 Začnite pri najbližšej zákazke. Mobil a trocha svetla stačia. Za mesiac budete mať dosť materiálu na galériu.
 
 ### Koľko stojí web pre elektrikára?
-Jednoduchý prezentačný web nemusí byť drahý. Prehľad cien nájdete v článku [Koľko stojí webstránka na Slovensku](/blog/kolko-stoji-webstranka-na-slovensku), prípadne v článku [Web za 149 € – je to dobrá voľba?](/blog/web-za-149-eur).
+Jednoduchý prezentačný web nemusí byť drahý. Prehľad cien nájdete v článku [Koľko stojí webstránka na Slovensku](/blog/kolko-stoji-webstranka-na-slovensku), prípadne v článku [Web za 249 € – je to dobrá voľba?](/blog/web-za-149-eur).
 
 ## Záver
 
@@ -1679,7 +1679,7 @@ Posledný bod nepodceňujte. Ak vám niekto pred zaplatením odpovedá týždeň
 Jednoduchý prezentačný web stojí rádovo stovky eur, väčšie firemné weby a e-shopy viac. Prehľad cien nájdete v článku [Koľko stojí webstránka na Slovensku](/blog/kolko-stoji-webstranka-na-slovensku).
 
 ### Je lacný web vždy zlý?
-Nie. Cena nehovorí všetko. Lacný web môže byť dobrý, ak je rýchly, prehľadný, funguje na mobile a doména je vaša. Viac v článku [Web za 149 € – je to dobrá voľba?](/blog/web-za-149-eur).
+Nie. Cena nehovorí všetko. Lacný web môže byť dobrý, ak je rýchly, prehľadný, funguje na mobile a doména je vaša. Viac v článku [Web za 249 € – je to dobrá voľba?](/blog/web-za-149-eur).
 
 ### Mám podpisovať zmluvu?
 Pri menších projektoch stačí písomná objednávka alebo e-mail s jasným rozsahom, cenou, termínom a informáciou o vlastníctve domény. Pri väčších projektoch je zmluva rozumná.

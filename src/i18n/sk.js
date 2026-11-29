@@ -65,8 +65,7 @@ const sk = {
       "tag": "Starter",
       "badge": null,
       "name": "Web-vizitka",
-      "price": "149 €",
-      "old": "bežne 299 €",
+      "price": "249 €",
       "forWhom": "Ideálne pre živnostníkov, remeselníkov a lokálne služby",
       "features": [
         "Predajný dizajn na jednej prehľadnej strane",
@@ -86,7 +85,6 @@ const sk = {
       "badge": "Najpopulárnejšie",
       "name": "Biznis web na dopyty",
       "price": "499 €",
-      "old": "bežne 999 €",
       "forWhom": "Pre stabilné firmy, ktoré chcú dominovať na lokálnom trhu",
       "features": [
         "Všetko z balíka Starter +",
@@ -104,7 +102,6 @@ const sk = {
       "badge": "Predajný stroj",
       "name": "Kompletný E-shop",
       "price": "999 €",
-      "old": "štandardne 1 999 €",
       "forWhom": "Pre ambiciózne projekty pripravené predávať produkty online",
       "features": [
         "Všetko z balíka Biznis +",
@@ -132,7 +129,7 @@ const sk = {
   "finalCtaTitle": "Chcete web, ktorý bude pre vašu firmu reálne zarábať?",
   "finalCtaSub": "Nečakajte, kým vás konkurencia predbehne úplne. Vyplňte formulár a zajtra máte na stole riešenie.",
   "finalCtaBtn": "Získať nezáväzný návrh riešenia →",
-  "stickyCtaBtn": "Chcem web-vizitku od 149 € →",
+  "stickyCtaBtn": "Chcem web-vizitku od 249 € →",
   "formLabel": "Rýchly dopyt",
   "formTitle": "Získajte profesionálny návrh webu do 24 hodín zdarma",
   "formSub": "Napíšte nám základné detaily. Návrh je nezáväzný — ak sa vám nebude páčiť, nič neplatíte.",
@@ -159,17 +156,17 @@ const sk = {
   "packageLabel": "Zvolený balík *",
   "packagePlaceholder": "— Vyberte si štartovaciu pozíciu —",
   "packages": [
-    "Landing page — 149 €",
+    "Landing page — 249 €",
     "Biznis web na dopyty — 499 €",
     "Kompletný E-shop — 999 €"
   ],
   "intentNote": "Vyberte si balík, ktorý najlepšie sedí vašim aktuálnym cieľom.",
   "intentCards": [
     {
-      "value": "Landing page — 149 €",
+      "value": "Landing page — 249 €",
       "intent": "Chcem len modernú vizitku",
       "sub": "Potrebujem reprezentatívnu a rýchlu stránku, aby ma klienti našli na internete.",
-      "price": "149 €",
+      "price": "249 €",
       "badge": null
     },
     {
@@ -242,7 +239,7 @@ const sk = {
   "privacyTitle": "Spracovanie osobných údajov",
   "privacyContent": "Prevádzkovateľ: WebKlienti, info@webklienti.com, +421 907 890 600\n\nAké údaje zbierame:\n• Meno, priezvisko, e-mail, telefónne číslo — výhradne pri dobrovoľnom odoslaní dopytového formulára.\n\nNa čo ich používame:\nPríprava bezplatného návrhu, spracovanie cenovej ponuky, komunikácia so zákazníkom a plnenie zmluvných záväzkov.\n\nDoba uchovávania:\nPo dobu trvania komunikácie alebo zmluvného vzťahu a následne po dobu vyžadovanú platnými zákonmi SR.\n\nVaše práva:\nMáte plné právo na prístup k svojim údajom, ich opravu, vymazanie (právo na zabudnutie) alebo obmedzenie spracovania. Akékoľvek žiadosti posielajte na info@webklienti.com.\n\nAnalytika:\nPoužívame anonymizovaný nástroj Google Analytics na optimalizáciu chodu webu a meranie úspešnosti reklamných kampaní.\n\nPlatné od: 1.1.2025",
   "statNote": "Každý projekt staviame od prvej línie kódu pre maximálny výkon a rýchlosť. Žiadne pomalé, kupované šablóny.",
-  "seoTitle": "Tvorba webstránok pre malé firmy od 149 € | WebKlienti",
+  "seoTitle": "Tvorba webstránok pre malé firmy od 249 € | WebKlienti",
   "seoDescription": "Vytvoríme vám web, vďaka ktorému vás zákazníci nájdu na Google. Hotovo už od 3 dní, návrh do 24 hodín zdarma.",
   "seoUrl": "https://www.webklienti.com",
   "heroTag": "Výkonnostný webdizajn pre malé a stredné firmy",
