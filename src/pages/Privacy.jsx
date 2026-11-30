@@ -20,11 +20,12 @@ export default function Privacy() {
 
       <SiteHeader />
 
-      <div style={{ maxWidth: 760, margin: '0 auto', padding: '64px 40px' }}>
-        <h1 style={{ fontSize: 'clamp(26px, 3vw, 40px)', fontWeight: 700, letterSpacing: '-0.02em', color: C.text, marginBottom: 8 }}>
-          Zásady ochrany osobných údajov
-        </h1>
-        <p style={{ fontSize: 14, color: C.textSub, marginBottom: 48 }}>Platné od 1. januára 2025 | WebKlienti – Ing. A. Sheben</p>
+      <div className="sec-dark blog-hero" style={{ textAlign: 'center' }}>
+        <p className="section-label">GDPR</p>
+        <h1 className="blog-hero-h1">Zásady ochrany osobných údajov</h1>
+        <p className="sec-sub" style={{ fontSize: 15 }}>Platné od 1. januára 2025 | WebKlienti – Ing. A. Sheben</p>
+      </div>
+      <div style={{ maxWidth: 760, margin: '0 auto', padding: '56px 40px 64px' }}>
 
         {[
           { num: '1.', title: 'Prevádzkovateľ', content: (<><p>Prevádzkovateľom webovej stránky www.webklienti.com je:</p><p style={{ marginTop: 12 }}><strong>Ing. A. Sheben – WebKlienti</strong><br />Ulica Mozartova 5652/12, 917 08 Trnava, Slovenská republika<br />IČO: 56360495 · DIČ: 1087134598<br />E-mail: <a href="mailto:info@webklienti.com" style={{ color: C.blue }}>info@webklienti.com</a><br />Tel.: <a href="tel:+421907890600" style={{ color: C.blue }}>+421 907 890 600</a></p></>) },
@@ -39,7 +40,7 @@ export default function Privacy() {
         ].map((section, i, arr) => (
           <div key={i} style={{ marginBottom: 40 }}>
             <h2 style={{ fontSize: 18, fontWeight: 700, color: C.text, marginBottom: 14, display: 'flex', alignItems: 'baseline', gap: 8 }}>
-              <span style={{ color: C.blue }}>{section.num}</span> {section.title}
+              <span style={{ color: '#B45309' }}>{section.num}</span> {section.title}
             </h2>
             <div style={{ fontSize: 15, color: C.textSub, lineHeight: 1.8 }}>{section.content}</div>
             {i < arr.length - 1 && <div style={{ height: 1, background: C.border, marginTop: 40 }} />}

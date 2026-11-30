@@ -80,7 +80,7 @@ const categoryLabel = (slug) => CATEGORIES.find(c => c.id === POST_CATEGORY[slug
 
 const pillStyle = (active) => ({
   padding: '8px 16px', borderRadius: 999, fontSize: 14, fontWeight: 600, cursor: 'pointer', fontFamily: 'inherit',
-  border: `1px solid ${active ? C.blue : C.border}`, background: active ? C.blue : C.white, color: active ? '#fff' : C.text,
+  border: `1px solid ${active ? '#FBBF24' : C.border}`, background: active ? '#FBBF24' : C.white, color: active ? '#0B1020' : C.text,
   transition: 'all .15s',
 });
 
@@ -120,12 +120,12 @@ export default function Blog() {
       <SiteHeader />
 
       {/* HEADER */}
-      <div style={{ background: C.white, borderBottom: `1px solid ${C.border}`, padding: '64px 40px', textAlign: 'center' }}>
-        <p style={{ fontSize: 12, letterSpacing: 3, textTransform: 'uppercase', color: C.blue, fontWeight: 500, marginBottom: 12 }}>Blog</p>
-        <h1 style={{ fontSize: 'clamp(28px, 4vw, 48px)', fontWeight: 700, letterSpacing: '-0.02em', color: C.text, marginBottom: 16 }}>
+      <div className="sec-dark blog-hero" style={{ textAlign: 'center' }}>
+        <p className="section-label">Blog</p>
+        <h1 className="blog-hero-h1">
           Tipy a rady pre váš online biznis
         </h1>
-        <p style={{ color: C.textSub, fontSize: 16, maxWidth: 500, margin: '0 auto' }}>
+        <p className="sec-sub" style={{ fontSize: 18, maxWidth: 560, margin: '0 auto' }}>
           Praktické články o webstránkach, SEO a online marketingu pre malé firmy.
         </p>
       </div>
@@ -149,12 +149,12 @@ export default function Blog() {
               onMouseEnter={e => { e.currentTarget.style.transform = 'translateY(-2px)'; e.currentTarget.style.boxShadow = '0 10px 30px rgba(0,0,0,0.08)'; }}
               onMouseLeave={e => { e.currentTarget.style.transform = 'none'; e.currentTarget.style.boxShadow = 'none'; }}>
               <div style={{ display: 'flex', flexWrap: 'wrap', gap: 16, marginBottom: 10, fontSize: 13, color: C.textSub }}>
-                {categoryLabel(post.slug) && <span style={{ color: C.blue, fontWeight: 600 }}>{categoryLabel(post.slug)}</span>}
+                {categoryLabel(post.slug) && <span style={{ color: '#B45309', fontWeight: 700 }}>{categoryLabel(post.slug)}</span>}
                 <span>{post.date}</span><span>·</span><span>{post.readTime}</span>
               </div>
               <h2 style={{ fontSize: 20, fontWeight: 700, color: C.text, marginBottom: 10, lineHeight: 1.3 }}>{post.title}</h2>
               <p style={{ fontSize: 15, color: C.textSub, lineHeight: 1.7, marginBottom: 16 }}>{post.excerpt}</p>
-              <span style={{ color: C.blue, fontWeight: 600, fontSize: 14, marginTop: 'auto' }}>Čítať článok →</span>
+              <span style={{ color: '#B45309', fontWeight: 700, fontSize: 14, marginTop: 'auto' }}>Čítať článok →</span>
             </div>
           </Link>
         ))}
@@ -162,11 +162,11 @@ export default function Blog() {
       </div>
 
       {/* CTA */}
-      <div style={{ background: C.blue, padding: '80px 40px', textAlign: 'center' }}>
-        <h2 style={{ fontSize: 32, fontWeight: 700, color: '#fff', marginBottom: 16 }}>Potrebujete web pre vašu firmu?</h2>
-        <p style={{ color: 'rgba(255,255,255,0.7)', marginBottom: 32, fontSize: 16 }}>Hotový za 3 dni od 249 €</p>
-        <Link to="/#contact" style={{ background: '#fff', color: C.blue, padding: '14px 36px', borderRadius: 12, fontWeight: 700, fontSize: 16, textDecoration: 'none', display: 'inline-block' }}>
-          Objednať web →
+      <div className="sec-dark final-dark" style={{ padding: '96px 24px', textAlign: 'center', borderTop: '1px solid rgba(255,255,255,0.10)' }}>
+        <h2 style={{ fontSize: 'clamp(28px, 4vw, 44px)', fontWeight: 800, letterSpacing: '-0.03em', marginBottom: 16 }}>Potrebujete web pre vašu firmu?</h2>
+        <p className="sec-sub" style={{ marginBottom: 32, fontSize: 18 }}>Hotový za 3 dni od 249 €</p>
+        <Link to="/kontakt" className="btn-primary btn-lg" style={{ display: 'inline-flex', textDecoration: 'none' }}>
+          Získať návrh zdarma →
         </Link>
       </div>
 

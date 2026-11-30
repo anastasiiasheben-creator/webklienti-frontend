@@ -4,7 +4,7 @@ import { Helmet } from 'react-helmet-async';
 import { newBlogPosts } from '../lib/newBlogPosts';
 
 const C = {
-  blue: '#2563EB',
+  blue: '#B45309',
   bg: '#F9FAFB',
   white: '#FFFFFF',
   border: '#E5E7EB',
@@ -2162,7 +2162,7 @@ function renderLinks(text, base) {
     key += 100;
     const url = m[2];
     nodes.push(
-      <Link key={`lnk-${base}-${key}`} to={url} style={{ color: '#2563EB', fontWeight: 600 }}>
+      <Link key={`lnk-${base}-${key}`} to={url} style={{ color: '#B45309', fontWeight: 600 }}>
         {m[1]}
       </Link>
     );
@@ -2192,11 +2192,11 @@ const FAQ_CSS = `
   .post-faq:first-of-type { border-top: 1px solid #E5E7EB; border-radius: 12px 12px 0 0; }
   .post-faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 24px; font-size: 15px; font-weight: 600; color: #111827; }
   .post-faq summary::-webkit-details-marker { display: none; }
-  .post-faq summary::after { content: '+'; color: #2563EB; font-size: 20px; font-weight: 700; transition: transform .2s; flex-shrink: 0; }
+  .post-faq summary::after { content: '+'; color: #B45309; font-size: 20px; font-weight: 700; transition: transform .2s; flex-shrink: 0; }
   .post-faq[open] summary::after { transform: rotate(45deg); }
   .post-faq[open] summary { border-bottom: 1px solid #E5E7EB; }
   .post-faq > div { padding: 8px 24px 12px; }
-  .post-faq summary:focus-visible { outline: 2px solid #2563EB; outline-offset: -2px; }
+  .post-faq summary:focus-visible { outline: 2px solid #B45309; outline-offset: -2px; }
 `;
 
 function renderContent(content) {
@@ -2389,8 +2389,10 @@ export default function BlogPost() {
 
       <SiteHeader />
 
-      <article style={{ maxWidth: 720, margin: '0 auto', padding: '64px 40px' }}>
-        <div style={{ display: 'flex', gap: 16, marginBottom: 20, fontSize: 13, color: C.textSub }}>
+      <div className="sec-dark blog-hero">
+        <div style={{ maxWidth: 720, margin: '0 auto' }}>
+        <p className="section-label"><Link to="/blog" style={{ color: 'inherit', textDecoration: 'none' }}>← Blog</Link></p>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, marginBottom: 18, fontSize: 13, color: '#94A3B8' }}>
           <span>{post.date}</span>
           {post.modified && <><span>·</span><span>Aktualizované {post.modified.split('-').reverse().map(Number).join('. ')}</span></>}
           <span>·</span>
@@ -2402,39 +2404,34 @@ export default function BlogPost() {
             fontSize: 'clamp(26px, 3.5vw, 40px)',
             fontWeight: 700,
             letterSpacing: '-0.02em',
-            color: C.text,
-            marginBottom: 40,
+            color: '#fff',
             lineHeight: 1.2,
           }}
         >
           {post.title}
         </h1>
+        </div>
+      </div>
+
+      <article className="post-article" style={{ maxWidth: 720, margin: '0 auto', padding: '48px 40px 64px' }}>
 
         <div style={{ background: C.white, border: `1px solid ${C.border}`, borderRadius: 16, padding: '40px' }}>
           {renderContent(post.content)}
         </div>
 
-        <div style={{ background: C.blue, borderRadius: 16, padding: '40px', textAlign: 'center', marginTop: 32 }}>
+        <div className="sec-dark final-dark" style={{ borderRadius: 20, padding: '44px 32px', textAlign: 'center', marginTop: 32 }}>
           <h2 style={{ fontSize: 22, fontWeight: 700, color: '#fff', marginBottom: 10 }}>
             Potrebujete web pre vašu firmu?
           </h2>
-          <p style={{ color: 'rgba(255,255,255,0.85)', marginBottom: 24 }}>
+          <p className="sec-sub" style={{ marginBottom: 24 }}>
             Hotový za 3 dni od 249 €. Bez mesačných poplatkov.
           </p>
           <Link
-            to="/#contact"
-            style={{
-              background: '#fff',
-              color: C.blue,
-              padding: '12px 28px',
-              borderRadius: 10,
-              fontWeight: 700,
-              fontSize: 15,
-              textDecoration: 'none',
-              display: 'inline-block',
-            }}
+            to="/kontakt"
+            className="btn-primary"
+            style={{ display: 'inline-flex', textDecoration: 'none' }}
           >
-            Objednať web →
+            Získať návrh zdarma →
           </Link>
         </div>
       </article>

@@ -347,3 +347,10 @@
 .av-card-facts span { color: var(--gold); font-weight: 800; }
 @media (min-width: 901px) { .av-card { position: sticky; top: 96px; } }
 .av-card-facts + .av-langs { margin-top: 14px; }
+
+/* Blog / článok / GDPR – tmavá hlavička ako na ostatných stránkach */
+.blog-hero { position: relative; overflow: hidden; padding: 80px 24px 72px; background: radial-gradient(ellipse at top right, rgba(59, 130, 246, 0.28), transparent 60%), var(--ink); }
+.blog-hero .section-label { margin-bottom: 14px; }
+.blog-hero-h1 { font-size: clamp(32px, 5vw, 60px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.08; color: #fff; margin-bottom: 18px; }
+.blog-hero h1 { color: #fff; }
+@media (max-width: 560px) { .blog-hero { padding: 56px 20px 48px; } .post-article { padding: 32px 16px 48px !important; } }
