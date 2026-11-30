@@ -26,7 +26,7 @@ const TEXT = {
       { title: 'Softvérová inžinierka', desc: 'Od roku 2021 — vývoj webových aplikácií a databáz.' },
       { title: 'WebKlienti · Trnava', desc: 'Priamy kontakt, vlastný kód. Komunikujeme SK · EN · RU.' },
     ],
-    ctaLabel: 'Napísať mi →',
+    ctaLabel: 'Napíšte mi →',
   },
   cz: {
     label: 'O nás',
@@ -47,7 +47,7 @@ const TEXT = {
       { title: 'Softwarová inženýrka', desc: 'Od roku 2021 — vývoj webových aplikací a databází.' },
       { title: 'WebKlienti · Trnava', desc: 'Přímý kontakt, vlastní kód. Komunikujeme SK · EN · RU.' },
     ],
-    ctaLabel: 'Napsat mi →',
+    ctaLabel: 'Napište mi →',
   },
   en: {
     label: 'About',
