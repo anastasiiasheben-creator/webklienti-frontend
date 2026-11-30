@@ -1,6 +1,5 @@
-import { Link } from 'react-router-dom';
+import SiteHeader from '../components/SiteHeader';
 import { Helmet } from 'react-helmet-async';
-import logoImg from '../assets/logo.webp';
 
 const C = {
   blue: '#2563EB', bg: '#F9FAFB', white: '#FFFFFF',
@@ -19,13 +18,7 @@ export default function Privacy() {
 
       <style>{`* { box-sizing: border-box; margin: 0; padding: 0; }`}</style>
 
-      <nav style={{ background: 'rgba(255,255,255,0.97)', backdropFilter: 'blur(8px)', borderBottom: `1px solid ${C.border}`, padding: '0 40px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: 64, position: 'sticky', top: 0, zIndex: 100 }}>
-        <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: 10, textDecoration: 'none' }}>
-          <img src={logoImg} alt="WebKlienti logo" style={{ height: 36, width: 36, objectFit: 'contain', borderRadius: '50%' }} />
-          <span style={{ fontWeight: 700, fontSize: 18, color: C.text }}>Web<span style={{ color: C.blue }}>Klienti</span></span>
-        </Link>
-        <Link to="/" style={{ color: C.textSub, textDecoration: 'none', fontSize: 14, fontWeight: 500 }}>← Späť na hlavnú</Link>
-      </nav>
+      <SiteHeader />
 
       <div style={{ maxWidth: 760, margin: '0 auto', padding: '64px 40px' }}>
         <h1 style={{ fontSize: 'clamp(26px, 3vw, 40px)', fontWeight: 700, letterSpacing: '-0.02em', color: C.text, marginBottom: 8 }}>

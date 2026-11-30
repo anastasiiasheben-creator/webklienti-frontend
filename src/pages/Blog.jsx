@@ -1,6 +1,6 @@
 import { Link, useSearchParams } from 'react-router-dom';
+import SiteHeader from '../components/SiteHeader';
 import { Helmet } from 'react-helmet-async';
-import logoImg from '../assets/logo.webp';
 import { newBlogPosts } from '../lib/newBlogPosts';
 
 const C = {
@@ -117,13 +117,7 @@ export default function Blog() {
       `}</style>
 
       {/* NAV */}
-      <nav style={{ background: 'rgba(255,255,255,0.97)', backdropFilter: 'blur(8px)', borderBottom: `1px solid ${C.border}`, padding: '0 40px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: 64, position: 'sticky', top: 0, zIndex: 100 }}>
-        <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: 10, textDecoration: 'none' }}>
-          <img src={logoImg} alt="WebKlienti logo" width="36" height="36" style={{ height: 36, width: 36, objectFit: 'contain', borderRadius: '50%' }} />
-          <span style={{ fontWeight: 700, fontSize: 18, color: C.text }}>Web<span style={{ color: C.blue }}>Klienti</span></span>
-        </Link>
-        <Link to="/" style={{ color: C.textSub, textDecoration: 'none', fontSize: 14, fontWeight: 500 }}>← Späť na hlavnú</Link>
-      </nav>
+      <SiteHeader />
 
       {/* HEADER */}
       <div style={{ background: C.white, borderBottom: `1px solid ${C.border}`, padding: '64px 40px', textAlign: 'center' }}>
