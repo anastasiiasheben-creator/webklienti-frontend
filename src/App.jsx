@@ -1,5 +1,5 @@
 import { useState, useEffect, lazy, Suspense } from 'react';
-import { Routes, Route, Link, Navigate, useLocation } from 'react-router-dom';
+import { Routes, Route, Link, Navigate, useLocation, useNavigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
 import { FaWhatsapp, FaFacebookF, FaInstagram, FaPhoneAlt } from 'react-icons/fa';
 import logoImg from './assets/logo.webp';
@@ -8,7 +8,8 @@ import sk from './i18n/sk';
 import cz from './i18n/cz';
 import en from './i18n/en';
 
-import { C, NAV_IDS } from './lib/constants';
+import { C } from './lib/constants';
+import PAGE_META from './lib/pageMeta.json';
 import { apiClient } from './lib/api';
 
 import HeroSection from './components/home/HeroSection';
@@ -33,8 +34,18 @@ function ScrollToTop() {
 
 const T = { sk, cz, en };
 const EMPTY_FORM = { name: '', email: '', phone: '', website: '', package: '', message: '', consent: false };
+const NAV_PAGES = ['cennik', 'referencie', 'o-nas'];
 
-function HomePage() {
+function PageHeader({ meta }) {
+  return (
+    <div style={{ background: C.bg, padding: '72px 24px 8px', textAlign: 'center' }}>
+      <h1 style={{ fontSize: 'clamp(28px, 5vw, 44px)', fontWeight: 800, letterSpacing: '-0.02em', marginBottom: 12 }}>{meta.h1}</h1>
+      <p style={{ fontSize: 'clamp(15px, 2vw, 18px)', color: C.textSub, maxWidth: 640, margin: '0 auto', lineHeight: 1.6 }}>{meta.intro}</p>
+    </div>
+  );
+}
+
+function SitePage({ page = 'home' }) {
   const [lang, setLang] = useState('sk');
   const [form, setForm] = useState(EMPTY_FORM);
   const [consentError, setConsentError] = useState(false);
@@ -72,7 +83,7 @@ function HomePage() {
     );
     observer.observe(el);
     return () => observer.disconnect();
-  }, []);
+  }, [pathname]);
 
   useEffect(() => {
     const hero = document.querySelector('main > div:first-child');
@@ -83,7 +94,7 @@ function HomePage() {
     );
     observer.observe(hero);
     return () => observer.disconnect();
-  }, []);
+  }, [pathname]);
 
   // Sledujeme viditeľnosť FinalCtaSection
   useEffect(() => {
@@ -95,15 +106,19 @@ function HomePage() {
     );
     observer.observe(el);
     return () => observer.disconnect();
-  }, []);
+  }, [pathname]);
 
   const t = T[lang];
-  const seo = { title: t.seoTitle, description: t.seoDescription, url: t.seoUrl };
+  const pageMeta = page === 'home' ? null : PAGE_META[page][lang];
+  const seo = pageMeta ? { title: pageMeta.title, description: pageMeta.description } : { title: t.seoTitle, description: t.seoDescription };
+  const navigate = useNavigate();
   const currentCanonicalUrl = `https://www.webklienti.com${pathname}`;
 
   const scrollTo = (id) => {
-    document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
     setMenuOpen(false);
+    const el = document.getElementById(id);
+    if (el) { el.scrollIntoView({ behavior: 'smooth' }); return; }
+    if (id === 'contact') navigate('/kontakt');
   };
 
   const acceptCookies = () => { localStorage.setItem('wk_cookie', '1'); setCookieVisible(false); window.wkLoadGTM?.(); };
@@ -224,12 +239,11 @@ function HomePage() {
           <span style={{ fontWeight: 700, fontSize: 18, color: C.text, letterSpacing: -0.5 }}>Web<span style={{ color: C.blue }}>Klienti</span></span>
         </Link>
         <div style={{ display: 'flex', gap: 8, alignItems: 'center' }} className="desktop-nav nav-links-center">
-          {t.nav.slice(0, -1).map((label, i) => (
-            <button key={i} onClick={() => scrollTo(NAV_IDS[i])} className="nav-link">{label}</button>
+          {NAV_PAGES.map(k => (
+            <Link key={k} to={PAGE_META[k].route} className="nav-link" aria-current={pathname === PAGE_META[k].route ? 'page' : undefined}>{PAGE_META[k][lang].nav}</Link>
           ))}
           {lang === 'sk' && <Link to="/blog" className="nav-link">Blog</Link>}
-          <button onClick={() => scrollTo('contact')} className="nav-link">{t.navOrder}</button>
-          <button onClick={() => scrollTo(NAV_IDS[t.nav.length - 1])} className="nav-link">{t.nav[t.nav.length - 1]}</button>
+          <Link to="/kontakt" className="nav-link" aria-current={pathname === '/kontakt' ? 'page' : undefined}>{PAGE_META.kontakt[lang].nav}</Link>
         </div>
         <div style={{ display: 'flex', gap: 20, alignItems: 'center' }} className="desktop-nav">
           <a href="tel:+421907890600" className="nav-phone">
@@ -251,12 +265,9 @@ function HomePage() {
 
       {menuOpen && (
         <div style={{ position: 'fixed', top: 64, left: 0, right: 0, zIndex: 99, background: C.white, padding: '20px 24px', display: 'flex', flexDirection: 'column', gap: 16, borderBottom: `1px solid ${C.border}` }}>
-          {t.nav.slice(0, -1).map((label, i) => (
-            <button key={i} onClick={() => scrollTo(NAV_IDS[i])} style={{ background: 'none', border: 'none', color: C.text, cursor: 'pointer', fontSize: 18, fontWeight: 600, textAlign: 'left', padding: '8px 0', fontFamily: 'Inter, sans-serif' }}>{label}</button>
+          {[...NAV_PAGES, ...(lang === 'sk' ? ['blog'] : []), 'kontakt'].map(k => (
+            <Link key={k} to={k === 'blog' ? '/blog' : PAGE_META[k].route} onClick={() => setMenuOpen(false)} style={{ color: C.text, textDecoration: 'none', fontSize: 18, fontWeight: 600, padding: '8px 0' }}>{k === 'blog' ? 'Blog' : PAGE_META[k][lang].nav}</Link>
           ))}
-          {lang === 'sk' && <Link to="/blog" onClick={() => setMenuOpen(false)} style={{ color: C.text, textDecoration: 'none', fontSize: 18, fontWeight: 600, padding: '8px 0' }}>Blog</Link>}
-          <button onClick={() => scrollTo('contact')} style={{ background: 'none', border: 'none', color: C.text, cursor: 'pointer', fontSize: 18, fontWeight: 600, textAlign: 'left', padding: '8px 0', fontFamily: 'Inter, sans-serif' }}>{t.navOrder}</button>
-          <button onClick={() => scrollTo(NAV_IDS[t.nav.length - 1])} style={{ background: 'none', border: 'none', color: C.text, cursor: 'pointer', fontSize: 18, fontWeight: 600, textAlign: 'left', padding: '8px 0', fontFamily: 'Inter, sans-serif' }}>{t.nav[t.nav.length - 1]}</button>
           <a href="tel:+421907890600" className="nav-phone" style={{ fontSize: 16, padding: '8px 0' }}>
             <FaPhoneAlt size={14} style={{ color: C.blue }} /> +421 907 890 600
           </a>
@@ -270,26 +281,38 @@ function HomePage() {
       )}
 
       <main>
-        <HeroSection t={t} lang={lang} onCta={() => scrollTo('contact')} />
-        <CaseStudySection t={t} lang={lang} />
-        <ProblemSection t={t} />
-        <AgitationStrip t={t} />
-        <SolutionSection t={t} lang={lang} onCta={() => scrollTo('contact')} />
-        <PricingSection t={t} onSelectPackage={handleSelectPackage} />
-        <RiskSection t={t} />
-        <AboutSection lang={lang} />
-        <FAQSection t={t} openFaq={openFaq} setOpenFaq={setOpenFaq} />
-        {/* OPRAVA 2: pridané id="final-cta" pre IntersectionObserver */}
-        <div id="final-cta">
-          <FinalCtaSection t={t} onCta={() => scrollTo('contact')} />
-        </div>
-        <ContactSection
-          t={t} lang={lang}
-          form={form} setForm={setForm}
-          formStatus={formStatus} setFormStatus={setFormStatus}
-          consentError={consentError} setConsentError={setConsentError}
-          onSubmit={handleSubmit}
-        />
+        {page === 'home' && (<>
+          <HeroSection t={t} lang={lang} onCta={() => scrollTo('contact')} />
+          <CaseStudySection t={t} lang={lang} />
+          <ProblemSection t={t} />
+          <AgitationStrip t={t} />
+          <SolutionSection t={t} lang={lang} onCta={() => scrollTo('contact')} />
+          <PricingSection t={t} onSelectPackage={handleSelectPackage} />
+          <AboutSection lang={lang} />
+          <FAQSection t={t} openFaq={openFaq} setOpenFaq={setOpenFaq} />
+        </>)}
+        {pageMeta && <PageHeader meta={pageMeta} />}
+        {page === 'cennik' && (<>
+          <PricingSection t={t} onSelectPackage={handleSelectPackage} />
+          <RiskSection t={t} />
+          <FAQSection t={t} openFaq={openFaq} setOpenFaq={setOpenFaq} />
+        </>)}
+        {page === 'referencie' && <CaseStudySection t={t} lang={lang} />}
+        {page === 'o-nas' && <AboutSection lang={lang} />}
+        {page !== 'kontakt' && (
+          <div id="final-cta">
+            <FinalCtaSection t={t} onCta={() => scrollTo('contact')} />
+          </div>
+        )}
+        {(page === 'home' || page === 'kontakt') && (
+          <ContactSection
+            t={t} lang={lang}
+            form={form} setForm={setForm}
+            formStatus={formStatus} setFormStatus={setFormStatus}
+            consentError={consentError} setConsentError={setConsentError}
+            onSubmit={handleSubmit}
+          />
+        )}
       </main>
 
      {/* Sticky CTA skryté v hero, kontaktoch, final CTA a pätičke */}
@@ -314,6 +337,12 @@ function HomePage() {
       {/* FOOTER */}
       <footer id="footer" style={{ background: C.dark, color: 'rgba(255,255,255,0.7)', textAlign: 'center', padding: '48px 24px', fontSize: 14 }}>
         <img src={logoImg} alt="WebKlienti logo" width="36" height="36" style={{ height: 36, width: 36, objectFit: 'contain', marginBottom: 16, borderRadius: '50%' }} />
+        <nav aria-label="Pätička" className="footer-links" style={{ display: 'flex', gap: 24, justifyContent: 'center', marginBottom: 16, flexWrap: 'wrap' }}>
+          {[...NAV_PAGES, 'kontakt'].map(k => (
+            <Link key={k} to={PAGE_META[k].route} style={{ color: 'rgba(255,255,255,0.8)', textDecoration: 'none', fontWeight: 600 }}>{PAGE_META[k][lang].nav}</Link>
+          ))}
+          {lang === 'sk' && <Link to="/blog" style={{ color: 'rgba(255,255,255,0.8)', textDecoration: 'none', fontWeight: 600 }}>Blog</Link>}
+        </nav>
         <div className="footer-links" style={{ display: 'flex', gap: 24, justifyContent: 'center', marginBottom: 16, flexWrap: 'wrap' }}>
           <a href="mailto:info@webklienti.com" style={{ color: 'rgba(255,255,255,0.6)', textDecoration: 'none' }}>info@webklienti.com</a>
           <a href="tel:+421907890600" style={{ color: 'rgba(255,255,255,0.6)', textDecoration: 'none' }}>+421 907 890 600</a>
@@ -370,7 +399,11 @@ export default function App() {
       <ScrollToTop />
       <Suspense fallback={null}>
         <Routes>
-          <Route path="/" element={<HomePage />} />
+          <Route path="/" element={<SitePage page="home" />} />
+          <Route path="/cennik" element={<SitePage page="cennik" />} />
+          <Route path="/referencie" element={<SitePage page="referencie" />} />
+          <Route path="/o-nas" element={<SitePage page="o-nas" />} />
+          <Route path="/kontakt" element={<SitePage page="kontakt" />} />
           <Route path="/blog" element={<Blog />} />
           <Route path="/blog/:slug" element={<BlogPost />} />
           <Route path="/privacy" element={<Privacy />} />

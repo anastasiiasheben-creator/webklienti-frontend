@@ -114,6 +114,15 @@ for (const [route, file] of [['/web-249', 'src/pages/Web149.jsx'], ['/privacy', 
   });
 }
 
+// podstránky webu (Cenník, Referencie, O nás, Kontakt) – údaje z src/lib/pageMeta.json
+{
+  const pageMeta = JSON.parse(read('src/lib/pageMeta.json'));
+  const links = Object.values(pageMeta).map((m) => `<a href="${m.route}">${esc(m.sk.nav)}</a>`).join(' · ');
+  for (const m of Object.values(pageMeta)) {
+    pages.push({ route: m.route, title: m.sk.title, description: m.sk.description, body: shell(`<h1>${esc(m.sk.h1)}</h1><p>${esc(m.sk.intro)}</p><p>${links}</p>`) });
+  }
+}
+
 // staré adresy landing page presmerujú na /web-249
 {
   const landing = pages.find((pg) => pg.route === '/web-249');
