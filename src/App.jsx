@@ -19,6 +19,7 @@ import CaseStudySection from './components/home/CaseStudySection';
 import PricingSection from './components/home/PricingSection';
 import { RiskSection, FAQSection, FinalCtaSection } from './components/home/MiscSections';
 import ContactSection from './components/home/ContactSection';
+import { CaseTeaser, AboutTeaser } from './components/home/HomeTeasers';
 import AboutSection from './components/home/AboutSection';
 import ResultsTicker from './components/home/ResultsTicker';
 import './design.css';
@@ -326,12 +327,12 @@ function SitePage({ page = 'home' }) {
         {page === 'home' && (<>
           <HeroSection t={t} lang={lang} onCta={() => scrollTo('contact')} />
           <ResultsTicker lang={lang} />
-          <CaseStudySection t={t} lang={lang} />
+          <CaseTeaser lang={lang} />
           <ProblemSection t={t} />
           <AgitationStrip t={t} />
           <SolutionSection t={t} lang={lang} onCta={() => scrollTo('contact')} />
           <PricingSection t={t} onSelectPackage={handleSelectPackage} home />
-          <AboutSection lang={lang} />
+          <AboutTeaser lang={lang} />
           <FAQSection t={t} openFaq={openFaq} setOpenFaq={setOpenFaq} />
         </>)}
         {pageMeta && <PageHeader meta={pageMeta} lang={lang} t={t} page={page} onCta={() => scrollTo('contact')} />}
@@ -347,7 +348,7 @@ function SitePage({ page = 'home' }) {
             <FinalCtaSection t={t} onCta={() => scrollTo('contact')} />
           </div>
         )}
-        {(page === 'home' || page === 'kontakt') && (
+        {page === 'kontakt' && (
           <ContactSection
             t={t} lang={lang}
             form={form} setForm={setForm}

@@ -512,3 +512,24 @@
 .btn-primary { display: inline-flex; align-items: center; justify-content: center; height: 52px; padding: 0 26px; border-radius: 999px; background: #FBBF24; color: #0B1020; font-size: 16px; font-weight: 700; border: none; cursor: pointer; transition: all .15s; text-decoration: none; font-family: 'Inter', sans-serif; box-shadow: 0 10px 30px rgba(251,191,36,0.22); }
 .btn-primary:hover { background: #FCD34D; box-shadow: 0 12px 32px rgba(251,191,36,0.32); transform: translateY(-1px); }
 .section-label { font-size: 13px; font-weight: 700; color: #B45309; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+
+/* Upútavky na úvodnej stránke (DESIGN-005) */
+.ht-sec { padding: 72px 24px; }
+.ht-light { background: #F8FAFC; border-bottom: 1px solid #E2E8F0; }
+.ht-case { max-width: 1000px; margin: 0 auto; display: grid; grid-template-columns: 320px 1fr; gap: 40px; align-items: center; background: #fff; border: 1px solid #E2E8F0; border-radius: 24px; padding: 24px; text-decoration: none; color: #0F172A; transition: transform .2s, box-shadow .2s; }
+.ht-case:hover { transform: translateY(-2px); box-shadow: 0 18px 40px rgba(15, 23, 42, 0.08); }
+.ht-case img { width: 100%; height: 200px; object-fit: cover; object-position: top; border-radius: 16px; display: block; }
+.ht-case h2, .ht-about h2 { font-size: clamp(24px, 3vw, 32px); font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; margin-bottom: 10px; }
+.ht-p { font-size: 16px; line-height: 1.65; color: #475569; margin-bottom: 14px; }
+.sec-dark .ht-p { color: var(--muted); }
+.ht-link { color: #B45309; font-weight: 700; }
+.ht-about { max-width: 1000px; margin: 0 auto; display: flex; align-items: center; gap: 32px; }
+.ht-avatar { width: 96px; height: 96px; flex-shrink: 0; border-radius: 50%; border: 2px solid rgba(251, 191, 36, 0.6); background: #111833; display: flex; align-items: center; justify-content: center; }
+.ht-avatar img { width: 60px; height: 60px; object-fit: contain; border-radius: 50%; }
+@media (max-width: 760px) {
+  .ht-sec { padding: 56px 20px; }
+  .ht-case { grid-template-columns: 1fr; gap: 20px; padding: 18px; }
+  .ht-case img { height: 180px; }
+  .ht-about { flex-direction: column; align-items: flex-start; gap: 18px; }
+  .ht-avatar { width: 72px; height: 72px; }
+}
