@@ -116,3 +116,234 @@
 .pack-grid--2, .eshop-teaser { margin-left: auto; margin-right: auto; }
 .pack ul { align-content: start; }
 .pack-price.pack-price-text { font-size: 30px; padding-top: 10px; color: var(--text-d); }
+
+/* O NÁS – číslované body ako na Montwell */
+.about-dark { padding: 104px 24px; border-top: 1px solid var(--line); }
+.about-wrap { max-width: 900px; margin: 0 auto; }
+.about-top { display: grid; grid-template-columns: 200px 1fr; gap: 48px; align-items: center; margin-bottom: 56px; }
+.about-photo { width: 200px; height: 200px; border-radius: 50%; overflow: hidden; background: #111833; border: 1px solid var(--line); display: flex; align-items: center; justify-content: center; }
+.about-photo .is-photo { width: 100%; height: 100%; object-fit: cover; }
+.about-photo .is-logo { width: 110px; height: 110px; object-fit: contain; border-radius: 50%; }
+.about-h2 { font-size: clamp(28px, 4vw, 44px); font-weight: 900; letter-spacing: -0.03em; line-height: 1.1; color: #fff; }
+.about-rule { display: block; width: 48px; height: 3px; border-radius: 2px; background: var(--gold); margin: 22px 0; }
+.about-intro { font-size: clamp(16px, 1.6vw, 18px); line-height: 1.75; color: var(--text-d); }
+.about-points { list-style: none; margin: 0; padding: 0; }
+.about-points li { display: grid; grid-template-columns: 72px 1fr; gap: 20px; padding: 32px 0; border-top: 1px solid var(--line); }
+.about-points li:last-child { border-bottom: 1px solid var(--line); }
+.about-num { font-size: 40px; font-weight: 900; line-height: 1; letter-spacing: -0.03em; color: rgba(251, 191, 36, 0.45); }
+.about-points h3 { font-size: 19px; font-weight: 800; color: #fff; margin-bottom: 8px; }
+.about-points p { font-size: 16px; line-height: 1.75; color: var(--muted); }
+.about-facts { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin: 40px 0 0; padding: 0; }
+.about-facts li { display: flex; gap: 10px; align-items: center; font-size: 14px; font-weight: 600; color: #fff; background: rgba(255, 255, 255, 0.04); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }
+.about-facts span { color: var(--gold); font-weight: 800; }
+.about-ico { font-size: 13px; color: var(--muted); margin-top: 24px; }
+@media (max-width: 700px) {
+  .about-dark { padding: 72px 20px; }
+  .about-top { grid-template-columns: 1fr; gap: 28px; margin-bottom: 36px; }
+  .about-photo { width: 140px; height: 140px; }
+  .about-photo .is-logo { width: 80px; height: 80px; }
+  .about-points li { grid-template-columns: 1fr; gap: 10px; padding: 26px 0; }
+  .about-num { font-size: 32px; }
+}
+.about-cols { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1.1fr 1fr; gap: 64px; align-items: start; }
+.about-par { font-size: 16px; line-height: 1.75; color: var(--muted); margin-bottom: 14px; }
+.about-par:first-of-type { color: var(--text-d); font-size: 17px; }
+.about-person { display: flex; align-items: center; gap: 18px; margin-bottom: 24px; }
+.about-person b { display: block; color: #fff; font-size: 17px; }
+.about-person span { color: var(--muted); font-size: 14px; }
+.about-photo.sm { width: 96px; height: 96px; flex-shrink: 0; }
+.about-photo.sm .is-logo { width: 56px; height: 56px; }
+.about-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 28px; }
+.about-stats div { background: rgba(255, 255, 255, 0.05); border: 1px solid var(--line); border-radius: 16px; padding: 18px 16px; }
+.about-stats b { display: block; font-size: clamp(24px, 2.6vw, 34px); font-weight: 900; color: var(--gold); letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 8px; }
+.about-stats span { font-size: 13px; line-height: 1.45; color: var(--muted); display: block; }
+.about-checks { list-style: none; padding: 0; margin: 0; display: grid; gap: 14px; }
+.about-checks li { display: flex; gap: 12px; }
+.about-checks li > span { color: var(--gold); font-weight: 900; }
+.about-checks p { color: var(--text-d); font-size: 16px; line-height: 1.6; }
+.about-checks b { color: #fff; }
+@media (max-width: 900px) { .about-cols { grid-template-columns: 1fr; gap: 40px; } }
+@media (max-width: 480px) { .about-stats { grid-template-columns: 1fr; } }
+
+/* DESIGN-003b vlastny — av- prefix */
+
+/* Container */
+.av-section { padding: 104px 24px; border-top: 1px solid var(--line); overflow-x: hidden; }
+.av-grid {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 42% 58%;
+  gap: 56px;
+  align-items: start;
+}
+
+/* Profile card — left column */
+.av-card {
+  background: var(--ink2);
+  border: 1px solid var(--line);
+  border-radius: 24px;
+  padding: 36px 28px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0;
+}
+
+/* Photo ring */
+.av-photo-wrap { margin-bottom: 20px; }
+.av-photo-ring {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  background: var(--ink);
+  border: 2px solid rgba(251, 191, 36, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 0 0 4px rgba(251, 191, 36, 0.10);
+}
+.av-photo-img.is-logo { width: 72px; height: 72px; object-fit: contain; }
+.av-photo-img.is-photo { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+
+/* Card text */
+.av-card-name {
+  font-size: 18px;
+  font-weight: 700;
+  color: #fff;
+  margin: 0 0 6px;
+  line-height: 1.3;
+}
+.av-card-role {
+  font-size: 13px;
+  color: var(--gold);
+  margin: 0 0 16px;
+  line-height: 1.4;
+}
+
+/* Language chips */
+.av-langs {
+  display: flex;
+  flex-direction: row;
+  gap: 6px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+.av-chip {
+  border: 1px solid rgba(251, 191, 36, 0.4);
+  color: rgba(251, 191, 36, 0.9);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  font-weight: 600;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+}
+
+/* ICO line */
+.av-card-ico {
+  font-size: 12px;
+  color: var(--muted);
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Right column */
+.av-content { display: flex; flex-direction: column; align-items: flex-start; }
+.av-h2 { margin-bottom: 0; }
+
+/* Journey timeline */
+.av-journey {
+  list-style: none;
+  padding: 0;
+  margin: 28px 0 0;
+}
+.av-journey-item {
+  display: flex;
+  flex-direction: row;
+  gap: 0;
+  padding-left: 20px;
+  border-left: 2px solid rgba(251, 191, 36, 0.2);
+  margin-bottom: 28px;
+  position: relative;
+}
+.av-journey-item::before {
+  content: '';
+  position: absolute;
+  left: -5px;
+  top: 4px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(251, 191, 36, 0.5);
+}
+.av-journey-num {
+  font-size: 13px;
+  font-weight: 900;
+  color: rgba(251, 191, 36, 0.6);
+  letter-spacing: 0.03em;
+  line-height: 1.6;
+  min-width: 28px;
+  flex-shrink: 0;
+  margin-right: 12px;
+}
+.av-journey-body {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.av-journey-title {
+  font-size: 15px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.4;
+}
+.av-journey-desc {
+  font-size: 14px;
+  color: var(--muted);
+  line-height: 1.6;
+}
+
+/* Lead paragraph */
+.av-lead {
+  font-size: clamp(16px, 1.5vw, 17px);
+  line-height: 1.75;
+  color: var(--text-d);
+  margin: 24px 0 0;
+}
+
+/* CTA */
+.av-cta {
+  margin-top: 32px;
+  display: inline-flex;
+}
+
+/* Mobile — single column */
+@media (max-width: 700px) {
+  .av-section { padding: 56px 20px 64px; overflow-x: hidden; }
+  .av-grid {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+  .av-card { width: 100%; box-sizing: border-box; }
+  .av-cta { width: 100%; justify-content: center; }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  .av-card,
+  .av-cta,
+  .av-chip { transition: none; }
+}
+
+/* END DESIGN-003b vlastny */
+.av-card-facts { list-style: none; padding: 0; margin: 18px 0 4px; display: grid; gap: 8px; text-align: left; }
+.av-card-facts li { display: flex; gap: 10px; font-size: 14px; font-weight: 600; color: var(--text-d); background: rgba(255, 255, 255, 0.04); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; }
+.av-card-facts span { color: var(--gold); font-weight: 800; }
+@media (min-width: 901px) { .av-card { position: sticky; top: 96px; } }
+.av-card-facts + .av-langs { margin-top: 14px; }
