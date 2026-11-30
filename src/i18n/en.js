@@ -195,39 +195,12 @@ const en = {
       "placeholder": "+44 7123 456789"
     }
   ],
-  "packageLabel": "Selected Package *",
-  "packagePlaceholder": "— Choose your starting position —",
-  "packages": [
-    "Landing Page — 249 €",
-    "Business Lead Generator — 499 €",
-    "E-shop Start — from 999 €",
-    "E-shop Growth — from 1 490 €",
-    "Custom e-shop — on request"
-  ],
   "intentNote": "Choose the package that best fits your current goals.",
-  "intentCards": [
-    {
-      "value": "Landing Page — 249 €",
-      "intent": "I want a clean, modern digital card",
-      "sub": "I need a highly professional and fast online presence so local clients can verify my business.",
-      "price": "249 €",
-      "badge": null
-    },
-    {
-      "value": "Business Lead Generator — 499 €",
-      "intent": "I want to consistently sign new clients",
-      "sub": "I need an asset optimized for generating quote inquiries, inbound calls, and appointment bookings.",
-      "price": "499 €",
-      "badge": "Best Value"
-    },
-    {
-      "value": "E-shop Start — from 999 €",
-      "intent": "I want to sell products online",
-      "sub": "I am looking for a fully automated, standalone online store that handles sales securely 24/7.",
-      "price": "from 999 €",
-      "badge": null
-    }
-  ],
+  "pickerWebGroup": "Web",
+  "pickerEshopGroup": "E-shop",
+  "pickerAdviseValue": "Not sure yet – advise me",
+  "pickerAdviseLabel": "Not sure yet – advise me",
+  "pickerAdvisePrice": "",
   "messageLabel": "Tell us briefly about your business (optional)",
   "messagePlaceholder": "What industry are you in? What do you expect most from this website?",
   "submitBtn": "Submit Inquiry & Get Free Draft →",

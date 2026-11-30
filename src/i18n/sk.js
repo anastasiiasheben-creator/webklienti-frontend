@@ -195,39 +195,12 @@ const sk = {
       "placeholder": "+421 911 111 222"
     }
   ],
-  "packageLabel": "Zvolený balík *",
-  "packagePlaceholder": "— Vyberte si štartovaciu pozíciu —",
-  "packages": [
-    "Landing page — 249 €",
-    "Biznis web na dopyty — 499 €",
-    "E-shop Štart — od 999 €",
-    "E-shop Rast — od 1 490 €",
-    "E-shop na mieru — individuálne"
-  ],
   "intentNote": "Vyberte si balík, ktorý najlepšie sedí vašim aktuálnym cieľom.",
-  "intentCards": [
-    {
-      "value": "Landing page — 249 €",
-      "intent": "Chcem len modernú vizitku",
-      "sub": "Potrebujem reprezentatívnu a rýchlu stránku, aby ma klienti našli na internete.",
-      "price": "249 €",
-      "badge": null
-    },
-    {
-      "value": "Biznis web na dopyty — 499 €",
-      "intent": "Chcem stabilne získavať zákazníkov",
-      "sub": "Potrebujem riešenie navrhnuté na generovanie dopytov, telefonátov a objednávok služieb.",
-      "price": "499 €",
-      "badge": "Najlepšia voľba"
-    },
-    {
-      "value": "E-shop Štart — od 999 €",
-      "intent": "Chcem predávať produkty online",
-      "sub": "Hľadám plnohodnotný, automatizovaný online obchod, ktorý zvládne celý predaj za mňa.",
-      "price": "od 999 €",
-      "badge": null
-    }
-  ],
+  "pickerWebGroup": "Web",
+  "pickerEshopGroup": "E-shop",
+  "pickerAdviseValue": "Ešte neviem – poraďte mi",
+  "pickerAdviseLabel": "Ešte neviem – poraďte mi",
+  "pickerAdvisePrice": "",
   "messageLabel": "Povedzte nám niečo o vašom podnikaní (nepovinné)",
   "messagePlaceholder": "Čomu sa venujete? Čo od nového webu očakávate najviac?",
   "submitBtn": "Odoslať dopyt a získať návrh zdarma →",

@@ -195,39 +195,12 @@ const cz = {
       "placeholder": "+420 777 111 222"
     }
   ],
-  "packageLabel": "Zvolený balíček *",
-  "packagePlaceholder": "— Vyberte si startovací pozici —",
-  "packages": [
-    "Landing page — 6 225 Kč",
-    "Byznys web na poptávky — 12 500 Kč",
-    "E-shop Start — od 25 000 Kč",
-    "E-shop Růst — od 37 000 Kč",
-    "E-shop na míru — individuálně"
-  ],
   "intentNote": "Vyberte si balíček, který nejlépe odpovídá vašim aktuálním cílům.",
-  "intentCards": [
-    {
-      "value": "Landing page — 6 225 Kč",
-      "intent": "Chci jen moderní vizitku",
-      "sub": "Potřebuji reprezentativní a rychlou stránku, aby mě klienti našli na internetu.",
-      "price": "6 225 Kč",
-      "badge": null
-    },
-    {
-      "value": "Byznys web na poptávky — 12 500 Kč",
-      "intent": "Chci stabilně získávat zákazníky",
-      "sub": "Potřebuji řešení navržené pro generování poptávek, telefonátů a objednávek služeb.",
-      "price": "12 500 Kč",
-      "badge": "Nejlepší volba"
-    },
-    {
-      "value": "E-shop Start — od 25 000 Kč",
-      "intent": "Chci prodávat produkty online",
-      "sub": "Hledám plnohodnotný, automatizovaný online obchod, který zvládne celý prodej za mě.",
-      "price": "od 25 000 Kč",
-      "badge": null
-    }
-  ],
+  "pickerWebGroup": "Web",
+  "pickerEshopGroup": "E-shop",
+  "pickerAdviseValue": "Ještě nevím – poraďte mi",
+  "pickerAdviseLabel": "Ještě nevím – poraďte mi",
+  "pickerAdvisePrice": "",
   "messageLabel": "Řekněte nám něco o vašem podnikání (nepovinné)",
   "messagePlaceholder": "Čemu se věnujete? Co od nového webu očekáváte nejvíc?",
   "submitBtn": "Odeslat poptávku a získat návrh zdarma →",

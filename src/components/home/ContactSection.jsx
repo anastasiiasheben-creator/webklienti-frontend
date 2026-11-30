@@ -42,45 +42,80 @@ export default function ContactSection({ t, lang, form, setForm, formStatus, set
                 style={{ width: '100%', padding: '12px 16px', border: `1.5px solid ${C.border}`, borderRadius: 10, fontSize: 15, color: C.text, background: C.white }}
               />
             </div>
-            {/* Intent cards */}
+            {/* Package picker — DESIGN-004 */}
             <div>
-              <p style={{ fontSize: 13, color: C.textSub, marginBottom: 12 }}>{t.intentNote}</p>
-              <div style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-                {t.intentCards.map((card) => {
-                  const selected = form.package === card.value;
-                  return (
-                    <button
-                      key={card.value}
-                      type="button"
-                      onClick={() => setForm(p => ({ ...p, package: card.value }))}
-                      style={{
-                        width: '100%', textAlign: 'left', padding: '14px 16px',
-                        border: selected ? `2px solid ${C.blue}` : `1.5px solid ${C.border}`,
-                        borderRadius: 12, cursor: 'pointer', fontFamily: 'Inter, sans-serif',
-                        background: selected ? 'rgba(37,99,235,0.04)' : C.white,
-                        transition: 'all .15s',
-                        boxShadow: selected ? `0 0 0 3px rgba(37,99,235,0.08)` : 'none',
-                      }}
-                    >
-                      <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}>
-                        <div style={{ flex: 1, minWidth: 0 }}>
-                          <div style={{ display: 'flex', alignItems: 'center', flexWrap: 'wrap', gap: 8, marginBottom: 3 }}>
-                            <span style={{ fontSize: 15, fontWeight: 700, color: selected ? C.blue : C.text }}>{card.intent}</span>
-                            {card.badge && (
-                              <span style={{ fontSize: 11, fontWeight: 700, background: C.blue, color: '#fff', padding: '2px 8px', borderRadius: 999, whiteSpace: 'nowrap' }}>{card.badge}</span>
-                            )}
-                          </div>
-                          <span className="intent-sub" style={{ fontSize: 13, color: C.textSub, lineHeight: 1.4, display: 'block' }}>{card.sub}</span>
-                        </div>
-                        <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexShrink: 0 }}>
-                          <span style={{ fontSize: 15, fontWeight: 700, color: selected ? C.blue : C.text }}>{card.price}</span>
-                          <div style={{ width: 20, height: 20, borderRadius: '50%', flexShrink: 0, border: selected ? `6px solid ${C.blue}` : `2px solid ${C.border}`, background: C.white, transition: 'all .15s' }} />
-                        </div>
-                      </div>
-                    </button>
-                  );
-                })}
-              </div>
+              <p className="cf-picker-note">{t.intentNote}</p>
+
+              <fieldset className="cf-group">
+                <legend className="cf-group-label">{t.pickerWebGroup}</legend>
+                <div className="cf-cards">
+                  {t.cards.map((card) => {
+                    const cardValue = card.name + ' — ' + card.price;
+                    const isSelected = form.package === cardValue;
+                    return (
+                      <label
+                        key={cardValue}
+                        className={`cf-card${isSelected ? ' cf-card--selected' : ''}`}
+                      >
+                        <input
+                          type="radio"
+                          name="cf-package"
+                          value={cardValue}
+                          checked={isSelected}
+                          onChange={() => setForm(p => ({ ...p, package: cardValue }))}
+                          className="cf-radio-input"
+                        />
+                        <span className="cf-card-name">{card.name}</span>
+                        <span className="cf-card-price">{card.price}</span>
+                      </label>
+                    );
+                  })}
+                </div>
+              </fieldset>
+
+              <fieldset className="cf-group">
+                <legend className="cf-group-label">{t.pickerEshopGroup}</legend>
+                <div className="cf-cards">
+                  {t.eshopCards.map((card) => {
+                    const cardValue = card.name + ' — ' + card.price;
+                    const isSelected = form.package === cardValue;
+                    return (
+                      <label
+                        key={cardValue}
+                        className={`cf-card${isSelected ? ' cf-card--selected' : ''}`}
+                      >
+                        <input
+                          type="radio"
+                          name="cf-package"
+                          value={cardValue}
+                          checked={isSelected}
+                          onChange={() => setForm(p => ({ ...p, package: cardValue }))}
+                          className="cf-radio-input"
+                        />
+                        <span className="cf-card-name">{card.name}</span>
+                        <span className="cf-card-price">{card.price}</span>
+                      </label>
+                    );
+                  })}
+                </div>
+              </fieldset>
+
+              <fieldset className="cf-group cf-group--standalone">
+                <legend className="cf-sr-only">{t.intentNote}</legend>
+                <label
+                  className={`cf-card cf-card--full${form.package === t.pickerAdviseValue ? ' cf-card--selected' : ''}`}
+                >
+                  <input
+                    type="radio"
+                    name="cf-package"
+                    value={t.pickerAdviseValue}
+                    checked={form.package === t.pickerAdviseValue}
+                    onChange={() => setForm(p => ({ ...p, package: t.pickerAdviseValue }))}
+                    className="cf-radio-input"
+                  />
+                  <span className="cf-card-name">{t.pickerAdviseLabel}</span>
+                </label>
+              </fieldset>
             </div>
             {/* Message */}
             <div>
