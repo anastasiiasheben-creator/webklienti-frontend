@@ -107,7 +107,6 @@ export default function Blog() {
         <title>Blog – Tipy o webstránkach a SEO | WebKlienti</title>
         <meta name="description" content="Praktické články o tvorbe webstránok, SEO a online marketingu pre malé firmy na Slovensku." />
         <link rel="canonical" href="https://www.webklienti.com/blog" />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
         <script type="application/ld+json">{JSON.stringify(itemListSchema)}</script>
       </Helmet>
 

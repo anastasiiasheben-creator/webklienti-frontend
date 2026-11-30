@@ -15,7 +15,6 @@ export default function Privacy() {
         <meta name="description" content="Zásady ochrany osobných údajov WebKlienti." />
         <meta name="robots" content="noindex, follow" />
         <link rel="canonical" href="https://www.webklienti.com/privacy" />
-        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
       </Helmet>
 
       <style>{`* { box-sizing: border-box; margin: 0; padding: 0; }`}</style>

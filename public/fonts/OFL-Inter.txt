@@ -1,0 +1,2 @@
+Inter font by Rasmus Andersson (https://rsms.me/inter/), licensed under the SIL Open Font License 1.1 (https://openfontlicense.org).
+Self-hosted copy (latin, latin-ext subsets) downloaded from Google Fonts on 2026-11-30.
