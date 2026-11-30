@@ -1,5 +1,6 @@
 import { useParams, Link, Navigate } from 'react-router-dom';
 import SiteHeader from '../components/SiteHeader';
+import SiteFooter from '../components/SiteFooter';
 import { Helmet } from 'react-helmet-async';
 import { newBlogPosts } from '../lib/newBlogPosts';
 
@@ -2287,7 +2288,7 @@ export default function BlogPost() {
     return (
       <div style={{ textAlign: 'center', padding: '100px 40px', fontFamily: "'Inter', sans-serif" }}>
         <h1 style={{ color: C.text }}>Článok nenájdený</h1>
-        <Link to="/blog" style={{ color: C.blue, marginTop: 16, display: 'block' }}>
+        <Link to="/blog" style={{ color: '#B45309', marginTop: 16, display: 'block' }}>
           ← Späť na blog
         </Link>
       </div>
@@ -2436,23 +2437,7 @@ export default function BlogPost() {
         </div>
       </article>
 
-      <footer
-        style={{
-          background: C.dark,
-          color: 'rgba(255,255,255,0.7)',
-          textAlign: 'center',
-          padding: '32px 24px',
-          fontSize: 13,
-        }}
-      >
-        <p style={{ marginBottom: 8 }}>
-          © {new Date().getFullYear()} WebKlienti · Všetky práva vyhradené
-        </p>
-
-        <p style={{ color: 'rgba(255,255,255,0.5)' }}>
-          Profesionálna tvorba webových stránok, SEO optimalizácia a AI riešenia pre firmy na Slovensku.
-        </p>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

@@ -1,5 +1,6 @@
 import { Link, useSearchParams } from 'react-router-dom';
 import SiteHeader from '../components/SiteHeader';
+import SiteFooter from '../components/SiteFooter';
 import { Helmet } from 'react-helmet-async';
 import { newBlogPosts } from '../lib/newBlogPosts';
 
@@ -170,9 +171,7 @@ export default function Blog() {
         </Link>
       </div>
 
-      <footer style={{ background: C.dark, color: 'rgba(255,255,255,0.4)', textAlign: 'center', padding: '32px 24px', fontSize: 13 }}>
-        <p>© {new Date().getFullYear()} Web Klienti · Všetky práva vyhradené</p>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }

@@ -94,8 +94,8 @@ export default function CaseStudySection({ t, lang }) {
 
               <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, flexGrow: 1, alignItems: 'stretch' }}>
                 {/* PRED */}
-                <div style={{ background: '#FEF2F2', border: '1px solid #FECACA', borderRadius: 12, padding: '20px 18px', display: 'flex', flexDirection: 'column' }}>
-                  <div style={{ display: 'inline-block', background: '#FEE2E2', color: '#991B1B', padding: '2px 10px', borderRadius: 100, fontSize: 11, fontWeight: 700, letterSpacing: 1, marginBottom: 14, alignSelf: 'flex-start' }}>
+                <div style={{ background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: 12, padding: '20px 18px', display: 'flex', flexDirection: 'column' }}>
+                  <div style={{ display: 'inline-block', background: '#E2E8F0', color: '#475569', padding: '2px 10px', borderRadius: 100, fontSize: 11, fontWeight: 700, letterSpacing: 1, marginBottom: 14, alignSelf: 'flex-start' }}>
                     {localT.beforeLabel}
                   </div>
                   <p style={{ fontSize: 14, fontWeight: 700, color: C.text, marginBottom: 16 }}>{localT.beforeTitle}</p>
@@ -109,19 +109,19 @@ export default function CaseStudySection({ t, lang }) {
                 </div>
 
                 {/* PO */}
-                <div style={{ background: '#F0FDF4', border: '1.5px solid #86EFAC', borderRadius: 12, padding: '20px 18px', display: 'flex', flexDirection: 'column' }}>
-                  <div style={{ display: 'inline-block', background: '#DCFCE7', color: '#166534', padding: '2px 10px', borderRadius: 100, fontSize: 11, fontWeight: 700, letterSpacing: 1, marginBottom: 14, alignSelf: 'flex-start' }}>
+                <div style={{ background: '#FFFBEB', border: '1.5px solid #FCD34D', borderRadius: 12, padding: '20px 18px', display: 'flex', flexDirection: 'column' }}>
+                  <div style={{ display: 'inline-block', background: '#FEF3C7', color: '#92400E', padding: '2px 10px', borderRadius: 100, fontSize: 11, fontWeight: 700, letterSpacing: 1, marginBottom: 14, alignSelf: 'flex-start' }}>
                     {localT.afterLabel}
                   </div>
                   <p style={{ fontSize: 14, fontWeight: 700, marginBottom: 16 }}>
-                    <a href="https://montwell.sk" target="_blank" rel="noopener noreferrer" style={{ color: C.blue, textDecoration: 'none' }}>
+                    <a href="https://montwell.sk" target="_blank" rel="noopener noreferrer" style={{ color: '#B45309', textDecoration: 'none' }}>
                       {localT.afterTitle} ↗
                     </a>
                   </p>
                   <div style={{ display: 'flex', flexDirection: 'column', gap: 10, flexGrow: 1, justifyContent: 'center' }}>
                     {localT.afterPoints.map((pt, index) => (
                       <div key={index} style={{ fontSize: 13, color: '#166534', display: 'flex', gap: 8, alignItems: 'center' }}>
-                        <span style={{ color: C.green, fontWeight: 700, flexShrink: 0 }}>✓</span> {pt}
+                        <span style={{ color: '#B45309', fontWeight: 700, flexShrink: 0 }}>✓</span> {pt}
                       </div>
                     ))}
                   </div>
@@ -132,11 +132,11 @@ export default function CaseStudySection({ t, lang }) {
           </div>
 
           {/* Result bar */}
-          <div style={{ background: 'rgba(37,99,235,0.05)', border: `1px solid rgba(37,99,235,0.15)`, borderRadius: 12, padding: '14px 20px' }}>
-            <span style={{ fontSize: 14, fontWeight: 700, color: C.blue }}>{localT.result}</span>
+          <div style={{ background: 'rgba(251,191,36,0.10)', border: '1px solid rgba(180,83,9,0.25)', borderRadius: 12, padding: '14px 20px' }}>
+            <span style={{ fontSize: 14, fontWeight: 700, color: '#B45309' }}>{localT.result}</span>
           </div>
           {lang === 'sk' && (
-            <Link to="/blog/spolupraca-s-montwell-webstranka" style={{ display: 'inline-block', marginTop: 16, color: C.blue, fontWeight: 700, textDecoration: 'none' }}>
+            <Link to="/blog/spolupraca-s-montwell-webstranka" style={{ display: 'inline-block', marginTop: 16, color: '#B45309', fontWeight: 700, textDecoration: 'none' }}>
               {localT.caseStudyLinkText}
             </Link>
           )}
@@ -191,7 +191,7 @@ export default function CaseStudySection({ t, lang }) {
                 <path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" fill="#FBBC05"/>
                 <path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/>
               </svg>
-              <span style={{ fontSize: 13, color: C.blue, fontWeight: 600 }}>Google Business</span>
+              <span style={{ fontSize: 13, color: '#B45309', fontWeight: 600 }}>Google Business</span>
             </div>
           </a>
 

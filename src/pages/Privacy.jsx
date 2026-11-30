@@ -1,4 +1,5 @@
 import SiteHeader from '../components/SiteHeader';
+import SiteFooter from '../components/SiteFooter';
 import { Helmet } from 'react-helmet-async';
 
 const C = {
@@ -28,12 +29,12 @@ export default function Privacy() {
       <div style={{ maxWidth: 760, margin: '0 auto', padding: '56px 40px 64px' }}>
 
         {[
-          { num: '1.', title: 'Prevádzkovateľ', content: (<><p>Prevádzkovateľom webovej stránky www.webklienti.com je:</p><p style={{ marginTop: 12 }}><strong>Ing. A. Sheben – WebKlienti</strong><br />Ulica Mozartova 5652/12, 917 08 Trnava, Slovenská republika<br />IČO: 56360495 · DIČ: 1087134598<br />E-mail: <a href="mailto:info@webklienti.com" style={{ color: C.blue }}>info@webklienti.com</a><br />Tel.: <a href="tel:+421907890600" style={{ color: C.blue }}>+421 907 890 600</a></p></>) },
+          { num: '1.', title: 'Prevádzkovateľ', content: (<><p>Prevádzkovateľom webovej stránky www.webklienti.com je:</p><p style={{ marginTop: 12 }}><strong>Ing. A. Sheben – WebKlienti</strong><br />Ulica Mozartova 5652/12, 917 08 Trnava, Slovenská republika<br />IČO: 56360495 · DIČ: 1087134598<br />E-mail: <a href="mailto:info@webklienti.com" style={{ color: '#B45309' }}>info@webklienti.com</a><br />Tel.: <a href="tel:+421907890600" style={{ color: '#B45309' }}>+421 907 890 600</a></p></>) },
           { num: '2.', title: 'Aké údaje zbierame', content: (<><p>Pri vyplnení objednávkového formulára zbierame:</p><ul style={{ paddingLeft: 24, marginTop: 12 }}>{['Meno a priezvisko', 'E-mailovú adresu', 'Telefónne číslo', 'Informácie o požadovanej službe'].map(i => <li key={i} style={{ marginBottom: 6 }}>{i}</li>)}</ul></>) },
           { num: '3.', title: 'Účel spracovania', content: (<><p>Vaše osobné údaje spracúvame výlučne za účelom:</p><ul style={{ paddingLeft: 24, marginTop: 12 }}>{['Odpovedania na váš dopyt a zaslania cenovej ponuky', 'Plnenia zmluvného vzťahu (ak dôjde k uzavretiu zmluvy)', 'Vedenia účtovnej evidencie v zmysle zákona č. 431/2002 Z. z.'].map(i => <li key={i} style={{ marginBottom: 6 }}>{i}</li>)}</ul></>) },
           { num: '4.', title: 'Právny základ', content: <p>Spracovanie je nevyhnutné na splnenie predzmluvných opatrení (čl. 6 ods. 1 písm. b) GDPR) a na základe vášho súhlasu (čl. 6 ods. 1 písm. a) GDPR).</p> },
           { num: '5.', title: 'Uchovávanie údajov', content: <p>Vaše osobné údaje uchovávame po dobu trvania zmluvného vzťahu a 5 rokov po jeho ukončení v súlade so zákonom č. 431/2002 Z. z. o účtovníctve.</p> },
-          { num: '6.', title: 'Vaše práva', content: (<><p>Máte právo:</p><ul style={{ paddingLeft: 24, marginTop: 12 }}>{['Požiadať o prístup k svojim osobným údajom', 'Požiadať o opravu alebo vymazanie údajov', 'Namietať proti spracovaniu', 'Požiadať o prenosnosť údajov', 'Podať sťažnosť na Úrad na ochranu osobných údajov SR (www.uoou.sk)'].map(i => <li key={i} style={{ marginBottom: 6 }}>{i}</li>)}</ul><p style={{ marginTop: 12 }}>Žiadosti posielajte na: <a href="mailto:info@webklienti.com" style={{ color: C.blue, fontWeight: 600 }}>info@webklienti.com</a></p></>) },
+          { num: '6.', title: 'Vaše práva', content: (<><p>Máte právo:</p><ul style={{ paddingLeft: 24, marginTop: 12 }}>{['Požiadať o prístup k svojim osobným údajom', 'Požiadať o opravu alebo vymazanie údajov', 'Namietať proti spracovaniu', 'Požiadať o prenosnosť údajov', 'Podať sťažnosť na Úrad na ochranu osobných údajov SR (www.uoou.sk)'].map(i => <li key={i} style={{ marginBottom: 6 }}>{i}</li>)}</ul><p style={{ marginTop: 12 }}>Žiadosti posielajte na: <a href="mailto:info@webklienti.com" style={{ color: '#B45309', fontWeight: 600 }}>info@webklienti.com</a></p></>) },
           { num: '7.', title: 'Cookies', content: (<><p>Naša stránka používa nasledovné typy cookies:</p><ul style={{ paddingLeft: 24, marginTop: 12 }}><li style={{ marginBottom: 6 }}><strong>Nevyhnutné cookies</strong> – zabezpečujú základné funkcie stránky.</li><li style={{ marginBottom: 6 }}><strong>Analytické cookies (voliteľné)</strong> – Google Analytics, ak ste dali súhlas.</li></ul></>) },
           { num: '8.', title: 'Tretie strany', content: <p>Vaše údaje nepredávame ani neposkytujeme tretím stranám za komerčným účelom.</p> },
           { num: '9.', title: 'Zmeny zásad', content: <p>Tieto zásady môžeme priebežne aktualizovať. Aktuálna verzia je vždy dostupná na tejto stránke.</p> },
@@ -48,9 +49,7 @@ export default function Privacy() {
         ))}
       </div>
 
-      <footer style={{ background: C.dark, color: 'rgba(255,255,255,0.4)', textAlign: 'center', padding: '32px 24px', fontSize: 13 }}>
-        <p>© 2025 Web Klienti · Ing. A. Sheben · Trnava · Slovensko</p>
-      </footer>
+      <SiteFooter />
     </div>
   );
 }
