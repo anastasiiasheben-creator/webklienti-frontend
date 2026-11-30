@@ -54,9 +54,9 @@ const HERO_TRUST = {
 function PageHeader({ meta, lang, t, page, onCta }) {
   return (
     <div className="sec-dark hero-dark" style={{ padding: '96px 24px 80px', textAlign: 'center' }}>
-      <div style={{ maxWidth: 860, margin: '0 auto', position: 'relative', zIndex: 1 }}>
+      <div style={{ maxWidth: 1200, margin: '0 auto', position: 'relative', zIndex: 1 }}>
         <p className="section-label">{meta.nav}</p>
-        <h1 className="hero-h1" style={{ fontSize: 'clamp(36px, 5.5vw, 64px)', marginBottom: 20 }}>{meta.h1}</h1>
+        <h1 className="hero-h1" style={{ fontSize: 'clamp(32px, 4.4vw, 60px)', marginBottom: 20 }}>{meta.h1}</h1>
         <p className="hero-sub" style={{ margin: '0 auto 32px', maxWidth: 680 }}>{meta.intro}</p>
         {page !== 'kontakt' && (
           <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 28 }}>
