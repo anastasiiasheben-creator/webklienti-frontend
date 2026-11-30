@@ -82,7 +82,7 @@ const cz = {
     },
     {
       "tag": "Growth",
-      "badge": "Nejpopulárnější",
+      "badge": "Doporučujeme",
       "name": "Byznys web na poptávky",
       "price": "12 500 Kč",
       "forWhom": "Nejlepší poměr cena/výsledek pro stabilní firmy na trhu",

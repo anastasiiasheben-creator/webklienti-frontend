@@ -82,7 +82,7 @@ const en = {
     },
     {
       "tag": "Growth",
-      "badge": "Most Popular",
+      "badge": "Recommended",
       "name": "Business Website",
       "price": "499 €",
       "forWhom": "Best value for established companies looking to dominate local markets",

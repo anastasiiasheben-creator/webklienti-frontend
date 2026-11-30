@@ -82,7 +82,7 @@ const sk = {
     },
     {
       "tag": "Growth",
-      "badge": "Najpopulárnejšie",
+      "badge": "Odporúčame",
       "name": "Biznis web na dopyty",
       "price": "499 €",
       "forWhom": "Pre stabilné firmy, ktoré chcú dominovať na lokálnom trhu",
