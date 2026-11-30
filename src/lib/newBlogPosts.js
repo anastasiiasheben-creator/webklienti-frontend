@@ -739,10 +739,11 @@ Vo WebKlienti odovzdávame web až po kontrole kľúčových bodov. Ak chcete ma
   {
     slug: 'spolupraca-s-montwell-webstranka',
     title: 'Spolupráca s Montwell: čo priniesla nová webstránka',
-    metaTitle: 'Montwell case study: webstránka a SEO výsledky za 3 mesiace',
+    metaTitle: 'Montwell case study: 822 zobrazení v Google za 5 mesiacov bez reklamy',
     excerpt: 'Case study spolupráce WebKlientov s Montwell: nová webstránka, slovenská a nemecká verzia a organické výsledky Google za prvé 3 mesiace.',
     date: '21. septembra 2026',
     iso: '2026-09-21',
+    modified: '2026-11-30',
     readTime: '7 min čítania',
     content: `Dobrá case study nemá byť iba zoznam pekných obrazoviek. Má ukázať, aký problém firma riešila, čo sa na webe zmenilo a čo sa dá po spustení reálne zmerať. Príkladom je spolupráca WebKlientov s Montwell, firmou, ktorá pred vytvorením webu komunikovala najmä cez Instagram.
 
@@ -781,6 +782,19 @@ Web existuje približne tri mesiace. Od začiatku neboli spustené Google Ads ka
 Podľa Google Search Console sa web počas prvých troch mesiacov zobrazil vo výsledkoch Google **321-krát** a získal **57 organických kliknutí**. Priemerná miera prekliknutia bola **17,8 %** a priemerná pozícia **6,6**.
 
 Priemerná pozícia 6,6 znamená, že web sa v sledovanom období zobrazoval v priemere na prvej stránke výsledkov Google. Najvýkonnejší bol značkový dopyt „montwell“, ktorý priniesol 36 kliknutí zo 66 zobrazení.
+
+## Aktualizácia: výsledky po 5 mesiacoch (november 2026)
+
+Od spustenia webu (27. júna – 28. novembra 2026) a stále bez Google Ads ukazuje Google Search Console tieto čísla:
+
+- **822 zobrazení** vo výsledkoch Google (po 3 mesiacoch to bolo 321)
+- **93 organických kliknutí** (po 3 mesiacoch 57)
+- priemerná miera prekliknutia **11,3 %**
+- priemerná pozícia približne **8** – stále prvá strana výsledkov
+
+Najdôležitejší je trend: web sa v júli zobrazil 46-krát, v novembri už **222-krát za mesiac**. Google mu teda dôveruje čoraz viac.
+
+Kliknutia prišli zo Slovenska (73), Nemecka (7), Česka (6) a Rakúska (5) – nemecká verzia webu teda prináša návštevníkov aj zo zahraničia. Väčšina kliknutí je zatiaľ z hľadania názvu firmy „montwell“; to je pri novom webe bežné. Ďalším krokom je získať viac návštev z všeobecných hľadaní, napríklad „montáž nábytku Bratislava“, kde je web zatiaľ okolo 11. – 12. pozície.
 
 ## Ktoré stránky získali najviac návštev
 
