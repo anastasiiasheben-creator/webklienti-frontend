@@ -78,3 +78,41 @@
 }
 
 .btn-lg { height: auto !important; min-height: 56px; padding-top: 14px !important; padding-bottom: 14px !important; text-align: center; line-height: 1.3; }
+
+/* CENNÍK: Weby + E-shopy (DESIGN-002) */
+.price-group { scroll-margin-top: 80px; }
+.price-group-h { font-size: clamp(24px, 3vw, 32px); font-weight: 800; letter-spacing: -0.025em; color: #fff; margin-bottom: 32px; }
+.pack-grid { display: grid; gap: 28px; align-items: stretch; }
+.pack-grid--2 { grid-template-columns: repeat(2, 1fr); max-width: 860px; }
+.pack-grid--3 { grid-template-columns: repeat(3, 1fr); }
+.pack-grid .pack { padding-top: 44px; }
+.eshop-teaser { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 40px; padding: 26px 32px; max-width: 860px; border: 1px solid rgba(251, 191, 36, 0.3); border-radius: 20px; background: rgba(251, 191, 36, 0.06); font-size: 17px; font-weight: 600; color: #fff; }
+.eshop-teaser .btn-ghost { flex-shrink: 0; }
+@media (max-width: 959px) {
+  .pack-grid--3 { grid-template-columns: repeat(2, 1fr); }
+  .pack-grid--3 .pack:nth-child(3) { grid-column: span 2; }
+}
+@media (max-width: 640px) {
+  .pack-grid--2, .pack-grid--3 { grid-template-columns: 1fr; gap: 24px; }
+  .pack-grid--3 .pack:nth-child(3) { grid-column: auto; }
+  .eshop-teaser { flex-direction: column; align-items: stretch; padding: 22px 20px; }
+}
+
+/* Rozbaľovacie menu Cenník */
+.nav-dd { position: relative; }
+.nav-dd-btn { display: inline-flex; align-items: center; gap: 6px; }
+.nav-dd-btn svg { transition: transform .15s; }
+.nav-dd:hover .nav-dd-btn svg, .nav-dd:focus-within .nav-dd-btn svg { transform: rotate(180deg); }
+.nav-dd-menu { position: absolute; top: 100%; left: 50%; transform: translateX(-50%); padding-top: 8px; display: none; z-index: 120; }
+.nav-dd:hover .nav-dd-menu, .nav-dd:focus-within .nav-dd-menu { display: block; }
+.nav-dd-menu div { background: #111833; border: 1px solid var(--line); border-radius: 14px; padding: 8px; min-width: 190px; box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45); }
+.nav-dd-menu a { display: block; padding: 10px 14px; border-radius: 8px; font-size: 15px; font-weight: 600; color: var(--text-d); text-decoration: none; white-space: nowrap; }
+.nav-dd-menu a:hover, .nav-dd-menu a:focus-visible { background: rgba(255, 255, 255, 0.07); color: #fff; }
+.nav-sub { display: block; color: #94A3B8 !important; font-size: 16px !important; padding: 6px 0 6px 18px !important; border-left: 2px solid rgba(255, 255, 255, 0.12); margin-left: 4px; text-decoration: none; }
+#pricing .pricing-head { text-align: center; }
+#pricing .pricing-head .sec-sub { margin-left: auto; margin-right: auto; }
+.price-group-h { text-align: center; }
+.price-group > .sec-sub { margin-left: auto !important; margin-right: auto !important; text-align: center; }
+.pack-grid--2, .eshop-teaser { margin-left: auto; margin-right: auto; }
+.pack ul { align-content: start; }
+.pack-price.pack-price-text { font-size: 30px; padding-top: 10px; color: var(--text-d); }

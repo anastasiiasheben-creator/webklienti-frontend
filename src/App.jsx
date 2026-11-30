@@ -38,6 +38,12 @@ const T = { sk, cz, en };
 const EMPTY_FORM = { name: '', email: '', phone: '', website: '', package: '', message: '', consent: false };
 const NAV_PAGES = ['cennik', 'referencie', 'o-nas'];
 const HOME_LABEL = { sk: 'Domov', cz: 'Domů', en: 'Home' };
+const PRICE_SUB = {
+  sk: [['/cennik#weby', 'Weby'], ['/cennik#eshopy', 'E-shopy']],
+  cz: [['/cennik#weby', 'Weby'], ['/cennik#eshopy', 'E-shopy']],
+  en: [['/cennik#weby', 'Websites'], ['/cennik#eshopy', 'Online stores']],
+};
+const Chevron = () => <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg>;
 
 const HERO_TRUST = {
   sk: ['Návrh zdarma do 24 hodín', 'Pevná cena bez skrytých poplatkov', 'Komunikujete priamo s tvorcom webu'],
@@ -265,7 +271,14 @@ function SitePage({ page = 'home' }) {
         </Link>
         <div style={{ display: 'flex', gap: 8, alignItems: 'center' }} className="desktop-nav nav-links-center">
           <Link to="/" className="nav-link" aria-current={pathname === '/' ? 'page' : undefined}>{HOME_LABEL[lang]}</Link>
-          {NAV_PAGES.map(k => (
+          {NAV_PAGES.map(k => k === 'cennik' ? (
+            <div key={k} className="nav-dd">
+              <Link to={PAGE_META[k].route} className="nav-link nav-dd-btn" aria-haspopup="true" aria-current={pathname === PAGE_META[k].route ? 'page' : undefined}>{PAGE_META[k][lang].nav}<Chevron /></Link>
+              <div className="nav-dd-menu"><div>
+                {PRICE_SUB[lang].map(([to, label]) => <Link key={to} to={to} onClick={e => e.currentTarget.blur()}>{label}</Link>)}
+              </div></div>
+            </div>
+          ) : (
             <Link key={k} to={PAGE_META[k].route} className="nav-link" aria-current={pathname === PAGE_META[k].route ? 'page' : undefined}>{PAGE_META[k][lang].nav}</Link>
           ))}
           {lang === 'sk' && <Link to="/blog" className="nav-link">Blog</Link>}
@@ -292,7 +305,10 @@ function SitePage({ page = 'home' }) {
       {menuOpen && (
         <div style={{ position: 'fixed', top: 64, left: 0, right: 0, zIndex: 99, background: '#0B1020', padding: '20px 24px', display: 'flex', flexDirection: 'column', gap: 16, borderBottom: '1px solid rgba(255,255,255,0.10)' }}>
           {['home', ...NAV_PAGES, ...(lang === 'sk' ? ['blog'] : []), 'kontakt'].map(k => (
-            <Link key={k} to={k === 'home' ? '/' : k === 'blog' ? '/blog' : PAGE_META[k].route} onClick={() => setMenuOpen(false)} style={{ color: '#fff', textDecoration: 'none', fontSize: 18, fontWeight: 600, padding: '8px 0' }}>{k === 'home' ? HOME_LABEL[lang] : k === 'blog' ? 'Blog' : PAGE_META[k][lang].nav}</Link>
+            <div key={k}>
+              <Link to={k === 'home' ? '/' : k === 'blog' ? '/blog' : PAGE_META[k].route} onClick={() => setMenuOpen(false)} style={{ display: 'block', color: '#fff', textDecoration: 'none', fontSize: 18, fontWeight: 600, padding: '8px 0' }}>{k === 'home' ? HOME_LABEL[lang] : k === 'blog' ? 'Blog' : PAGE_META[k][lang].nav}</Link>
+              {k === 'cennik' && PRICE_SUB[lang].map(([to, label]) => <Link key={to} to={to} onClick={() => setMenuOpen(false)} className="nav-sub">{label}</Link>)}
+            </div>
           ))}
           <a href="tel:+421907890600" className="nav-phone" style={{ fontSize: 16, padding: '8px 0' }}>
             <FaPhoneAlt size={14} style={{ color: C.blue }} /> +421 907 890 600
@@ -314,7 +330,7 @@ function SitePage({ page = 'home' }) {
           <ProblemSection t={t} />
           <AgitationStrip t={t} />
           <SolutionSection t={t} lang={lang} onCta={() => scrollTo('contact')} />
-          <PricingSection t={t} onSelectPackage={handleSelectPackage} />
+          <PricingSection t={t} onSelectPackage={handleSelectPackage} home />
           <AboutSection lang={lang} />
           <FAQSection t={t} openFaq={openFaq} setOpenFaq={setOpenFaq} />
         </>)}

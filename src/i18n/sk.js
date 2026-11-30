@@ -96,20 +96,62 @@ const sk = {
       ],
       "featured": true,
       "dark": false
+    }
+  ],
+  "webGroup": "Webové stránky",
+  "eshopGroup": "E-shopy",
+  "eshopNote": "Cena e-shopu závisí hlavne od počtu produktov a prepojení (platby, doprava, účtovníctvo, sklad). Presnú cenu vám povieme po krátkom rozhovore.",
+  "eshopTeaser": "Predávate produkty? E-shopy od 999 €",
+  "eshopTeaserLink": "Pozrieť ceny e-shopov →",
+  "eshopCards": [
+    {
+      "tag": "E-shop Štart",
+      "badge": "Na štart",
+      "name": "E-shop Štart",
+      "price": "od 999 €",
+      "forWhom": "Pre začínajúce obchody s menšou ponukou produktov",
+      "features": [
+        "Všetko z balíka Biznis web +",
+        "Do 100 produktov (vložíme ich za vás)",
+        "Platby kartou cez overenú platobnú bránu",
+        "Nastavenie dopravy a doručenia",
+        "Automatické faktúry k objednávkam",
+        "Správa objednávok a zákazníkov + zaškolenie",
+        "Kompletné odovzdanie do 14 pracovných dní"
+      ],
+      "featured": true,
+      "dark": true
     },
     {
-      "tag": "Performance",
-      "badge": "Predajný stroj",
-      "name": "Kompletný E-shop",
-      "price": "999 €",
-      "forWhom": "Pre ambiciózne projekty pripravené predávať produkty online",
+      "tag": "E-shop Rast",
+      "badge": null,
+      "name": "E-shop Rast",
+      "price": "od 1 490 €",
+      "forWhom": "Pre obchody s väčším sortimentom a variantmi produktov",
       "features": [
-        "Všetko z balíka Biznis +",
-        "Plne funkčný e-shop s kapacitou do 500 produktov",
-        "Integrácia overených platobných brán (karty, Apple Pay)",
-        "Automatické generovanie faktúr a prepojenie na sklad",
-        "Prehľadný systém na správu objednávok a zákazníkov",
-        "Kompletné odovzdanie do 14 pracovných dní"
+        "Všetko z balíka E-shop Štart +",
+        "Stovky produktov, varianty (veľkosť, farba) a filtre",
+        "Import produktov z Excelu alebo starého e-shopu",
+        "Prepojenie na dopravcov (Packeta, DPD a ďalší)",
+        "Prepojenie na fakturáciu / účtovníctvo (napr. SuperFaktúra)",
+        "Zľavové kupóny a XML feedy pre porovnávače cien",
+        "Termín podľa rozsahu"
+      ],
+      "featured": false,
+      "dark": true
+    },
+    {
+      "tag": "Na mieru",
+      "badge": null,
+      "name": "E-shop na mieru",
+      "price": "individuálne",
+      "forWhom": "Pre zložitejšie projekty a rastúce firmy",
+      "features": [
+        "Prepojenie na sklad / ERP",
+        "Viac jazykov a mien",
+        "B2B a veľkoobchodné ceny",
+        "Funkcie na mieru podľa zadania",
+        "Cenová ponuka po analýze projektu"
       ],
       "featured": false,
       "dark": true
@@ -158,7 +200,9 @@ const sk = {
   "packages": [
     "Landing page — 249 €",
     "Biznis web na dopyty — 499 €",
-    "Kompletný E-shop — 999 €"
+    "E-shop Štart — od 999 €",
+    "E-shop Rast — od 1 490 €",
+    "E-shop na mieru — individuálne"
   ],
   "intentNote": "Vyberte si balík, ktorý najlepšie sedí vašim aktuálnym cieľom.",
   "intentCards": [
@@ -177,10 +221,10 @@ const sk = {
       "badge": "Najlepšia voľba"
     },
     {
-      "value": "Kompletný E-shop — 999 €",
+      "value": "E-shop Štart — od 999 €",
       "intent": "Chcem predávať produkty online",
       "sub": "Hľadám plnohodnotný, automatizovaný online obchod, ktorý zvládne celý predaj za mňa.",
-      "price": "999 €",
+      "price": "od 999 €",
       "badge": null
     }
   ],

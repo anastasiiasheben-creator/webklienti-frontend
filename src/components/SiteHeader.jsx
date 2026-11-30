@@ -13,6 +13,8 @@ export const SITE_LINKS = [
   { to: '/kontakt', label: 'Kontakt' },
 ];
 
+const PRICE_SUB = [['/cennik#weby', 'Weby'], ['/cennik#eshopy', 'E-shopy']];
+
 const CSS = `
   .sh-link { color: #CBD5E1; font-size: 15px; font-weight: 500; text-decoration: none; padding: 8px 12px; border-radius: 8px; transition: color .15s, background .15s; }
   .sh-link:hover, .sh-link[aria-current="page"] { color: #fff; background: rgba(255,255,255,0.08); }
@@ -35,7 +37,12 @@ export default function SiteHeader() {
           <span style={{ fontWeight: 800, fontSize: 18, color: '#fff' }}>Web<span style={{ color: '#FBBF24' }}>Klienti</span></span>
         </Link>
         <div className="sh-desktop" role="navigation" aria-label="Hlavná navigácia" style={{ display: 'flex', gap: 4 }}>
-          {SITE_LINKS.map((l) => <Link key={l.to} to={l.to} className="sh-link" aria-current={current(l.to)}>{l.label}</Link>)}
+          {SITE_LINKS.map((l) => l.to === '/cennik' ? (
+            <div key={l.to} className="nav-dd">
+              <Link to={l.to} className="sh-link nav-dd-btn" aria-haspopup="true" aria-current={current(l.to)}>{l.label}<svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg></Link>
+              <div className="nav-dd-menu"><div>{PRICE_SUB.map(([to, label]) => <Link key={to} to={to}>{label}</Link>)}</div></div>
+            </div>
+          ) : <Link key={l.to} to={l.to} className="sh-link" aria-current={current(l.to)}>{l.label}</Link>)}
         </div>
         <div className="sh-desktop" style={{ display: 'flex', gap: 20, alignItems: 'center' }}>
           <a href="tel:+421907890600" style={{ display: 'flex', alignItems: 'center', gap: 6, color: '#fff', textDecoration: 'none', fontSize: 14, fontWeight: 600 }}>
@@ -50,7 +57,10 @@ export default function SiteHeader() {
       {open && (
         <div style={{ position: 'fixed', top: 64, left: 0, right: 0, zIndex: 99, background: '#0B1020', padding: '20px 24px', display: 'flex', flexDirection: 'column', gap: 12, borderBottom: '1px solid rgba(255,255,255,0.10)' }}>
           {SITE_LINKS.map((l) => (
-            <Link key={l.to} to={l.to} onClick={() => setOpen(false)} style={{ color: '#fff', textDecoration: 'none', fontSize: 18, fontWeight: 600, padding: '6px 0' }}>{l.label}</Link>
+            <div key={l.to}>
+              <Link to={l.to} onClick={() => setOpen(false)} style={{ display: 'block', color: '#fff', textDecoration: 'none', fontSize: 18, fontWeight: 600, padding: '6px 0' }}>{l.label}</Link>
+              {l.to === '/cennik' && PRICE_SUB.map(([to, label]) => <Link key={to} to={to} onClick={() => setOpen(false)} className="nav-sub">{label}</Link>)}
+            </div>
           ))}
           <a href="tel:+421907890600" style={{ color: '#fff', textDecoration: 'none', fontSize: 16, fontWeight: 600, padding: '6px 0' }}>📞 +421 907 890 600</a>
           <Link to="/kontakt" onClick={() => setOpen(false)} className="sh-cta" style={{ justifyContent: 'center', height: 48 }}>Získať návrh zdarma</Link>

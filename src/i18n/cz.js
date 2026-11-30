@@ -96,20 +96,62 @@ const cz = {
       ],
       "featured": true,
       "dark": false
+    }
+  ],
+  "webGroup": "Webové stránky",
+  "eshopGroup": "E-shopy",
+  "eshopNote": "Cena e-shopu závisí hlavně na počtu produktů a propojeních (platby, doprava, účetnictví, sklad). Přesnou cenu vám řekneme po krátkém rozhovoru.",
+  "eshopTeaser": "Prodáváte produkty? E-shopy od 25 000 Kč",
+  "eshopTeaserLink": "Zobrazit ceny e-shopů →",
+  "eshopCards": [
+    {
+      "tag": "E-shop Start",
+      "badge": "Na start",
+      "name": "E-shop Start",
+      "price": "od 25 000 Kč",
+      "forWhom": "Pro začínající obchody s menší nabídkou produktů",
+      "features": [
+        "Vše z balíčku Byznys web +",
+        "Do 100 produktů (vložíme je za vás)",
+        "Platby kartou přes ověřenou platební bránu",
+        "Nastavení dopravy a doručení",
+        "Automatické faktury k objednávkám",
+        "Správa objednávek a zákazníků + zaškolení",
+        "Kompletní odevzdání do 14 pracovních dnů"
+      ],
+      "featured": true,
+      "dark": true
     },
     {
-      "tag": "Performance",
-      "badge": "Prodejní stroj",
-      "name": "Kompletní E-shop",
-      "price": "25 000 Kč",
-      "forWhom": "Pro ambiciózní projekty připravené prodávat produkty online",
+      "tag": "E-shop Růst",
+      "badge": null,
+      "name": "E-shop Růst",
+      "price": "od 37 000 Kč",
+      "forWhom": "Pro obchody s větším sortimentem a variantami produktů",
       "features": [
-        "Vše z balíčku Byznys +",
-        "Plně funkční e-shop s kapacitou do 500 produktů",
-        "Integrace ověřených platebních bran (karty, Apple Pay)",
-        "Automatické generování faktur a propojení na sklad",
-        "Přehledný systém pro správu objednávek a zákazníků",
-        "Kompletní odevzdání do 14 pracovních dnů"
+        "Vše z balíčku E-shop Start +",
+        "Stovky produktů, varianty (velikost, barva) a filtry",
+        "Import produktů z Excelu nebo starého e-shopu",
+        "Propojení na dopravce (Zásilkovna, PPL, DPD)",
+        "Propojení na fakturaci / účetnictví (např. Fakturoid)",
+        "Slevové kupóny a XML feedy pro srovnávače cen",
+        "Termín podle rozsahu"
+      ],
+      "featured": false,
+      "dark": true
+    },
+    {
+      "tag": "Na míru",
+      "badge": null,
+      "name": "E-shop na míru",
+      "price": "individuálně",
+      "forWhom": "Pro složitější projekty a rostoucí firmy",
+      "features": [
+        "Propojení na sklad / ERP",
+        "Více jazyků a měn",
+        "B2B a velkoobchodní ceny",
+        "Funkce na míru podle zadání",
+        "Cenová nabídka po analýze projektu"
       ],
       "featured": false,
       "dark": true
@@ -158,7 +200,9 @@ const cz = {
   "packages": [
     "Landing page — 6 225 Kč",
     "Byznys web na poptávky — 12 500 Kč",
-    "Kompletní E-shop — 25 000 Kč"
+    "E-shop Start — od 25 000 Kč",
+    "E-shop Růst — od 37 000 Kč",
+    "E-shop na míru — individuálně"
   ],
   "intentNote": "Vyberte si balíček, který nejlépe odpovídá vašim aktuálním cílům.",
   "intentCards": [
@@ -177,10 +221,10 @@ const cz = {
       "badge": "Nejlepší volba"
     },
     {
-      "value": "Kompletní E-shop — 25 000 Kč",
+      "value": "E-shop Start — od 25 000 Kč",
       "intent": "Chci prodávat produkty online",
       "sub": "Hledám plnohodnotný, automatizovaný online obchod, který zvládne celý prodej za mě.",
-      "price": "25 000 Kč",
+      "price": "od 25 000 Kč",
       "badge": null
     }
   ],

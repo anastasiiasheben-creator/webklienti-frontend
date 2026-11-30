@@ -96,20 +96,62 @@ const en = {
       ],
       "featured": true,
       "dark": false
+    }
+  ],
+  "webGroup": "Websites",
+  "eshopGroup": "Online stores",
+  "eshopNote": "The price of an online store depends mainly on the number of products and integrations (payments, shipping, accounting, inventory). We give you an exact price after a short call.",
+  "eshopTeaser": "Selling products? Online stores from 999 €",
+  "eshopTeaserLink": "See online store prices →",
+  "eshopCards": [
+    {
+      "tag": "Store Start",
+      "badge": "To get started",
+      "name": "E-shop Start",
+      "price": "from 999 €",
+      "forWhom": "For new shops with a smaller product range",
+      "features": [
+        "Everything in the Business website +",
+        "Up to 100 products (we enter them for you)",
+        "Card payments via a trusted payment gateway",
+        "Shipping and delivery setup",
+        "Automatic invoices for orders",
+        "Order and customer management + training",
+        "Complete handover within 14 business days"
+      ],
+      "featured": true,
+      "dark": true
     },
     {
-      "tag": "Performance",
-      "badge": "Sales Machine",
-      "name": "Full E-Commerce Store",
-      "price": "999 €",
-      "forWhom": "For ambitious brands ready to sell products and scale revenue online",
+      "tag": "Store Growth",
+      "badge": null,
+      "name": "E-shop Growth",
+      "price": "from 1 490 €",
+      "forWhom": "For shops with a larger range and product variants",
       "features": [
-        "Everything in the Business package +",
-        "Fully scalable e-commerce engine hosting up to 500 products",
-        "Secure payment gateways integration (Stripe, Cards, Apple Pay)",
-        "Automated PDF invoicing and real-time inventory management",
-        "Intuitive dashboard for tracking orders and customer data",
-        "Complete delivery and handover within 14 business days"
+        "Everything in E-shop Start +",
+        "Hundreds of products, variants (size, colour) and filters",
+        "Product import from Excel or your old store",
+        "Carrier integrations (Packeta, DPD and more)",
+        "Invoicing / accounting integration",
+        "Discount coupons and XML feeds for price comparison sites",
+        "Timeline based on scope"
+      ],
+      "featured": false,
+      "dark": true
+    },
+    {
+      "tag": "Custom",
+      "badge": null,
+      "name": "Custom e-shop",
+      "price": "on request",
+      "forWhom": "For complex projects and growing companies",
+      "features": [
+        "Inventory / ERP integration",
+        "Multiple languages and currencies",
+        "B2B and wholesale prices",
+        "Custom features to your brief",
+        "Quote after project analysis"
       ],
       "featured": false,
       "dark": true
@@ -158,7 +200,9 @@ const en = {
   "packages": [
     "Landing Page — 249 €",
     "Business Lead Generator — 499 €",
-    "Full E-Commerce Store — 999 €"
+    "E-shop Start — from 999 €",
+    "E-shop Growth — from 1 490 €",
+    "Custom e-shop — on request"
   ],
   "intentNote": "Choose the package that best fits your current goals.",
   "intentCards": [
@@ -177,10 +221,10 @@ const en = {
       "badge": "Best Value"
     },
     {
-      "value": "Full E-Commerce Store — 999 €",
+      "value": "E-shop Start — from 999 €",
       "intent": "I want to sell products online",
       "sub": "I am looking for a fully automated, standalone online store that handles sales securely 24/7.",
-      "price": "999 €",
+      "price": "from 999 €",
       "badge": null
     }
   ],
