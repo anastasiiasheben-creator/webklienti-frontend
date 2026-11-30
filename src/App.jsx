@@ -20,6 +20,8 @@ import PricingSection from './components/home/PricingSection';
 import { RiskSection, FAQSection, FinalCtaSection } from './components/home/MiscSections';
 import ContactSection from './components/home/ContactSection';
 import AboutSection from './components/home/AboutSection';
+import ResultsTicker from './components/home/ResultsTicker';
+import './design.css';
 
 const Blog = lazy(() => import('./pages/Blog'));
 const Privacy = lazy(() => import('./pages/Privacy'));
@@ -45,21 +47,21 @@ const HERO_TRUST = {
 
 function PageHeader({ meta, lang, t, page, onCta }) {
   return (
-    <div style={{ background: `linear-gradient(180deg, ${C.white} 0%, #EFF6FF 100%)`, borderBottom: `1px solid ${C.border}`, padding: '88px 24px 72px', textAlign: 'center' }}>
-      <div style={{ maxWidth: 820, margin: '0 auto' }}>
+    <div className="sec-dark hero-dark" style={{ padding: '96px 24px 80px', textAlign: 'center' }}>
+      <div style={{ maxWidth: 860, margin: '0 auto', position: 'relative', zIndex: 1 }}>
         <p className="section-label">{meta.nav}</p>
-        <h1 style={{ fontSize: 'clamp(32px, 5vw, 52px)', fontWeight: 700, lineHeight: 1.15, letterSpacing: '-0.01em', color: C.text, marginBottom: 20 }}>{meta.h1}</h1>
-        <p style={{ fontSize: 'clamp(16px, 2vw, 19px)', color: C.textSub, maxWidth: 680, margin: '0 auto 32px', lineHeight: 1.6 }}>{meta.intro}</p>
+        <h1 className="hero-h1" style={{ fontSize: 'clamp(36px, 5.5vw, 64px)', marginBottom: 20 }}>{meta.h1}</h1>
+        <p className="hero-sub" style={{ margin: '0 auto 32px', maxWidth: 680 }}>{meta.intro}</p>
         {page !== 'kontakt' && (
           <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 28 }}>
             <button onClick={onCta} className="btn-primary">{t.navCta} →</button>
-            <a href="tel:+421907890600" className="btn-secondary" style={{ textDecoration: 'none' }}>📞 +421 907 890 600</a>
+            <a href="tel:+421907890600" className="btn-ghost">📞 +421 907 890 600</a>
           </div>
         )}
         <ul className="trust-bullets" style={{ listStyle: 'none', display: 'flex', gap: 24, justifyContent: 'center', flexWrap: 'wrap' }}>
           {(HERO_TRUST[lang] || HERO_TRUST.sk).map((x) => (
-            <li key={x} style={{ fontSize: 14, color: C.text, display: 'flex', gap: 8, alignItems: 'center' }}>
-              <span style={{ color: C.greenText, fontWeight: 700 }}>✓</span>{x}
+            <li key={x} style={{ fontSize: 14, color: '#E2E8F0', display: 'flex', gap: 8, alignItems: 'center' }}>
+              <span style={{ color: '#FBBF24', fontWeight: 700 }}>✓</span>{x}
             </li>
           ))}
         </ul>
@@ -180,9 +182,9 @@ function SitePage({ page = 'home' }) {
   };
 
   const langBtn = (code) => ({
-    background: lang === code ? C.blue : 'transparent',
-    border: lang === code ? `1px solid ${C.blue}` : `1px solid ${C.border}`,
-    color: lang === code ? '#fff' : C.text,
+    background: lang === code ? '#FBBF24' : 'transparent',
+    border: lang === code ? '1px solid #FBBF24' : '1px solid rgba(255,255,255,0.22)',
+    color: lang === code ? '#0B1020' : '#E2E8F0',
     padding: '4px 10px', borderRadius: 8, fontSize: 12, fontWeight: 700,
     cursor: 'pointer', transition: 'all .15s', letterSpacing: 1,
   });
@@ -232,34 +234,34 @@ function SitePage({ page = 'home' }) {
           .intent-sub { display: none !important; }
         }
         @media (max-width: 480px) { .solution-grid { grid-template-columns: 1fr !important; } }
-        .btn-primary { display: inline-flex; align-items: center; justify-content: center; height: 52px; padding: 0 24px; border-radius: 12px; background: #2563EB; color: #fff; font-size: 16px; font-weight: 600; border: none; cursor: pointer; transition: all .15s; text-decoration: none; font-family: 'Inter', sans-serif; }
-        .btn-primary:hover { background: #1D4ED8; box-shadow: 0 8px 20px rgba(37,99,235,0.25); transform: translateY(-1px); }
+        .btn-primary { display: inline-flex; align-items: center; justify-content: center; height: 52px; padding: 0 26px; border-radius: 999px; background: #FBBF24; color: #0B1020; font-size: 16px; font-weight: 700; border: none; cursor: pointer; transition: all .15s; text-decoration: none; font-family: 'Inter', sans-serif; box-shadow: 0 10px 30px rgba(251,191,36,0.22); }
+        .btn-primary:hover { background: #FCD34D; box-shadow: 0 12px 32px rgba(251,191,36,0.32); transform: translateY(-1px); }
         .btn-primary:active { transform: translateY(0); }
-        .btn-primary:disabled { background: #93C5FD; opacity: 0.6; cursor: not-allowed; transform: none; }
-        .btn-secondary { display: inline-flex; align-items: center; justify-content: center; height: 52px; padding: 0 24px; border-radius: 12px; background: #FFFFFF; color: #111827; font-size: 16px; font-weight: 600; border: 1px solid #E5E7EB; cursor: pointer; transition: all .15s; font-family: 'Inter', sans-serif; }
+        .btn-primary:disabled { background: #FDE68A; opacity: 0.6; cursor: not-allowed; transform: none; }
+        .btn-secondary { display: inline-flex; align-items: center; justify-content: center; height: 52px; padding: 0 24px; border-radius: 999px; background: #FFFFFF; color: #111827; font-size: 16px; font-weight: 600; border: 1px solid #E5E7EB; cursor: pointer; transition: all .15s; font-family: 'Inter', sans-serif; }
         .btn-secondary:hover { background: #F9FAFB; transform: translateY(-1px); }
         .btn-secondary:active { transform: translateY(0); }
-        .nav-link { background: none; border: none; color: #6B7280; cursor: pointer; font-size: 15px; font-weight: 500; font-family: 'Inter', sans-serif; text-decoration: none; padding: 8px 12px; border-radius: 8px; transition: color .15s, background .15s; }
-        .nav-link:hover { color: #2563EB; background: rgba(37,99,235,0.08); }
+        .nav-link { background: none; border: none; color: #CBD5E1; cursor: pointer; font-size: 15px; font-weight: 500; font-family: 'Inter', sans-serif; text-decoration: none; padding: 8px 12px; border-radius: 8px; transition: color .15s, background .15s; }
+        .nav-link:hover, .nav-link[aria-current="page"] { color: #fff; background: rgba(255,255,255,0.08); }
         @media (min-width: 1680px) { .nav-links-center { position: absolute; left: 50%; transform: translateX(-50%); } }
         
         /* Из этой строки убрали принудительный flex-start, чтобы работал десктопный center */
         .card { background: #FFFFFF; border: 1px solid #E5E7EB; border-radius: 16px; padding: 24px; box-shadow: 0 1px 2px rgba(0,0,0,0.04); transition: all .2s; }
         .card:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
-        .section-label { font-size: 14px; font-weight: 500; color: #2563EB; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+        .section-label { font-size: 13px; font-weight: 700; color: #B45309; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
         .faq-btn { background: none; border: none; cursor: pointer; font-family: 'Inter', sans-serif; }
         input, select, textarea { font-family: 'Inter', sans-serif; }
         input:focus, select:focus, textarea:focus { outline: none; border-color: #2563EB !important; box-shadow: 0 0 0 3px rgba(37,99,235,0.12); }
         input[type="checkbox"]:focus { outline: 2px solid #2563EB; outline-offset: 2px; }
-        .nav-phone { display: flex; align-items: center; gap: 6px; color: #111827; text-decoration: none; font-size: 14px; font-weight: 600; transition: color .15s; }
-        .nav-phone:hover { color: #2563EB; }
+        .nav-phone { display: flex; align-items: center; gap: 6px; color: #fff; text-decoration: none; font-size: 14px; font-weight: 600; transition: color .15s; }
+        .nav-phone:hover { color: #FBBF24; }
       `}</style>
 
       {/* NAV */}
-      <nav style={{ position: 'sticky', top: 0, zIndex: 100, background: 'rgba(255,255,255,0.97)', backdropFilter: 'blur(8px)', borderBottom: `1px solid ${C.border}`, padding: '0 24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: 64, boxShadow: navScrolled ? '0 4px 20px rgba(0,0,0,0.08)' : 'none', transition: 'box-shadow .2s', gap: 12 }}>
+      <nav style={{ position: 'sticky', top: 0, zIndex: 100, background: 'rgba(11,16,32,0.86)', backdropFilter: 'blur(14px)', borderBottom: '1px solid rgba(255,255,255,0.10)', padding: '0 24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: 64, boxShadow: navScrolled ? '0 4px 20px rgba(0,0,0,0.35)' : 'none', transition: 'box-shadow .2s', gap: 12 }}>
         <Link to="/" onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })} style={{ display: 'flex', alignItems: 'center', gap: 10, textDecoration: 'none' }}>
           <img src={logoImg} alt="WebKlienti logo" width="36" height="36" style={{ height: 36, width: 36, objectFit: 'contain', borderRadius: '50%' }} />
-          <span style={{ fontWeight: 700, fontSize: 18, color: C.text, letterSpacing: -0.5 }}>Web<span style={{ color: C.blue }}>Klienti</span></span>
+          <span style={{ fontWeight: 800, fontSize: 18, color: '#fff', letterSpacing: -0.5 }}>Web<span style={{ color: '#FBBF24' }}>Klienti</span></span>
         </Link>
         <div style={{ display: 'flex', gap: 8, alignItems: 'center' }} className="desktop-nav nav-links-center">
           <Link to="/" className="nav-link" aria-current={pathname === '/' ? 'page' : undefined}>{HOME_LABEL[lang]}</Link>
@@ -271,7 +273,7 @@ function SitePage({ page = 'home' }) {
         </div>
         <div style={{ display: 'flex', gap: 20, alignItems: 'center' }} className="desktop-nav">
           <a href="tel:+421907890600" className="nav-phone">
-            <FaPhoneAlt size={12} style={{ color: C.blue }} /> +421 907 890 600
+            <FaPhoneAlt size={12} style={{ color: '#FBBF24' }} /> +421 907 890 600
           </a>
           <div style={{ display: 'flex', gap: 4 }}>
             {['sk', 'cz', 'en'].map(code => (
@@ -281,16 +283,16 @@ function SitePage({ page = 'home' }) {
           <button onClick={() => scrollTo('contact')} className="btn-primary" style={{ height: 40, fontSize: 14, padding: '0 18px' }}>{t.navCta}</button>
         </div>
         <button onClick={() => setMenuOpen(!menuOpen)} className="hamburger" aria-label="Menu" style={{ display: 'none', background: 'none', border: 'none', cursor: 'pointer', padding: 8, flexDirection: 'column', gap: 5 }}>
-          <span style={{ display: 'block', width: 24, height: 2, background: menuOpen ? C.blue : C.text, transition: 'all .3s', transform: menuOpen ? 'rotate(45deg) translate(5px, 5px)' : 'none' }} />
-          <span style={{ display: 'block', width: 24, height: 2, background: menuOpen ? 'transparent' : C.text, transition: 'all .3s' }} />
-          <span style={{ display: 'block', width: 24, height: 2, background: menuOpen ? C.blue : C.text, transition: 'all .3s', transform: menuOpen ? 'rotate(-45deg) translate(5px, -5px)' : 'none' }} />
+          <span style={{ display: 'block', width: 24, height: 2, background: menuOpen ? '#FBBF24' : '#fff', transition: 'all .3s', transform: menuOpen ? 'rotate(45deg) translate(5px, 5px)' : 'none' }} />
+          <span style={{ display: 'block', width: 24, height: 2, background: menuOpen ? 'transparent' : '#fff', transition: 'all .3s' }} />
+          <span style={{ display: 'block', width: 24, height: 2, background: menuOpen ? '#FBBF24' : '#fff', transition: 'all .3s', transform: menuOpen ? 'rotate(-45deg) translate(5px, -5px)' : 'none' }} />
         </button>
       </nav>
 
       {menuOpen && (
-        <div style={{ position: 'fixed', top: 64, left: 0, right: 0, zIndex: 99, background: C.white, padding: '20px 24px', display: 'flex', flexDirection: 'column', gap: 16, borderBottom: `1px solid ${C.border}` }}>
+        <div style={{ position: 'fixed', top: 64, left: 0, right: 0, zIndex: 99, background: '#0B1020', padding: '20px 24px', display: 'flex', flexDirection: 'column', gap: 16, borderBottom: '1px solid rgba(255,255,255,0.10)' }}>
           {['home', ...NAV_PAGES, ...(lang === 'sk' ? ['blog'] : []), 'kontakt'].map(k => (
-            <Link key={k} to={k === 'home' ? '/' : k === 'blog' ? '/blog' : PAGE_META[k].route} onClick={() => setMenuOpen(false)} style={{ color: C.text, textDecoration: 'none', fontSize: 18, fontWeight: 600, padding: '8px 0' }}>{k === 'home' ? HOME_LABEL[lang] : k === 'blog' ? 'Blog' : PAGE_META[k][lang].nav}</Link>
+            <Link key={k} to={k === 'home' ? '/' : k === 'blog' ? '/blog' : PAGE_META[k].route} onClick={() => setMenuOpen(false)} style={{ color: '#fff', textDecoration: 'none', fontSize: 18, fontWeight: 600, padding: '8px 0' }}>{k === 'home' ? HOME_LABEL[lang] : k === 'blog' ? 'Blog' : PAGE_META[k][lang].nav}</Link>
           ))}
           <a href="tel:+421907890600" className="nav-phone" style={{ fontSize: 16, padding: '8px 0' }}>
             <FaPhoneAlt size={14} style={{ color: C.blue }} /> +421 907 890 600
@@ -307,6 +309,7 @@ function SitePage({ page = 'home' }) {
       <main>
         {page === 'home' && (<>
           <HeroSection t={t} lang={lang} onCta={() => scrollTo('contact')} />
+          <ResultsTicker lang={lang} />
           <CaseStudySection t={t} lang={lang} />
           <ProblemSection t={t} />
           <AgitationStrip t={t} />

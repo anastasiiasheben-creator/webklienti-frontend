@@ -1,51 +1,68 @@
-import { C } from '../../lib/constants';
+import { Link } from 'react-router-dom';
 import montwellImg from '../../assets/montwell-preview.webp';
 import montwellImgSm from '../../assets/montwell-preview-sm.webp';
-import { Link } from 'react-router-dom';
+import imajstriImg from '../../assets/imajstri-preview.webp';
+import imajstriImgSm from '../../assets/imajstri-preview-sm.webp';
+
+const HERO = {
+  sk: {
+    pill: 'Web-vizitka od 249 € · návrh do 24 hodín', pillTag: 'NOVÉ',
+    h1a: 'Weby, ktoré vám ', h1b: 'privedú zákazníkov.',
+    sub: 'Pre živnostníkov a malé firmy na Slovensku a v Česku. Vlastný kód, rýchly web, pevná cena – a komunikujete priamo s tvorcom webu.',
+    second: 'Pozrieť naše weby',
+    proof: [['od 249 €', 'pevná cena'], ['24 h', 'prvý návrh'], ['od 3 dní', 'hotový web'], ['0 €', 'mesačne za platformu']],
+    tag1: ['Prvá strana Google', 'Montwell · 822 zobrazení bez reklamy'], tag2: ['Dizajn na mieru', 'žiadne kupované šablóny'],
+  },
+  cz: {
+    pill: 'Web-vizitka od 6 225 Kč · návrh do 24 hodin', pillTag: 'NOVÉ',
+    h1a: 'Weby, které vám ', h1b: 'přivedou zákazníky.',
+    sub: 'Pro živnostníky a malé firmy v Česku a na Slovensku. Vlastní kód, rychlý web, pevná cena – a komunikujete přímo s tvůrcem webu.',
+    second: 'Prohlédnout naše weby',
+    proof: [['od 6 225 Kč', 'pevná cena'], ['24 h', 'první návrh'], ['od 3 dnů', 'hotový web'], ['0 Kč', 'měsíčně za platformu']],
+    tag1: ['První strana Googlu', 'Montwell · 822 zobrazení bez reklamy'], tag2: ['Design na míru', 'žádné kupované šablony'],
+  },
+  en: {
+    pill: 'Business card website from 249 € · draft in 24 hours', pillTag: 'NEW',
+    h1a: 'Websites that ', h1b: 'bring you customers.',
+    sub: 'For sole traders and small businesses in Slovakia and Czechia. Custom code, a fast website, a fixed price – and you talk directly to the developer.',
+    second: 'See our websites',
+    proof: [['from 249 €', 'fixed price'], ['24 h', 'first draft'], ['from 3 days', 'finished site'], ['0 €', 'monthly platform fee']],
+    tag1: ['Google page one', 'Montwell · 822 impressions, no ads'], tag2: ['Custom design', 'no purchased templates'],
+  },
+};
+
+function Browser({ url, img, imgSm, className, eager }) {
+  return (
+    <div className={`hero-browser ${className}`}>
+      <div className="hero-browser-bar"><i /><i /><i /><span>{url}</span></div>
+      <img src={img} srcSet={`${imgSm} 640w, ${img} 1200w`} sizes="(max-width: 960px) 90vw, 560px" alt="" width="1200" height="800"
+        loading={eager ? 'eager' : 'lazy'} fetchPriority={eager ? 'high' : 'auto'} />
+    </div>
+  );
+}
 
 export default function HeroSection({ t, lang, onCta }) {
+  const h = HERO[lang] || HERO.sk;
   return (
-    <div style={{ background: C.white, borderBottom: `1px solid ${C.border}`, padding: '96px 40px' }}>
-      <div style={{ maxWidth: 1200, margin: '0 auto' }}>        
-        <div className="hero-grid" style={{ display: 'grid', gridTemplateColumns: '7fr 5fr', gap: 64, alignItems: 'center' }}>
-          {/* LEFT */}
-          <div>
-            <div className="market-tag" style={{ fontSize: 12, fontWeight: 500, color: C.textSub, letterSpacing: 2, textTransform: 'uppercase', marginBottom: 16 }}>
-              <span className="market-tag-full">{t.marketTag}</span>
-              <span className="market-tag-short">{t.marketTagShort}</span>
-            </div>
-            <h1 style={{ fontSize: 'clamp(36px, 4vw, 56px)', fontWeight: 700, lineHeight: 1.14, letterSpacing: '-0.01em', color: C.text, marginBottom: 24 }}>
-              {t.heroTitle}
-            </h1>
-            <p style={{ fontSize: 18, color: C.textSub, lineHeight: 1.6, marginBottom: 32, whiteSpace: 'pre-line' }}>{t.heroSub}</p>
-            <ul style={{ listStyle: 'none', display: 'flex', flexDirection: 'column', gap: 12, marginBottom: 40 }}>
-              {t.heroBenefits.map((b, i) => (
-                <li key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: 10, fontSize: 16, color: C.text }}>
-                  <span style={{ color: C.green, fontWeight: 700, flexShrink: 0, marginTop: 1 }}>✓</span>{b}
-                </li>
-              ))}
-            </ul>
-            <button onClick={onCta} className="btn-primary" style={{ fontSize: 16, marginBottom: 16, width: '100%', maxWidth: 480 }}>
-              👉 {t.heroCta}
-            </button>
-            <p style={{ fontSize: 14, color: C.textSub }}>{t.heroMicro}</p>
+    <div className="hero-dark">
+      <div className="hero-dark-grid">
+        <div>
+          <div className="hero-pill"><span>{h.pillTag}</span>{h.pill}</div>
+          <h1 className="hero-h1">{h.h1a}<em>{h.h1b}</em></h1>
+          <p className="hero-sub">{h.sub}</p>
+          <div className="hero-ctas">
+            <button onClick={onCta} className="btn-primary btn-lg">{t.heroCta} →</button>
+            <Link to="/referencie" className="btn-ghost btn-lg">{h.second}</Link>
           </div>
-          {/* RIGHT — verified client work */}
-          <div className="hero-right" style={{ background: C.bg, borderRadius: 20, padding: 20, border: `1px solid ${C.border}` }}>
-            <img src={montwellImg} srcSet={`${montwellImgSm} 960w, ${montwellImg} 1200w`} sizes="(max-width: 640px) 480px, 600px" alt="Montwell webstránka" width="600" height="324" fetchPriority="high" style={{ width: '100%', display: 'block', aspectRatio: '600 / 324', objectFit: 'cover', objectPosition: 'left center', borderRadius: 12, marginBottom: 16 }} />
-            <p style={{ fontSize: 12, color: C.blue, fontWeight: 700, letterSpacing: 1.5, textTransform: 'uppercase', marginBottom: 8 }}>
-              {lang === 'en' ? 'Real client work' : lang === 'cz' ? 'Reálná realizace' : 'Reálna realizácia'}
-            </p>
-            <h2 style={{ fontSize: 24, fontWeight: 700, color: C.text, marginBottom: 12 }}>Montwell.sk</h2>
-            <p style={{ fontSize: 14, color: C.textSub, lineHeight: 1.6, marginBottom: 16 }}>
-              {lang === 'en' ? 'SK + DE website · project gallery · SEO-ready blog' : lang === 'cz' ? 'SK + DE web · galerie realizací · blog připravený pro SEO' : 'SK + DE web · galéria realizácií · blog pripravený pre SEO'}
-            </p>
-            {lang === 'sk' && (
-              <Link to="/blog/spolupraca-s-montwell-webstranka" style={{ color: C.blue, fontWeight: 700, textDecoration: 'none', fontSize: 14 }}>
-                Prečítať celý príbeh o spolupráci s Montwell →
-              </Link>
-            )}
+          <div className="hero-proof">
+            {h.proof.map(([b, s]) => <div key={s}><b>{b}</b>{s}</div>)}
           </div>
+        </div>
+        <div className="hero-stack" aria-hidden="true">
+          <Browser url="montwell.sk" img={montwellImg} imgSm={montwellImgSm} className="hb1" eager />
+          <Browser url="imajstri.sk" img={imajstriImg} imgSm={imajstriImgSm} className="hb2" />
+          <div className="hero-tag ht1">{h.tag1[0]}<small>{h.tag1[1]}</small></div>
+          <div className="hero-tag ht2">{h.tag2[0]}<small>{h.tag2[1]}</small></div>
         </div>
       </div>
     </div>

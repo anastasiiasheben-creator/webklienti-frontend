@@ -103,14 +103,15 @@ export function FAQSection({ t, openFaq, setOpenFaq }) {
 
 export function FinalCtaSection({ t, onCta }) {
   return (
-    <div style={{ background: C.blue, padding: '96px 40px' }}>
-      <div style={{ maxWidth: 680, margin: '0 auto', textAlign: 'center' }}>
-        <h2 style={{ fontSize: 'clamp(26px, 3.5vw, 40px)', fontWeight: 700, color: '#fff', letterSpacing: '-0.01em', marginBottom: 16 }}>{t.finalCtaTitle}</h2>
-        <p style={{ fontSize: 18, color: 'rgba(255,255,255,0.92)', marginBottom: 40, lineHeight: 1.6 }}>{t.finalCtaSub}</p>
-        <button onClick={onCta} style={{ display: 'inline-flex', alignItems: 'center', height: 56, padding: '0 32px', background: '#fff', color: C.blue, border: 'none', borderRadius: 12, fontSize: 17, fontWeight: 700, cursor: 'pointer', fontFamily: 'Inter, sans-serif' }}>
-          {t.finalCtaBtn}
-        </button>
-        <p style={{ fontSize: 14, color: '#fff', marginTop: 16 }}>{t.heroMicro}</p>
+    <div className="sec-dark final-dark" style={{ padding: '110px 24px', borderTop: '1px solid rgba(255,255,255,0.10)' }}>
+      <div style={{ maxWidth: 780, margin: '0 auto', textAlign: 'center' }}>
+        <h2 style={{ fontSize: 'clamp(30px, 4.2vw, 50px)', fontWeight: 800, letterSpacing: '-0.03em', lineHeight: 1.1, marginBottom: 18 }}>{t.finalCtaTitle}</h2>
+        <p className="sec-sub" style={{ fontSize: 18, marginBottom: 36, lineHeight: 1.6 }}>{t.finalCtaSub}</p>
+        <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap' }}>
+          <button onClick={onCta} className="btn-primary btn-lg">{t.finalCtaBtn}</button>
+          <a href="tel:+421907890600" className="btn-ghost btn-lg">📞 +421 907 890 600</a>
+        </div>
+        <p className="sec-sub" style={{ fontSize: 14, marginTop: 18 }}>{t.heroMicro}</p>
       </div>
     </div>
   );
