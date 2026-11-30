@@ -36,11 +36,33 @@ const T = { sk, cz, en };
 const EMPTY_FORM = { name: '', email: '', phone: '', website: '', package: '', message: '', consent: false };
 const NAV_PAGES = ['cennik', 'referencie', 'o-nas'];
 
-function PageHeader({ meta }) {
+const HERO_TRUST = {
+  sk: ['Návrh zdarma do 24 hodín', 'Pevná cena bez skrytých poplatkov', 'Komunikujete priamo s tvorcom webu'],
+  cz: ['Návrh zdarma do 24 hodin', 'Pevná cena bez skrytých poplatků', 'Komunikujete přímo s tvůrcem webu'],
+  en: ['Free draft within 24 hours', 'Fixed price, no hidden fees', 'You talk directly to the web developer'],
+};
+
+function PageHeader({ meta, lang, t, page, onCta }) {
   return (
-    <div style={{ background: C.bg, padding: '72px 24px 8px', textAlign: 'center' }}>
-      <h1 style={{ fontSize: 'clamp(28px, 5vw, 44px)', fontWeight: 800, letterSpacing: '-0.02em', marginBottom: 12 }}>{meta.h1}</h1>
-      <p style={{ fontSize: 'clamp(15px, 2vw, 18px)', color: C.textSub, maxWidth: 640, margin: '0 auto', lineHeight: 1.6 }}>{meta.intro}</p>
+    <div style={{ background: `linear-gradient(180deg, ${C.white} 0%, #EFF6FF 100%)`, borderBottom: `1px solid ${C.border}`, padding: '88px 24px 72px', textAlign: 'center' }}>
+      <div style={{ maxWidth: 820, margin: '0 auto' }}>
+        <p className="section-label">{meta.nav}</p>
+        <h1 style={{ fontSize: 'clamp(32px, 5vw, 52px)', fontWeight: 700, lineHeight: 1.15, letterSpacing: '-0.01em', color: C.text, marginBottom: 20 }}>{meta.h1}</h1>
+        <p style={{ fontSize: 'clamp(16px, 2vw, 19px)', color: C.textSub, maxWidth: 680, margin: '0 auto 32px', lineHeight: 1.6 }}>{meta.intro}</p>
+        {page !== 'kontakt' && (
+          <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 28 }}>
+            <button onClick={onCta} className="btn-primary">{t.navCta} →</button>
+            <a href="tel:+421907890600" className="btn-secondary" style={{ textDecoration: 'none' }}>📞 +421 907 890 600</a>
+          </div>
+        )}
+        <ul className="trust-bullets" style={{ listStyle: 'none', display: 'flex', gap: 24, justifyContent: 'center', flexWrap: 'wrap' }}>
+          {(HERO_TRUST[lang] || HERO_TRUST.sk).map((x) => (
+            <li key={x} style={{ fontSize: 14, color: C.text, display: 'flex', gap: 8, alignItems: 'center' }}>
+              <span style={{ color: C.greenText, fontWeight: 700 }}>✓</span>{x}
+            </li>
+          ))}
+        </ul>
+      </div>
     </div>
   );
 }
@@ -291,7 +313,7 @@ function SitePage({ page = 'home' }) {
           <AboutSection lang={lang} />
           <FAQSection t={t} openFaq={openFaq} setOpenFaq={setOpenFaq} />
         </>)}
-        {pageMeta && <PageHeader meta={pageMeta} />}
+        {pageMeta && <PageHeader meta={pageMeta} lang={lang} t={t} page={page} onCta={() => scrollTo('contact')} />}
         {page === 'cennik' && (<>
           <PricingSection t={t} onSelectPackage={handleSelectPackage} />
           <RiskSection t={t} />
@@ -337,12 +359,12 @@ function SitePage({ page = 'home' }) {
       {/* FOOTER */}
       <footer id="footer" style={{ background: C.dark, color: 'rgba(255,255,255,0.7)', textAlign: 'center', padding: '48px 24px', fontSize: 14 }}>
         <img src={logoImg} alt="WebKlienti logo" width="36" height="36" style={{ height: 36, width: 36, objectFit: 'contain', marginBottom: 16, borderRadius: '50%' }} />
-        <nav aria-label="Pätička" className="footer-links" style={{ display: 'flex', gap: 24, justifyContent: 'center', marginBottom: 16, flexWrap: 'wrap' }}>
+        <div role="navigation" aria-label="Pätička" className="footer-links" style={{ display: 'flex', gap: 24, justifyContent: 'center', marginBottom: 16, flexWrap: 'wrap' }}>
           {[...NAV_PAGES, 'kontakt'].map(k => (
             <Link key={k} to={PAGE_META[k].route} style={{ color: 'rgba(255,255,255,0.8)', textDecoration: 'none', fontWeight: 600 }}>{PAGE_META[k][lang].nav}</Link>
           ))}
           {lang === 'sk' && <Link to="/blog" style={{ color: 'rgba(255,255,255,0.8)', textDecoration: 'none', fontWeight: 600 }}>Blog</Link>}
-        </nav>
+        </div>
         <div className="footer-links" style={{ display: 'flex', gap: 24, justifyContent: 'center', marginBottom: 16, flexWrap: 'wrap' }}>
           <a href="mailto:info@webklienti.com" style={{ color: 'rgba(255,255,255,0.6)', textDecoration: 'none' }}>info@webklienti.com</a>
           <a href="tel:+421907890600" style={{ color: 'rgba(255,255,255,0.6)', textDecoration: 'none' }}>+421 907 890 600</a>

@@ -2139,7 +2139,14 @@ const legacySlugs = {
 };
 
 function renderInline(text) {
-  // handle markdown links [text](url) and **bold**
+  // **bold** may contain links, so split bold first and parse links inside each part
+  return text.split(/\*\*(.+?)\*\*/g).map((part, idx) =>
+    idx % 2 === 1 ? <strong key={`b-${idx}`}>{renderLinks(part, idx)}</strong> : renderLinks(part, idx)
+  );
+}
+
+function renderLinks(text, base) {
+  // handle markdown links [text](url)
   const nodes = [];
   let remaining = text;
   let key = 0;
@@ -2147,15 +2154,15 @@ function renderInline(text) {
   while (remaining.length) {
     const m = remaining.match(linkRe);
     if (!m) {
-      nodes.push(...boldSplit(remaining, key));
+      nodes.push(remaining);
       break;
     }
     const before = remaining.slice(0, m.index);
-    if (before) nodes.push(...boldSplit(before, key));
+    if (before) nodes.push(before);
     key += 100;
     const url = m[2];
     nodes.push(
-      <Link key={`lnk-${key}`} to={url} style={{ color: '#2563EB', fontWeight: 600 }}>
+      <Link key={`lnk-${base}-${key}`} to={url} style={{ color: '#2563EB', fontWeight: 600 }}>
         {m[1]}
       </Link>
     );
@@ -2163,12 +2170,6 @@ function renderInline(text) {
     key += 1;
   }
   return nodes;
-}
-
-function boldSplit(text, baseKey) {
-  return text.split(/\*\*(.*?)\*\*/g).map((part, idx) =>
-    idx % 2 === 1 ? <strong key={`b-${baseKey}-${idx}`}>{part}</strong> : part
-  );
 }
 
 // Otázky a odpovede zo sekcie „## FAQ“ pre štruktúrované dáta FAQPage
@@ -2186,13 +2187,40 @@ function extractFaq(content) {
   return faq.filter((item) => item.answer.length);
 }
 
+const FAQ_CSS = `
+  .post-faq { background: #F9FAFB; border: 1px solid #E5E7EB; border-top: none; }
+  .post-faq:first-of-type { border-top: 1px solid #E5E7EB; border-radius: 12px 12px 0 0; }
+  .post-faq summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 18px 24px; font-size: 15px; font-weight: 600; color: #111827; }
+  .post-faq summary::-webkit-details-marker { display: none; }
+  .post-faq summary::after { content: '+'; color: #2563EB; font-size: 20px; font-weight: 700; transition: transform .2s; flex-shrink: 0; }
+  .post-faq[open] summary::after { transform: rotate(45deg); }
+  .post-faq[open] summary { border-bottom: 1px solid #E5E7EB; }
+  .post-faq > div { padding: 8px 24px 12px; }
+  .post-faq summary:focus-visible { outline: 2px solid #2563EB; outline-offset: -2px; }
+`;
+
 function renderContent(content) {
   const lines = content.split('\n');
   const result = [];
+  let target = result;
+  let inFaq = false;
+  let faqItem = null;
+  let hasFaq = false;
   let listBuffer = [];
+  const closeFaq = () => {
+    if (!faqItem) return;
+    result.push(
+      <details key={`faq-${faqItem.key}`} className="post-faq">
+        <summary>{faqItem.q}</summary>
+        <div>{faqItem.children}</div>
+      </details>
+    );
+    faqItem = null;
+    target = result;
+  };
   const flushList = (key) => {
     if (listBuffer.length > 0) {
-      result.push(
+      target.push(
         <ul key={`ul-${key}`} style={{ paddingLeft: 24, margin: '12px 0' }}>
           {listBuffer.map((item, idx) => (
             <li key={idx} style={{ fontSize: 16, color: C.textSub, lineHeight: 1.8 }}>
@@ -2208,14 +2236,22 @@ function renderContent(content) {
     const l = line.trimStart();
     if (l.startsWith('## ')) {
       flushList(i);
+      closeFaq();
+      inFaq = l.startsWith('## FAQ');
       result.push(
         <h2 key={i} style={{ fontSize: 22, fontWeight: 700, color: C.text, margin: '36px 0 14px', letterSpacing: '-0.01em' }}>
           {l.replace('## ', '')}
         </h2>
       );
+    } else if (l.startsWith('### ') && inFaq) {
+      flushList(i);
+      closeFaq();
+      hasFaq = true;
+      faqItem = { key: i, q: l.replace('### ', ''), children: [] };
+      target = faqItem.children;
     } else if (l.startsWith('### ')) {
       flushList(i);
-      result.push(
+      target.push(
         <h3 key={i} style={{ fontSize: 17, fontWeight: 600, color: C.text, margin: '24px 0 10px' }}>
           {l.replace('### ', '')}
         </h3>
@@ -2226,7 +2262,8 @@ function renderContent(content) {
       flushList(i);
     } else {
       flushList(i);
-      result.push(
+      if (faqItem && l.startsWith('**')) closeFaq();
+      target.push(
         <p key={i} style={{ fontSize: 16, color: C.textSub, lineHeight: 1.8, margin: '10px 0' }}>
           {renderInline(l)}
         </p>
@@ -2234,6 +2271,8 @@ function renderContent(content) {
     }
   });
   flushList('end');
+  closeFaq();
+  if (hasFaq) result.unshift(<style key="faq-css">{FAQ_CSS}</style>);
   return result;
 }
 

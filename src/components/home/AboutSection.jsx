@@ -9,30 +9,39 @@ const PHOTO = null;
 const TEXT = {
   sk: {
     label: 'O nás',
-    title: 'Kto stojí za WebKlienti',
+    title: 'Programátorka s obchodným myslením',
     paragraphs: [
-      'Za WebKlienti stojí Ing. A. Sheben z Trnavy. Robím weby pre živnostníkov a malé firmy na Slovensku – rýchlo, za jasnú cenu a tak, aby vás zákazníci našli na Google.',
-      'Pri každom projekte komunikujete priamo so mnou, nie s obchodníkom. Web dostanete hotový, s mobilnou verziou a základným SEO, a je váš – bez mesačných poplatkov za platformu.',
+      'Volám sa Anastasiia Sheben a WebKlienti som založila v Trnave, aby aj živnostníci a malé firmy mali web, ktorý im reálne prináša zákazníkov – nie len pekný obrázok na internete.',
+      'Som inžinierka v odbore vývoj softvéru a od roku 2021 pracujem ako softvérová inžinierka: vyvíjam webové aplikácie a databázy. Každý web preto staviam od prvého riadku kódu – rýchly, bezpečný a bez kupovaných šablón.',
+      'Predtým som viac ako 5 rokov pôsobila v obchode a manažmente: viedla som vlastnú dopravnú firmu, získavala zákazníkov od nuly, budovala obchodné siete na Slovensku aj v zahraničí a robila marketing vrátane Instagramu. Viem teda, čo zákazník na webe hľadá a čo ho presvedčí, aby vám zavolal.',
+      'Pri každom projekte komunikujete priamo so mnou – po slovensky, anglicky alebo rusky. Web dostanete hotový, s mobilnou verziou a základným SEO, a je váš – bez mesačných poplatkov za platformu.',
     ],
-    alt: 'Ing. A. Sheben – WebKlienti',
+    facts: ['Ing. – vývoj softvéru', 'MBA – Master of Business Administration', 'Softvérová inžinierka od roku 2021', '5+ rokov v obchode a marketingu'],
+    alt: 'Ing. Anastasiia Sheben – WebKlienti',
   },
   cz: {
     label: 'O nás',
-    title: 'Kdo stojí za WebKlienti',
+    title: 'Programátorka s obchodním myšlením',
     paragraphs: [
-      'Za WebKlienti stojí Ing. A. Sheben z Trnavy. Dělám weby pro živnostníky a malé firmy – rychle, za jasnou cenu a tak, aby vás zákazníci našli na Googlu.',
-      'U každého projektu komunikujete přímo se mnou, ne s obchodníkem. Web dostanete hotový, s mobilní verzí a základním SEO, a je váš – bez měsíčních poplatků za platformu.',
+      'Jmenuji se Anastasiia Sheben a WebKlienti jsem založila v Trnavě, aby i živnostníci a malé firmy měli web, který jim skutečně přivádí zákazníky – ne jen hezký obrázek na internetu.',
+      'Jsem inženýrka v oboru vývoje softwaru a od roku 2021 pracuji jako softwarová inženýrka: vyvíjím webové aplikace a databáze. Každý web proto stavím od prvního řádku kódu – rychlý, bezpečný a bez kupovaných šablon.',
+      'Předtím jsem více než 5 let působila v obchodu a managementu: vedla jsem vlastní dopravní firmu, získávala zákazníky od nuly, budovala obchodní sítě na Slovensku i v zahraničí a dělala marketing včetně Instagramu. Vím tedy, co zákazník na webu hledá a co ho přesvědčí, aby vám zavolal.',
+      'U každého projektu komunikujete přímo se mnou. Web dostanete hotový, s mobilní verzí a základním SEO, a je váš – bez měsíčních poplatků za platformu.',
     ],
-    alt: 'Ing. A. Sheben – WebKlienti',
+    facts: ['Ing. – vývoj softwaru', 'MBA – Master of Business Administration', 'Softwarová inženýrka od roku 2021', '5+ let v obchodu a marketingu'],
+    alt: 'Ing. Anastasiia Sheben – WebKlienti',
   },
   en: {
     label: 'About',
-    title: 'Who is behind WebKlienti',
+    title: 'A developer with a business mindset',
     paragraphs: [
-      'WebKlienti is run by Ing. A. Sheben from Trnava, Slovakia. I build websites for sole traders and small businesses – fast, for a clear price, and so that customers can find you on Google.',
-      'On every project you talk directly to me, not to a salesperson. You get a finished website with a mobile version and basic SEO, and it is yours – no monthly platform fees.',
+      'My name is Anastasiia Sheben. I founded WebKlienti in Trnava, Slovakia, so that sole traders and small businesses get a website that actually brings them customers – not just a nice picture on the internet.',
+      'I am a software engineer by degree and have worked as a software engineer since 2021, building web applications and databases. That is why I build every website from the first line of code – fast, secure and without purchased templates.',
+      'Before that I spent more than 5 years in sales and management: I ran my own transport company, won customers from scratch, built sales networks in Slovakia and abroad and did marketing including Instagram. So I know what customers look for on a website and what convinces them to call you.',
+      'On every project you talk directly to me – in Slovak, English or Russian. You get a finished website with a mobile version and basic SEO, and it is yours – no monthly platform fees.',
     ],
-    alt: 'Ing. A. Sheben – WebKlienti',
+    facts: ['MSc – software development', 'MBA – Master of Business Administration', 'Software engineer since 2021', '5+ years in sales and marketing'],
+    alt: 'Ing. Anastasiia Sheben – WebKlienti',
   },
 };
 
@@ -57,6 +66,13 @@ export default function AboutSection({ lang }) {
           {t.paragraphs.map((p, i) => (
             <p key={i} style={{ fontSize: 'clamp(15px, 2vw, 17px)', lineHeight: 1.7, color: C.textSub, marginBottom: 12 }}>{p}</p>
           ))}
+          <ul style={{ listStyle: 'none', display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))', gap: 10, margin: '20px 0 16px', textAlign: 'left' }}>
+            {t.facts.map((f) => (
+              <li key={f} style={{ fontSize: 14, fontWeight: 600, color: C.text, background: C.bg, border: `1px solid ${C.border}`, borderRadius: 10, padding: '10px 14px', display: 'flex', gap: 8 }}>
+                <span style={{ color: C.greenText }}>✓</span>{f}
+              </li>
+            ))}
+          </ul>
           <p style={{ fontSize: 14, color: C.textSub, marginTop: 16 }}>IČO: 56360495 · Mozartova 12, Trnava</p>
         </div>
       </div>
