@@ -533,3 +533,14 @@
   .ht-about { flex-direction: column; align-items: flex-start; gap: 18px; }
   .ht-avatar { width: 72px; height: 72px; }
 }
+
+/* Oddelenie upútavky O nás od cenníka (DESIGN-006) */
+.ht-sec--about { background: var(--ink2); border-top: 1px solid var(--gold); }
+.ht-about--card { background: rgba(255, 255, 255, 0.04); border: 1px solid var(--line); border-radius: 20px; padding: 32px 28px; }
+@media (max-width: 760px) { .ht-about--card { padding: 24px 20px; border-radius: 16px; } }
+
+/* Omrvinková navigácia v hlavičke podstránok: Domov / O nás */
+.crumbs { display: inline-flex !important; gap: 10px; align-items: center; justify-content: center; font-size: 14px; font-weight: 600; color: var(--muted); margin-bottom: 18px; background: none !important; position: static !important; height: auto !important; padding: 0 !important; border: none !important; backdrop-filter: none !important; }
+.crumbs a { color: var(--gold); text-decoration: none; }
+.crumbs a:hover { text-decoration: underline; }
+.crumbs [aria-current] { color: #E2E8F0; }

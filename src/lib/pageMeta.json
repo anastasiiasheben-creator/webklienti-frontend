@@ -51,22 +51,22 @@
     "route": "/o-nas",
     "sk": {
       "nav": "O nás",
-      "h1": "O nás",
-      "intro": "Kto stojí za WebKlienti a ako pracujeme.",
+      "h1": "Kto stojí za WebKlienti",
+      "intro": "Web vám urobí človek, nie agentúra – priamo, rýchlo a bez kupovaných šablón.",
       "title": "O nás – kto stojí za WebKlienti | WebKlienti",
       "description": "WebKlienti z Trnavy: tvorba webstránok pre živnostníkov a malé firmy. Komunikujete priamo s tvorcom webu."
     },
     "cz": {
       "nav": "O nás",
-      "h1": "O nás",
-      "intro": "Kdo stojí za WebKlienti a jak pracujeme.",
+      "h1": "Kdo stojí za WebKlienti",
+      "intro": "Web vám udělá člověk, ne agentura – přímo, rychle a bez kupovaných šablon.",
       "title": "O nás | WebKlienti",
       "description": "WebKlienti z Trnavy: tvorba webů pro živnostníky a malé firmy."
     },
     "en": {
       "nav": "About",
-      "h1": "About us",
-      "intro": "Who is behind WebKlienti and how we work.",
+      "h1": "Who is behind WebKlienti",
+      "intro": "Your website is built by a person, not an agency – directly, quickly and without purchased templates.",
       "title": "About us | WebKlienti",
       "description": "WebKlienti from Trnava, Slovakia: websites for sole traders and small businesses."
     }

@@ -109,7 +109,6 @@ function AboutVlastny({ t }) {
 
         {/* RIGHT — timeline + pitch */}
         <div className="av-content">
-          <p className="section-label">{t.label}</p>
           <h2 className="about-h2 av-h2">{t.title}</h2>
           <span className="about-rule" aria-hidden="true" />
 
