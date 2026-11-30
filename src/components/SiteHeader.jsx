@@ -7,7 +7,7 @@ import logoImg from '../assets/logo.webp';
 export const SITE_LINKS = [
   { to: '/', label: 'Domov' },
   { to: '/o-nas', label: 'O nás' },
-  { to: '/referencie', label: 'Portfólio' },
+  { to: '/portfolio', label: 'Portfólio' },
   { to: '/cennik', label: 'Cenník' },
   { to: '/blog', label: 'Blog' },
   { to: '/kontakt', label: 'Kontakt' },

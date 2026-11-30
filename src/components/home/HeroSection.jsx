@@ -52,7 +52,7 @@ export default function HeroSection({ t, lang, onCta }) {
           <p className="hero-sub">{h.sub}</p>
           <div className="hero-ctas">
             <button onClick={onCta} className="btn-primary btn-lg">{t.heroCta} →</button>
-            <Link to="/referencie" className="btn-ghost btn-lg">{h.second}</Link>
+            <Link to="/portfolio" className="btn-ghost btn-lg">{h.second}</Link>
           </div>
           <div className="hero-proof">
             {h.proof.map(([b, s]) => <div key={s}><b>{b}</b>{s}</div>)}

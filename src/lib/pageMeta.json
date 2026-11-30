@@ -24,7 +24,7 @@
     }
   },
   "referencie": {
-    "route": "/referencie",
+    "route": "/portfolio",
     "sk": {
       "nav": "Portfólio",
       "h1": "Portfólio – naše realizované weby",

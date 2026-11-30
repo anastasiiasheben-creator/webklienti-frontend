@@ -123,6 +123,12 @@ for (const [route, file] of [['/web-249', 'src/pages/Web149.jsx'], ['/privacy', 
   }
 }
 
+// stará adresa /referencie presmeruje na /portfolio
+{
+  const port = pages.find((pg) => pg.route === '/portfolio');
+  pages.push({ ...port, route: '/referencie', canonicalRoute: '/portfolio', redirect: true });
+}
+
 // staré adresy landing page presmerujú na /web-249
 {
   const landing = pages.find((pg) => pg.route === '/web-249');

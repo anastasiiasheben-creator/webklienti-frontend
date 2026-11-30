@@ -445,7 +445,8 @@ export default function App() {
         <Routes>
           <Route path="/" element={<SitePage page="home" />} />
           <Route path="/cennik" element={<SitePage page="cennik" />} />
-          <Route path="/referencie" element={<SitePage page="referencie" />} />
+          <Route path="/portfolio" element={<SitePage page="referencie" />} />
+          <Route path="/referencie" element={<Navigate to="/portfolio" replace />} />
           <Route path="/o-nas" element={<SitePage page="o-nas" />} />
           <Route path="/kontakt" element={<SitePage page="kontakt" />} />
           <Route path="/blog" element={<Blog />} />

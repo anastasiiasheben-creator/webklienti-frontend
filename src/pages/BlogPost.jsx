@@ -731,7 +731,7 @@ Väčšinu webov je možné postupne rozširovať o ďalšie podstránky či fun
     date: '29. apríla 2025',
     iso: '2025-04-29',
     readTime: '8 min čítania',
-    content: `„Máme pekný web, ale zákazníci z neho nechodia." Túto vetu počúvame od majiteľov firiem prekvapivo často — a takmer vždy nasleduje rovnaký záver: problém musí byť v trhu, v konkurencii alebo v tom, že „ľudia dnes proste nekupujú". Realita je iná. Vo väčšine prípadov web vyzerá vizuálne v poriadku, no z pohľadu návštevníka je nefunkčný tam, kde to najviac bolí — pri rozhodovaní, či zavolať práve vám.
+    content: `„Máme pekný web, ale zákazníkov nám neprináša." Túto vetu počúvame od majiteľov firiem prekvapivo často — a takmer vždy nasleduje rovnaký záver: problém musí byť v trhu, v konkurencii alebo v tom, že „ľudia dnes proste nekupujú". Realita je iná. Vo väčšine prípadov web vyzerá vizuálne v poriadku, no z pohľadu návštevníka je nefunkčný tam, kde to najviac bolí — pri rozhodovaní, či zavolať práve vám.
 
 Ak máte web už mesiace alebo roky a dopyty stále chodia len z odporúčaní, oplatí sa pozrieť sa naň očami niekoho, kto vás nepozná a hľadá vašu službu prvýkrát.
 
