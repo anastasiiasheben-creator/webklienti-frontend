@@ -36,7 +36,7 @@ function ScrollToTop() {
 
 const T = { sk, cz, en };
 const EMPTY_FORM = { name: '', email: '', phone: '', website: '', package: '', message: '', consent: false };
-const NAV_PAGES = ['cennik', 'referencie', 'o-nas'];
+const NAV_PAGES = ['o-nas', 'referencie', 'cennik'];
 const HOME_LABEL = { sk: 'Domov', cz: 'Domů', en: 'Home' };
 const PRICE_SUB = {
   sk: [['/cennik#weby', 'Weby'], ['/cennik#eshopy', 'E-shopy']],

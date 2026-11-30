@@ -6,9 +6,9 @@ import logoImg from '../assets/logo.webp';
 // Spoločná hlavička pre blog, články a ochranu súkromia (slovenská verzia webu).
 export const SITE_LINKS = [
   { to: '/', label: 'Domov' },
-  { to: '/cennik', label: 'Cenník' },
-  { to: '/referencie', label: 'Referencie' },
   { to: '/o-nas', label: 'O nás' },
+  { to: '/referencie', label: 'Portfólio' },
+  { to: '/cennik', label: 'Cenník' },
   { to: '/blog', label: 'Blog' },
   { to: '/kontakt', label: 'Kontakt' },
 ];

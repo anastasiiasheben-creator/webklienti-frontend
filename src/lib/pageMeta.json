@@ -1,26 +1,98 @@
 {
   "cennik": {
     "route": "/cennik",
-    "sk": { "nav": "Cenník", "h1": "Cenník tvorby webstránok", "intro": "Dva jasné balíky s pevnou cenou: web-vizitka od 249 € a biznis web na dopyty od 499 €. Bez skrytých mesačných poplatkov za web.", "title": "Cenník tvorby webstránok – od 249 € | WebKlienti", "description": "Koľko stojí webstránka u WebKlienti: web-vizitka od 249 €, biznis web na dopyty od 499 €. Čo je v cene, ako prebieha platba a odovzdanie." },
-    "cz": { "nav": "Ceník", "h1": "Ceník tvorby webových stránek", "intro": "Dva jasné balíčky s pevnou cenou. Bez skrytých měsíčních poplatků za web.", "title": "Ceník tvorby webových stránek | WebKlienti", "description": "Kolik stojí webová stránka u WebKlienti, co je v ceně a jak probíhá platba." },
-    "en": { "nav": "Pricing", "h1": "Website pricing", "intro": "Two clear packages with a fixed price. No hidden monthly fees for the website.", "title": "Website pricing | WebKlienti", "description": "What a website costs at WebKlienti, what is included and how payment works." }
+    "sk": {
+      "nav": "Cenník",
+      "h1": "Cenník tvorby webstránok",
+      "intro": "Dva jasné balíky s pevnou cenou: web-vizitka od 249 € a biznis web na dopyty od 499 €. Bez skrytých mesačných poplatkov za web.",
+      "title": "Cenník tvorby webstránok – od 249 € | WebKlienti",
+      "description": "Koľko stojí webstránka u WebKlienti: web-vizitka od 249 €, biznis web na dopyty od 499 €. Čo je v cene, ako prebieha platba a odovzdanie."
+    },
+    "cz": {
+      "nav": "Ceník",
+      "h1": "Ceník tvorby webových stránek",
+      "intro": "Dva jasné balíčky s pevnou cenou. Bez skrytých měsíčních poplatků za web.",
+      "title": "Ceník tvorby webových stránek | WebKlienti",
+      "description": "Kolik stojí webová stránka u WebKlienti, co je v ceně a jak probíhá platba."
+    },
+    "en": {
+      "nav": "Pricing",
+      "h1": "Website pricing",
+      "intro": "Two clear packages with a fixed price. No hidden monthly fees for the website.",
+      "title": "Website pricing | WebKlienti",
+      "description": "What a website costs at WebKlienti, what is included and how payment works."
+    }
   },
   "referencie": {
     "route": "/referencie",
-    "sk": { "nav": "Referencie", "h1": "Referencie a realizované weby", "intro": "Skutočné projekty a výsledky našich klientov.", "title": "Referencie – realizované webstránky | WebKlienti", "description": "Realizované webstránky WebKlienti: čo sme pre klientov vytvorili a aké výsledky web priniesol." },
-    "cz": { "nav": "Reference", "h1": "Reference a realizované weby", "intro": "Skutečné projekty a výsledky našich klientů.", "title": "Reference – realizované weby | WebKlienti", "description": "Realizované webové stránky WebKlienti a jejich výsledky." },
-    "en": { "nav": "References", "h1": "References and completed websites", "intro": "Real projects and results of our clients.", "title": "References – completed websites | WebKlienti", "description": "Websites built by WebKlienti and the results they brought." }
+    "sk": {
+      "nav": "Portfólio",
+      "h1": "Portfólio – naše realizované weby",
+      "intro": "Skutočné projekty a výsledky našich klientov.",
+      "title": "Portfólio a referencie – realizované webstránky | WebKlienti",
+      "description": "Realizované webstránky WebKlienti: čo sme pre klientov vytvorili a aké výsledky web priniesol."
+    },
+    "cz": {
+      "nav": "Portfolio",
+      "h1": "Portfolio – naše realizované weby",
+      "intro": "Skutečné projekty a výsledky našich klientů.",
+      "title": "Portfolio a reference – realizované weby | WebKlienti",
+      "description": "Realizované webové stránky WebKlienti a jejich výsledky."
+    },
+    "en": {
+      "nav": "Portfolio",
+      "h1": "Portfolio – websites we have built",
+      "intro": "Real projects and results of our clients.",
+      "title": "Portfolio and references – completed websites | WebKlienti",
+      "description": "Websites built by WebKlienti and the results they brought."
+    }
   },
   "o-nas": {
     "route": "/o-nas",
-    "sk": { "nav": "O nás", "h1": "O nás", "intro": "Kto stojí za WebKlienti a ako pracujeme.", "title": "O nás – kto stojí za WebKlienti | WebKlienti", "description": "WebKlienti z Trnavy: tvorba webstránok pre živnostníkov a malé firmy. Komunikujete priamo s tvorcom webu." },
-    "cz": { "nav": "O nás", "h1": "O nás", "intro": "Kdo stojí za WebKlienti a jak pracujeme.", "title": "O nás | WebKlienti", "description": "WebKlienti z Trnavy: tvorba webů pro živnostníky a malé firmy." },
-    "en": { "nav": "About", "h1": "About us", "intro": "Who is behind WebKlienti and how we work.", "title": "About us | WebKlienti", "description": "WebKlienti from Trnava, Slovakia: websites for sole traders and small businesses." }
+    "sk": {
+      "nav": "O nás",
+      "h1": "O nás",
+      "intro": "Kto stojí za WebKlienti a ako pracujeme.",
+      "title": "O nás – kto stojí za WebKlienti | WebKlienti",
+      "description": "WebKlienti z Trnavy: tvorba webstránok pre živnostníkov a malé firmy. Komunikujete priamo s tvorcom webu."
+    },
+    "cz": {
+      "nav": "O nás",
+      "h1": "O nás",
+      "intro": "Kdo stojí za WebKlienti a jak pracujeme.",
+      "title": "O nás | WebKlienti",
+      "description": "WebKlienti z Trnavy: tvorba webů pro živnostníky a malé firmy."
+    },
+    "en": {
+      "nav": "About",
+      "h1": "About us",
+      "intro": "Who is behind WebKlienti and how we work.",
+      "title": "About us | WebKlienti",
+      "description": "WebKlienti from Trnava, Slovakia: websites for sole traders and small businesses."
+    }
   },
   "kontakt": {
     "route": "/kontakt",
-    "sk": { "nav": "Kontakt", "h1": "Kontakt a nezáväzný dopyt", "intro": "Napíšte nám, čo potrebujete. Prvý návrh pošleme do 24 hodín, bez záväzkov.", "title": "Kontakt – nezáväzný dopyt na web | WebKlienti", "description": "Kontaktujte WebKlienti: formulár, telefón +421 907 890 600, WhatsApp a e-mail info@webklienti.com. Mozartova 12, Trnava." },
-    "cz": { "nav": "Kontakt", "h1": "Kontakt a nezávazná poptávka", "intro": "Napište nám, co potřebujete. První návrh pošleme do 24 hodin.", "title": "Kontakt | WebKlienti", "description": "Kontaktujte WebKlienti: formulář, telefon, WhatsApp a e-mail." },
-    "en": { "nav": "Contact", "h1": "Contact and free inquiry", "intro": "Tell us what you need. We send the first draft within 24 hours.", "title": "Contact | WebKlienti", "description": "Contact WebKlienti: form, phone, WhatsApp and e-mail." }
+    "sk": {
+      "nav": "Kontakt",
+      "h1": "Kontakt a nezáväzný dopyt",
+      "intro": "Napíšte nám, čo potrebujete. Prvý návrh pošleme do 24 hodín, bez záväzkov.",
+      "title": "Kontakt – nezáväzný dopyt na web | WebKlienti",
+      "description": "Kontaktujte WebKlienti: formulár, telefón +421 907 890 600, WhatsApp a e-mail info@webklienti.com. Mozartova 12, Trnava."
+    },
+    "cz": {
+      "nav": "Kontakt",
+      "h1": "Kontakt a nezávazná poptávka",
+      "intro": "Napište nám, co potřebujete. První návrh pošleme do 24 hodin.",
+      "title": "Kontakt | WebKlienti",
+      "description": "Kontaktujte WebKlienti: formulář, telefon, WhatsApp a e-mail."
+    },
+    "en": {
+      "nav": "Contact",
+      "h1": "Contact and free inquiry",
+      "intro": "Tell us what you need. We send the first draft within 24 hours.",
+      "title": "Contact | WebKlienti",
+      "description": "Contact WebKlienti: form, phone, WhatsApp and e-mail."
+    }
   }
 }
