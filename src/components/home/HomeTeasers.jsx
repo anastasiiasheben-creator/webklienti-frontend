@@ -29,6 +29,7 @@ export function CaseTeaser({ lang }) {
   const t = TXT[lang] || TXT.sk;
   return (
     <div className="ht-sec ht-light">
+      <div className="ht-sec-inner">
       <Link to="/portfolio" className="ht-case">
         <img src={montwellImg} alt="Montwell.sk – webstránka" width="320" height="200" loading="lazy" />
         <div>
@@ -38,6 +39,7 @@ export function CaseTeaser({ lang }) {
           <span className="ht-link">{t.caseCta}</span>
         </div>
       </Link>
+      </div>
     </div>
   );
 }
@@ -46,6 +48,7 @@ export function AboutTeaser({ lang }) {
   const t = TXT[lang] || TXT.sk;
   return (
     <div className="ht-sec sec-dark ht-sec--about">
+      <div className="ht-sec-inner">
       <div className="ht-about ht-about--card">
         <div className="ht-avatar"><img src={photoImg} alt="Ing. Anastasiia Sheben – WebKlienti" width="96" height="96" loading="lazy" /></div>
         <div style={{ flex: 1 }}>
@@ -53,6 +56,7 @@ export function AboutTeaser({ lang }) {
           <p className="ht-p">{t.aboutP}</p>
         </div>
         <Link to="/o-nas" className="btn-ghost">{t.aboutCta}</Link>
+      </div>
       </div>
     </div>
   );
