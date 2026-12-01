@@ -60,7 +60,7 @@ function PageHeader({ meta, lang, t, page, onCta }) {
       <div style={{ maxWidth: 1200, margin: '0 auto', position: 'relative', zIndex: 1 }}>
         <p className="section-label">{meta.nav}</p>
         <h1 className="hero-h1" style={{ fontSize: 'clamp(32px, 4.4vw, 60px)', marginBottom: 20 }}>{meta.h1}</h1>
-        <p className="hero-sub" style={{ margin: '0 auto 32px', maxWidth: 680 }}>{meta.intro}</p>
+        <p className="hero-sub" style={{ margin: '0 auto 32px', maxWidth: 680 }}>{meta.intro.split('\n').map((line, i) => <span key={i}>{i > 0 && <br />}{line}</span>)}</p>
         {page !== 'kontakt' && (
           <div style={{ display: 'flex', gap: 12, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 28 }}>
             <button onClick={onCta} className="btn-primary">{t.navCta} →</button>
