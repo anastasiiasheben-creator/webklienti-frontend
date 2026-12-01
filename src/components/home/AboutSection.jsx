@@ -10,7 +10,7 @@ const TEXT = {
     label: 'O nás',
     title: 'Programátorka s obchodným myslením',
     paragraphs: [
-      'Volám sa Anastasiia Sheben a WebKlienti som založila v Trnave, aby aj živnostníci a malé firmy mali web, ktorý im reálne prináša zákazníkov – nie len pekný obrázok na internete.',
+      'Volám sa Stejsi a WebKlienti som založila v Trnave, aby aj živnostníci a malé firmy mali web, ktorý im reálne prináša zákazníkov – nie len pekný obrázok na internete.',
       'Som inžinierka v odbore vývoj softvéru a od roku 2021 pracujem ako softvérová inžinierka: vyvíjam webové aplikácie a databázy. Každý web preto staviam od prvého riadku kódu – rýchly, bezpečný a bez kupovaných šablón.',
       'Predtým som 12 rokov pôsobila v obchode a manažmente v sektore B2B aj B2C: viedla som dopravnú firmu na Slovensku, získavala zákazníkov od nuly, budovala obchodné siete a robila marketing vrátane Instagramu. Viem teda, čo zákazník na webe hľadá a čo ho presvedčí, aby vám zavolal.',
       'Pri každom projekte komunikujete priamo so mnou – po slovensky, anglicky alebo rusky. Web dostanete hotový, s mobilnou verziou a základným SEO, a je váš – bez mesačných poplatkov za platformu.',
@@ -31,7 +31,7 @@ const TEXT = {
     label: 'O nás',
     title: 'Programátorka s obchodním myšlením',
     paragraphs: [
-      'Jmenuji se Anastasiia Sheben a WebKlienti jsem založila v Trnavě, aby i živnostníci a malé firmy měli web, který jim skutečně přivádí zákazníky – ne jen hezký obrázek na internetu.',
+      'Jmenuji se Stejsi a WebKlienti jsem založila v Trnavě, aby i živnostníci a malé firmy měli web, který jim skutečně přivádí zákazníky – ne jen hezký obrázek na internetu.',
       'Jsem inženýrka v oboru vývoje softwaru a od roku 2021 pracuji jako softwarová inženýrka: vyvíjím webové aplikace a databáze. Každý web proto stavím od prvního řádku kódu – rychlý, bezpečný a bez kupovaných šablon.',
       'Předtím jsem 12 let působila v obchodu a managementu v sektoru B2B i B2C: vedla jsem dopravní firmu na Slovensku, získávala zákazníky od nuly, budovala obchodní sítě a dělala marketing včetně Instagramu. Vím tedy, co zákazník na webu hledá a co ho přesvědčí, aby vám zavolal.',
       'U každého projektu komunikujete přímo se mnou. Web dostanete hotový, s mobilní verzí a základním SEO, a je váš – bez měsíčních poplatků za platformu.',
@@ -52,7 +52,7 @@ const TEXT = {
     label: 'About',
     title: 'A developer with a business mindset',
     paragraphs: [
-      'My name is Anastasiia Sheben. I founded WebKlienti in Trnava, Slovakia, so that sole traders and small businesses get a website that actually brings them customers – not just a nice picture on the internet.',
+      'My name is Stejsi. I founded WebKlienti in Trnava, Slovakia, so that sole traders and small businesses get a website that actually brings them customers – not just a nice picture on the internet.',
       'I am a software engineer by degree and have worked as a software engineer since 2021, building web applications and databases. That is why I build every website from the first line of code – fast, secure and without purchased templates.',
       'Before that I spent 12 years in sales and management in B2B and B2C: I managed a transport company in Slovakia, won customers from scratch, built sales networks and did marketing including Instagram. So I know what customers look for on a website and what convinces them to call you.',
       'On every project you talk directly to me – in Slovak, English or Russian. You get a finished website with a mobile version and basic SEO, and it is yours – no monthly platform fees.',
