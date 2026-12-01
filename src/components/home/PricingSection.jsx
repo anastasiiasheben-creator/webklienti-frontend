@@ -25,7 +25,7 @@ function Pack({ card, t, onSelectPackage }) {
 
 export default function PricingSection({ t, onSelectPackage, home = false }) {
   return (
-    <div id="pricing" className="sec-dark" style={{ padding: '104px 24px' }}>
+    <div id="pricing" className={home ? 'sec-dark' : 'sec-dark sec-divider'} style={{ padding: '104px 24px' }}>
       <div style={{ maxWidth: 1200, margin: '0 auto' }}>
         <div className="pricing-head">
         <p className="section-label">{t.pricingLabel}</p>

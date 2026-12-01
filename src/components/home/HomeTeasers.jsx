@@ -47,7 +47,7 @@ export function CaseTeaser({ lang }) {
 export function AboutTeaser({ lang }) {
   const t = TXT[lang] || TXT.sk;
   return (
-    <div className="ht-sec sec-dark ht-sec--about">
+    <div className="ht-sec sec-dark ht-sec--about sec-divider">
       <div className="ht-sec-inner">
       <div className="ht-about ht-about--card">
         <div className="ht-avatar"><img src={photoImg} alt="Ing. Anastasiia Sheben – WebKlienti" width="96" height="96" loading="lazy" /></div>

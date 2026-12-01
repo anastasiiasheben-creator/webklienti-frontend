@@ -194,8 +194,8 @@
 /* Photo ring */
 .av-photo-wrap { margin-bottom: 20px; }
 .av-photo-ring {
-  width: 120px;
-  height: 120px;
+  width: 240px;
+  height: 240px;
   border-radius: 50%;
   background: var(--ink);
   border: 2px solid rgba(251, 191, 36, 0.55);
@@ -207,6 +207,7 @@
 }
 .av-photo-img.is-logo { width: 72px; height: 72px; object-fit: contain; }
 .av-photo-img.is-photo { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+@media (max-width: 700px) { .av-photo-ring { width: 180px; height: 180px; } }
 
 /* Card text */
 .av-card-name {
@@ -537,7 +538,10 @@
 }
 
 /* Oddelenie upútavky O nás od cenníka (DESIGN-006) */
-.ht-sec--about { background: var(--ink2); border-top: 1px solid var(--gold); }
+.ht-sec--about { background: var(--ink2); }
+/* Zlatá linka medzi tmavými sekciami – rovnaká ako hore v pätičke */
+.sec-divider { position: relative; }
+.sec-divider::before { content: ''; position: absolute; top: 0; left: 50%; transform: translateX(-50%); width: min(720px, 80%); height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); opacity: .8; box-shadow: 0 0 14px rgba(251, 191, 36, 0.45); pointer-events: none; }
 .ht-about--card { background: rgba(255, 255, 255, 0.04); border: 1px solid var(--line); border-radius: 20px; padding: 32px 28px; }
 @media (max-width: 760px) { .ht-about--card { padding: 24px 20px; border-radius: 16px; } }
 
@@ -582,3 +586,19 @@
 @media (max-width: 900px) { .sf-grid { grid-template-columns: 1fr 1fr; gap: 40px 32px; } .sf-brand { grid-column: 1 / -1; } }
 @media (max-width: 520px) { .sf-wrap { padding-top: 56px; } .sf-grid { grid-template-columns: 1fr; gap: 32px; } .sf-bottom { flex-direction: column; } }
 .blog-hero .crumbs { display: flex !important; }
+
+/* Prepínač jazyka – vlajky (Flags.jsx), aktívna so zlatým rámikom */
+.lang-flag { width: 34px; height: 26px; padding: 2px; border-radius: 6px; border: 2px solid transparent; background: none; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; opacity: .6; transition: opacity .15s, border-color .15s, transform .15s; }
+.lang-flag svg { width: 26px; height: 18px; border-radius: 3px; display: block; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.15); }
+.lang-flag:hover { opacity: 1; transform: translateY(-1px); }
+.lang-flag.is-active { opacity: 1; border-color: var(--gold); }
+.lang-flag:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+
+/* Náš proces – na mobile iba číslo + názov kroku (kratšia stránka) */
+@media (max-width: 760px) {
+  .solution-grid { gap: 10px !important; margin-top: 32px !important; margin-bottom: 32px !important; }
+  .step-card { display: flex; align-items: center; gap: 14px; padding: 14px 16px !important; }
+  .step-card .step-num { margin-bottom: 0 !important; flex-shrink: 0; }
+  .step-card .step-title { margin-bottom: 0 !important; font-size: 16px !important; }
+  .step-card .step-desc { display: none; }
+}

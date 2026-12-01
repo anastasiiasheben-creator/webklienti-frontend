@@ -22,6 +22,7 @@ import ContactSection from './components/home/ContactSection';
 import { CaseTeaser, AboutTeaser } from './components/home/HomeTeasers';
 import AboutSection from './components/home/AboutSection';
 import Footer from './components/Footer';
+import { LangFlags } from './components/Flags';
 import ResultsTicker from './components/home/ResultsTicker';
 import './design.css';
 
@@ -189,14 +190,6 @@ function SitePage({ page = 'home' }) {
     setTimeout(() => scrollTo('contact'), 50);
   };
 
-  const langBtn = (code) => ({
-    background: lang === code ? '#FBBF24' : 'transparent',
-    border: lang === code ? '1px solid #FBBF24' : '1px solid rgba(255,255,255,0.22)',
-    color: lang === code ? '#0B1020' : '#E2E8F0',
-    padding: '4px 10px', borderRadius: 8, fontSize: 12, fontWeight: 700,
-    cursor: 'pointer', transition: 'all .15s', letterSpacing: 1,
-  });
-
   return (
     <div style={{ fontFamily: "'Inter', -apple-system, sans-serif", background: C.bg, color: C.text, minHeight: '100vh' }}>
       <Helmet>
@@ -287,14 +280,10 @@ function SitePage({ page = 'home' }) {
           <Link to="/kontakt" className="nav-link" aria-current={pathname === '/kontakt' ? 'page' : undefined}>{PAGE_META.kontakt[lang].nav}</Link>
         </div>
         <div style={{ display: 'flex', gap: 20, alignItems: 'center' }} className="desktop-nav">
+          <LangFlags lang={lang} setLang={setLang} />
           <a href="tel:+421907890600" className="nav-phone">
             <FaPhoneAlt size={12} style={{ color: '#FBBF24' }} /> +421 907 890 600
           </a>
-          <div style={{ display: 'flex', gap: 4 }}>
-            {['sk', 'cz', 'en'].map(code => (
-              <button key={code} onClick={() => setLang(code)} style={langBtn(code)}>{code.toUpperCase()}</button>
-            ))}
-          </div>
           <button onClick={() => scrollTo('contact')} className="btn-primary" style={{ height: 40, fontSize: 14, padding: '0 18px' }}>{t.navCta}</button>
         </div>
         <button onClick={() => setMenuOpen(!menuOpen)} className="hamburger" aria-label="Menu" style={{ display: 'none', background: 'none', border: 'none', cursor: 'pointer', padding: 8, flexDirection: 'column', gap: 5 }}>
@@ -315,11 +304,7 @@ function SitePage({ page = 'home' }) {
           <a href="tel:+421907890600" className="nav-phone" style={{ fontSize: 16, padding: '8px 0' }}>
             <FaPhoneAlt size={14} style={{ color: C.blue }} /> +421 907 890 600
           </a>
-          <div style={{ display: 'flex', gap: 8, paddingTop: 4 }}>
-            {['sk', 'cz', 'en'].map(code => (
-              <button key={code} onClick={() => setLang(code)} style={langBtn(code)}>{code.toUpperCase()}</button>
-            ))}
-          </div>
+          <div style={{ paddingTop: 4 }}><LangFlags lang={lang} setLang={setLang} gap={10} /></div>
           <button onClick={() => scrollTo('contact')} className="btn-primary" style={{ width: '100%', marginTop: 8 }}>{t.navCta}</button>
         </div>
       )}

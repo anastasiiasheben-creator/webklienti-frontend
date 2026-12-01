@@ -86,8 +86,8 @@ function AboutVlastny({ t }) {
               <img
                 src={PHOTO || logoImg}
                 alt={t.alt}
-                width="72"
-                height="72"
+                width="240"
+                height="240"
                 loading="lazy"
                 className={PHOTO ? 'is-photo av-photo-img' : 'is-logo av-photo-img'}
               />

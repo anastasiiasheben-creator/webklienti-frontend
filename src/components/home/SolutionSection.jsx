@@ -23,12 +23,12 @@ export function SolutionSection({ t, onCta, lang }) {
         </h2>
         <div className="solution-grid" style={{ display: 'grid', gridTemplateColumns: 'repeat(4, 1fr)', gap: 16, marginBottom: 48, marginTop: 48 }}>
           {t.solutionSteps.map((s, i) => (
-            <div key={i} className="card">
-              <div style={{ fontSize: 13, fontWeight: 700, color: C.blue, background: 'rgba(37,99,235,0.08)', padding: '4px 10px', borderRadius: 8, display: 'inline-block', marginBottom: 16 }}>
+            <div key={i} className="card step-card">
+              <div className="step-num" style={{ fontSize: 13, fontWeight: 700, color: C.blue, background: 'rgba(37,99,235,0.08)', padding: '4px 10px', borderRadius: 8, display: 'inline-block', marginBottom: 16 }}>
                 {s.num}
               </div>
-              <h3 style={{ fontSize: 17, fontWeight: 600, color: C.text, marginBottom: 8 }}>{s.title}</h3>
-              <p style={{ fontSize: 14, color: C.textSub, lineHeight: 1.6 }}>{s.desc}</p>
+              <h3 className="step-title" style={{ fontSize: 17, fontWeight: 600, color: C.text, marginBottom: 8 }}>{s.title}</h3>
+              <p className="step-desc" style={{ fontSize: 14, color: C.textSub, lineHeight: 1.6 }}>{s.desc}</p>
             </div>
           ))}
         </div>
