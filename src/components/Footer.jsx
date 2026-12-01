@@ -5,9 +5,9 @@ import logoImg from '../assets/logo.webp';
 // Spoločná pätička pre všetky stránky (hlavné stránky aj blog/GDPR).
 // links = [{ to, label }] – položky menu v jazyku stránky.
 const L = {
-  sk: { tagline: 'Profesionálny webdizajn zameraný na výsledky', note: 'Každý projekt staviame od prvej línie kódu – žiadne pomalé, kupované šablóny.', pages: 'Stránky', services: 'Služby', contact: 'Kontakt', webs: 'Webstránky', eshops: 'E-shopy', portfolio: 'Portfólio', free: 'Návrh zdarma', cta: 'Získať návrh zdarma', country: 'Slovensko', privacy: 'Ochrana osobných údajov', foot: 'Pätička' },
-  cz: { tagline: 'Profesionální webdesign zaměřený na výsledky', note: 'Každý projekt stavíme od první linie kódu – žádné pomalé, kupované šablony.', pages: 'Stránky', services: 'Služby', contact: 'Kontakt', webs: 'Webové stránky', eshops: 'E-shopy', portfolio: 'Portfolio', free: 'Návrh zdarma', cta: 'Získat návrh zdarma', country: 'Slovensko', privacy: 'Ochrana osobních údajů', foot: 'Patička' },
-  en: { tagline: 'Professional web design focused on results', note: 'Every project is hand-coded from line one – no slow, bought themes.', pages: 'Pages', services: 'Services', contact: 'Contact', webs: 'Websites', eshops: 'E-shops', portfolio: 'Portfolio', free: 'Free proposal', cta: 'Get a free proposal', country: 'Slovakia', privacy: 'Privacy policy', foot: 'Footer' },
+  sk: { tagline: 'Profesionálny webdizajn zameraný na výsledky', note: 'Každý projekt staviame od prvej línie kódu – žiadne pomalé, kupované šablóny.', pages: 'Stránky', services: 'Služby', contact: 'Kontakt', webs: 'Webstránky', eshops: 'E-shopy', portfolio: 'Portfólio', free: 'Návrh zdarma', cta: 'Získať návrh zdarma', country: 'Slovensko', privacy: 'Ochrana osobných údajov', foot: 'Pätička', open: 'Prijímame nové projekty' },
+  cz: { tagline: 'Profesionální webdesign zaměřený na výsledky', note: 'Každý projekt stavíme od první linie kódu – žádné pomalé, kupované šablony.', pages: 'Stránky', services: 'Služby', contact: 'Kontakt', webs: 'Webové stránky', eshops: 'E-shopy', portfolio: 'Portfolio', free: 'Návrh zdarma', cta: 'Získat návrh zdarma', country: 'Slovensko', privacy: 'Ochrana osobních údajů', foot: 'Patička', open: 'Přijímáme nové projekty' },
+  en: { tagline: 'Professional web design focused on results', note: 'Every project is hand-coded from line one – no slow, bought themes.', pages: 'Pages', services: 'Services', contact: 'Contact', webs: 'Websites', eshops: 'E-shops', portfolio: 'Portfolio', free: 'Free proposal', cta: 'Get a free proposal', country: 'Slovakia', privacy: 'Privacy policy', foot: 'Footer', open: 'Taking on new projects' },
 };
 
 export default function Footer({ lang = 'sk', links }) {
@@ -28,6 +28,7 @@ export default function Footer({ lang = 'sk', links }) {
               <a href="https://www.facebook.com/profile.php?id=61588797397714" target="_blank" rel="noopener noreferrer" aria-label="Facebook" className="sf-fb"><FaFacebookF /></a>
               <a href="https://www.instagram.com/webklienti" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="sf-ig"><FaInstagram /></a>
             </div>
+            <p className="sf-open"><i aria-hidden="true" />{t.open}</p>
           </div>
 
           <div className="sf-col" role="navigation" aria-label={t.foot}>
@@ -35,7 +36,7 @@ export default function Footer({ lang = 'sk', links }) {
             {links.map((l) => <Link key={l.to} to={l.to}>{l.label}</Link>)}
           </div>
 
-          <div className="sf-col">
+          <div className="sf-col" role="navigation" aria-label={t.services}>
             <h3>{t.services}</h3>
             <Link to="/cennik#weby">{t.webs}</Link>
             <Link to="/cennik#eshopy">{t.eshops}</Link>

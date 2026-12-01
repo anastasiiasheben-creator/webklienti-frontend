@@ -72,7 +72,7 @@ export function FAQSection({ t, openFaq, setOpenFaq }) {
     <div id="faq" style={{ background: C.white, padding: '96px 40px', borderBottom: `1px solid ${C.border}` }}>
       <div style={{ maxWidth: 720, margin: '0 auto' }}>
         <p className="section-label">{t.faqLabel}</p>
-        <h2 style={{ fontSize: 'clamp(28px, 3vw, 36px)', fontWeight: 700, letterSpacing: '-0.01em', marginBottom: 40 }}>{t.faqTitle}</h2>
+        <h2 style={{ fontSize: 'clamp(28px, 3vw, 36px)', fontWeight: 700, letterSpacing: '-0.01em', marginBottom: 40, textWrap: 'balance' }}>{t.faqTitle}</h2>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 2 }}>
           {t.faqItems.map((item, i) => (
             <div key={i} style={{
