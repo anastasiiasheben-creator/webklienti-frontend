@@ -8,7 +8,7 @@ const PHOTO = photoImg;
 const TEXT = {
   sk: {
     label: 'O nás',
-    title: 'Web, ktorý prináša zákazníkov',
+    title: 'Programátorka s obchodným myslením',
     paragraphs: [
       'Volám sa Stejsi a WebKlienti som založila v Trnave, aby aj živnostníci a malé firmy mali web, ktorý im reálne prináša zákazníkov – nie len pekný obrázok na internete.',
       'Som inžinierka v odbore vývoj softvéru a od roku 2021 pracujem ako softvérová inžinierka: vyvíjam webové aplikácie a databázy. Každý web preto staviam od prvého riadku kódu – rýchly, bezpečný a bez kupovaných šablón.',
@@ -29,7 +29,7 @@ const TEXT = {
   },
   cz: {
     label: 'O nás',
-    title: 'Web, který přivádí zákazníky',
+    title: 'Programátorka s obchodním myšlením',
     paragraphs: [
       'Jmenuji se Stejsi a WebKlienti jsem založila v Trnavě, aby i živnostníci a malé firmy měli web, který jim skutečně přivádí zákazníky – ne jen hezký obrázek na internetu.',
       'Jsem inženýrka v oboru vývoje softwaru a od roku 2021 pracuji jako softwarová inženýrka: vyvíjím webové aplikace a databáze. Každý web proto stavím od prvního řádku kódu – rychlý, bezpečný a bez kupovaných šablon.',
@@ -50,7 +50,7 @@ const TEXT = {
   },
   en: {
     label: 'About',
-    title: 'A website that brings customers',
+    title: 'A developer with a business mindset',
     paragraphs: [
       'My name is Stejsi. I founded WebKlienti in Trnava, Slovakia, so that sole traders and small businesses get a website that actually brings them customers – not just a nice picture on the internet.',
       'I am a software engineer by degree and have worked as a software engineer since 2021, building web applications and databases. That is why I build every website from the first line of code – fast, secure and without purchased templates.',
