@@ -161,6 +161,8 @@ for (const [from, to] of legacySlugs) {
 // --- zápis ---
 const template = fs.readFileSync(path.join(BUILD, 'index.html'), 'utf8');
 
+const FAQ_SCHEMA = /<script type="application\/ld\+json">(?:(?!<\/script>)[\s\S])*"FAQPage"(?:(?!<\/script>)[\s\S])*<\/script>/;
+
 function render(page) {
   const url = SITE + (page.canonicalRoute || page.route);
   const ogTitle = page.ogTitle || page.title.replace(/\s*\|\s*WebKlienti$/, '');
@@ -176,9 +178,9 @@ function render(page) {
     [/<meta name="twitter:title" content="[^"]*"/, `<meta name="twitter:title" content="${esc(ogTitle)}"`],
     [/<meta name="twitter:description" content="[^"]*"/, `<meta name="twitter:description" content="${esc(page.description)}"`],
     [/<div id="root">[\s\S]*?<\/div>\s*<\/div>\s*(?=<\/body>)/, `<div id="root">${page.body}</div>`],
-    // FAQ z úvodnej stránky patrí iba tam; články majú vlastné FAQPage z BlogPost.jsx
-    [/<script type="application\/ld\+json">(?:(?!<\/script>)[\s\S])*"FAQPage"(?:(?!<\/script>)[\s\S])*<\/script>/, ''],
   ];
+  // FAQ sekcia je iba na /cennik, preto FAQPage schéma ostáva len tam; články majú vlastné FAQPage z BlogPost.jsx
+  if (page.route !== '/cennik') replacements.push([FAQ_SCHEMA, '']);
   if (page.article) replacements.push([/<meta property="og:type" content="[^"]*"/, '<meta property="og:type" content="article"']);
   if (page.redirect) replacements.push([/<title>/, `<meta http-equiv="refresh" content="0; url=${page.canonicalRoute}"><title>`]);
 
@@ -195,4 +197,6 @@ for (const page of pages) {
   fs.mkdirSync(dir, { recursive: true });
   fs.writeFileSync(path.join(dir, 'index.html'), render(page));
 }
+// úvodná stránka (build/index.html) už FAQ sekciu nemá → odstrániť aj FAQPage schému
+fs.writeFileSync(path.join(BUILD, 'index.html'), template.replace(FAQ_SCHEMA, ''));
 console.log(`prerender: ${pages.length} stránok`);

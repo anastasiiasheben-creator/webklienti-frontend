@@ -1,7 +1,7 @@
 import { useState, useEffect, lazy, Suspense } from 'react';
 import { Routes, Route, Link, Navigate, useLocation, useNavigate } from 'react-router-dom';
 import { Helmet } from 'react-helmet-async';
-import { FaWhatsapp, FaFacebookF, FaInstagram, FaPhoneAlt } from 'react-icons/fa';
+import { FaPhoneAlt } from 'react-icons/fa';
 import logoImg from './assets/logo.webp';
 
 import sk from './i18n/sk';
@@ -21,6 +21,7 @@ import { RiskSection, FAQSection, FinalCtaSection } from './components/home/Misc
 import ContactSection from './components/home/ContactSection';
 import { CaseTeaser, AboutTeaser } from './components/home/HomeTeasers';
 import AboutSection from './components/home/AboutSection';
+import Footer from './components/Footer';
 import ResultsTicker from './components/home/ResultsTicker';
 import './design.css';
 
@@ -333,7 +334,6 @@ function SitePage({ page = 'home' }) {
           <SolutionSection t={t} lang={lang} onCta={() => scrollTo('contact')} />
           <PricingSection t={t} onSelectPackage={handleSelectPackage} home />
           <AboutTeaser lang={lang} />
-          <FAQSection t={t} openFaq={openFaq} setOpenFaq={setOpenFaq} />
         </>)}
         {pageMeta && <PageHeader meta={pageMeta} lang={lang} t={t} page={page} onCta={() => scrollTo('contact')} />}
         {page === 'cennik' && (<>
@@ -379,36 +379,7 @@ function SitePage({ page = 'home' }) {
       </div>
 
       {/* FOOTER */}
-      <footer id="footer" style={{ background: C.dark, color: 'rgba(255,255,255,0.7)', textAlign: 'center', padding: '48px 24px', fontSize: 14 }}>
-        <img src={logoImg} alt="WebKlienti logo" width="36" height="36" style={{ height: 36, width: 36, objectFit: 'contain', marginBottom: 16, borderRadius: '50%' }} />
-        <div role="navigation" aria-label="Pätička" className="footer-links" style={{ display: 'flex', gap: 24, justifyContent: 'center', marginBottom: 16, flexWrap: 'wrap' }}>
-          <Link to="/" style={{ color: 'rgba(255,255,255,0.8)', textDecoration: 'none', fontWeight: 600 }}>{HOME_LABEL[lang]}</Link>
-          {[...NAV_PAGES, 'kontakt'].map(k => (
-            <Link key={k} to={PAGE_META[k].route} style={{ color: 'rgba(255,255,255,0.8)', textDecoration: 'none', fontWeight: 600 }}>{PAGE_META[k][lang].nav}</Link>
-          ))}
-          {lang === 'sk' && <Link to="/blog" style={{ color: 'rgba(255,255,255,0.8)', textDecoration: 'none', fontWeight: 600 }}>Blog</Link>}
-        </div>
-        <div className="footer-links" style={{ display: 'flex', gap: 24, justifyContent: 'center', marginBottom: 16, flexWrap: 'wrap' }}>
-          <a href="mailto:info@webklienti.com" style={{ color: 'rgba(255,255,255,0.6)', textDecoration: 'none' }}>info@webklienti.com</a>
-          <a href="tel:+421907890600" style={{ color: 'rgba(255,255,255,0.6)', textDecoration: 'none' }}>+421 907 890 600</a>
-          <span>webklienti.com</span>
-        </div>
-        <div style={{ display: 'flex', gap: 12, justifyContent: 'center', marginBottom: 20 }}>
-          <a href="https://wa.me/421907890600" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" style={{ width: 44, height: 44, background: '#25D366', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontSize: 20, textDecoration: 'none' }}><FaWhatsapp /></a>
-          <a href="https://www.facebook.com/profile.php?id=61588797397714" target="_blank" rel="noopener noreferrer" aria-label="Facebook" style={{ width: 44, height: 44, background: '#1877F2', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontSize: 18, textDecoration: 'none' }}><FaFacebookF /></a>
-          <a href="https://www.instagram.com/webklienti" target="_blank" rel="noopener noreferrer" aria-label="Instagram" style={{ width: 44, height: 44, background: 'linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888)', borderRadius: '50%', display: 'flex', alignItems: 'center', justifyContent: 'center', color: '#fff', fontSize: 18, textDecoration: 'none' }}><FaInstagram /></a>
-        </div>
-        <p style={{ marginBottom: 12, fontSize: 13, color: 'rgba(255,255,255,0.6)' }}>
-          Ing. A. Sheben - WebKlienti &bull; IČO: 56360495 &bull; DIČ: 1087134598 &bull; Mozartova 12, Trnava, Slovensko
-        </p>
-        <p style={{ marginBottom: 8 }}>{t.footerRights}</p>
-        <p style={{ fontSize: 13, color: 'rgba(255,255,255,0.6)', fontStyle: 'italic' }}>{t.statNote}</p>
-        <div style={{ marginTop: 32, paddingTop: 32, borderTop: '1px solid rgba(255,255,255,0.1)' }}>
-          <button onClick={() => scrollTo('contact')} className="btn-primary" style={{ fontSize: 15 }}>
-            {t.heroCta}
-          </button>
-        </div>
-      </footer>
+      <Footer lang={lang} links={[{ to: '/', label: HOME_LABEL[lang] }, ...[...NAV_PAGES, 'kontakt'].map(k => ({ to: PAGE_META[k].route, label: PAGE_META[k][lang].nav })), ...(lang === 'sk' ? [{ to: '/blog', label: 'Blog' }] : [])]} />
 
       {/* COOKIE BANNER */}
       {cookieVisible && (
