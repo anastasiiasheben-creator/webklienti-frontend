@@ -1,10 +1,9 @@
 import logoImg from '../../assets/logo.webp';
 import { Link } from 'react-router-dom';
 
-// Fotka: keď bude pripravená, vložte súbor do src/assets/ (napr. foto-o-nas.webp),
-// odkomentujte import nižšie a nastavte PHOTO = photoImg. Dovtedy sa zobrazí logo.
-// import photoImg from '../../assets/foto-o-nas.webp';
-const PHOTO = null;
+// Fotka majiteľky (orezaná na štvorec 480×480 z Ja.webp).
+import photoImg from '../../assets/foto-o-nas.webp';
+const PHOTO = photoImg;
 
 const TEXT = {
   sk: {
