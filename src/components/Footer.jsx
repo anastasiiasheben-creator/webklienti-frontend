@@ -5,9 +5,9 @@ import logoImg from '../assets/logo.webp';
 // Spoločná pätička pre všetky stránky (hlavné stránky aj blog/GDPR).
 // links = [{ to, label }] – položky menu v jazyku stránky.
 const L = {
-  sk: { tagline: 'Profesionálny webdizajn zameraný na výsledky', note: 'Každý projekt staviame od prvej línie kódu – žiadne pomalé, kupované šablóny.', pages: 'Stránky', services: 'Služby', contact: 'Kontakt', webs: 'Webstránky', eshops: 'E-shopy', portfolio: 'Landing page od 249 €', free: 'Návrh zdarma', cta: 'Získať návrh zdarma', country: 'Slovensko', privacy: 'Ochrana osobných údajov', foot: 'Pätička', open: 'Prijímame nové projekty' },
-  cz: { tagline: 'Profesionální webdesign zaměřený na výsledky', note: 'Každý projekt stavíme od první linie kódu – žádné pomalé, kupované šablony.', pages: 'Stránky', services: 'Služby', contact: 'Kontakt', webs: 'Webové stránky', eshops: 'E-shopy', portfolio: 'Landing page od 249 €', free: 'Návrh zdarma', cta: 'Získat návrh zdarma', country: 'Slovensko', privacy: 'Ochrana osobních údajů', foot: 'Patička', open: 'Přijímáme nové projekty' },
-  en: { tagline: 'Professional web design focused on results', note: 'Every project is hand-coded from line one – no slow, bought themes.', pages: 'Pages', services: 'Services', contact: 'Contact', webs: 'Websites', eshops: 'E-shops', portfolio: 'Landing page from €249', free: 'Free proposal', cta: 'Get a free proposal', country: 'Slovakia', privacy: 'Privacy policy', foot: 'Footer', open: 'Taking on new projects' },
+  sk: { tagline: 'Profesionálny webdizajn zameraný na výsledky', note: 'Každý projekt staviame od prvej línie kódu – žiadne pomalé, kupované šablóny.', pages: 'Stránky', services: 'Služby', contact: 'Kontakt', webs: 'Webstránky', eshops: 'E-shopy', free: 'Návrh zdarma', cta: 'Získať návrh zdarma', country: 'Slovensko', privacy: 'Ochrana osobných údajov', foot: 'Pätička', open: 'Prijímame nové projekty' },
+  cz: { tagline: 'Profesionální webdesign zaměřený na výsledky', note: 'Každý projekt stavíme od první linie kódu – žádné pomalé, kupované šablony.', pages: 'Stránky', services: 'Služby', contact: 'Kontakt', webs: 'Webové stránky', eshops: 'E-shopy', free: 'Návrh zdarma', cta: 'Získat návrh zdarma', country: 'Slovensko', privacy: 'Ochrana osobních údajů', foot: 'Patička', open: 'Přijímáme nové projekty' },
+  en: { tagline: 'Professional web design focused on results', note: 'Every project is hand-coded from line one – no slow, bought themes.', pages: 'Pages', services: 'Services', contact: 'Contact', webs: 'Websites', eshops: 'E-shops', free: 'Free proposal', cta: 'Get a free proposal', country: 'Slovakia', privacy: 'Privacy policy', foot: 'Footer', open: 'Taking on new projects' },
 };
 
 export default function Footer({ lang = 'sk', links }) {
@@ -40,7 +40,6 @@ export default function Footer({ lang = 'sk', links }) {
             <h3>{t.services}</h3>
             <Link to="/cennik#weby">{t.webs}</Link>
             <Link to="/cennik#eshopy">{t.eshops}</Link>
-            <Link to="/web-249">{t.portfolio}</Link>
             <Link to="/kontakt">{t.free}</Link>
           </div>
 
