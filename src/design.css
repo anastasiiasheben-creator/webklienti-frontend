@@ -576,3 +576,4 @@
 .sf-bottom a:hover { color: var(--gold); }
 @media (max-width: 900px) { .sf-grid { grid-template-columns: 1fr 1fr; gap: 40px 32px; } .sf-brand { grid-column: 1 / -1; } }
 @media (max-width: 520px) { .sf-wrap { padding-top: 56px; } .sf-grid { grid-template-columns: 1fr; gap: 32px; } .sf-bottom { flex-direction: column; } }
+.blog-hero .crumbs { display: flex !important; }

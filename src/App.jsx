@@ -57,7 +57,7 @@ function PageHeader({ meta, lang, t, page, onCta }) {
   return (
     <div className="sec-dark hero-dark" style={{ padding: '96px 24px 80px', textAlign: 'center' }}>
       <div style={{ maxWidth: 1200, margin: '0 auto', position: 'relative', zIndex: 1 }}>
-        <nav aria-label="Breadcrumb" className="crumbs"><Link to="/">{HOME_LABEL[lang]}</Link><span aria-hidden="true">/</span><span aria-current="page">{meta.nav}</span></nav>
+        <p className="section-label">{meta.nav}</p>
         <h1 className="hero-h1" style={{ fontSize: 'clamp(32px, 4.4vw, 60px)', marginBottom: 20 }}>{meta.h1}</h1>
         <p className="hero-sub" style={{ margin: '0 auto 32px', maxWidth: 680 }}>{meta.intro}</p>
         {page !== 'kontakt' && (
