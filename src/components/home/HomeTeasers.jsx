@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import montwellImg from '../../assets/montwell-preview-sm.webp';
-import logoImg from '../../assets/logo.webp';
+import photoImg from '../../assets/foto-o-nas.webp';
 
 // Krátke upútavky na úvodnej stránke (DESIGN-005): plný obsah je na /portfolio a /o-nas.
 // Čísla Montwell: Google Search Console 27. 6. – 28. 11. 2026 (records/SC-MONTWELL).
@@ -47,7 +47,7 @@ export function AboutTeaser({ lang }) {
   return (
     <div className="ht-sec sec-dark ht-sec--about">
       <div className="ht-about ht-about--card">
-        <div className="ht-avatar"><img src={logoImg} alt="" width="64" height="64" loading="lazy" /></div>
+        <div className="ht-avatar"><img src={photoImg} alt="Ing. Anastasiia Sheben – WebKlienti" width="96" height="96" loading="lazy" /></div>
         <div style={{ flex: 1 }}>
           <h2>{t.aboutH}</h2>
           <p className="ht-p">{t.aboutP}</p>
