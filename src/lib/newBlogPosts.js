@@ -756,6 +756,8 @@ Vo WebKlienti odovzdávame web až po kontrole kľúčových bodov. Ak chcete ma
 - **Výsledok za 5 mesiacov:** 822 zobrazení a 93 kliknutí z Google, priemerná pozícia okolo 8, bez Google Ads
 - **Web:** [montwell.sk](https://www.montwell.sk)
 
+**Ako spoluprácu hodnotí klient:** „Super služby! Som veľmi spokojný.“ – Matus K., ★★★★★ [hodnotenie na Google](https://maps.app.goo.gl/myy6ZLU7gQtCs8ZM8)
+
 ## Cieľ projektu
 
 Cieľ bol jednoduchý: aby Montwell našiel aj zákazník, ktorý firmu ešte nepozná. Človek, ktorý potrebuje zmontovať kuchyňu alebo presťahovať nábytok, nezačína na Instagrame. Otvorí Google a napíše, čo potrebuje.
