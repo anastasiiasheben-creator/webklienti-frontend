@@ -332,7 +332,7 @@ Vo WebKlienti vám pomôžeme skontrolovať dostupnosť, nastaviť doménu a pre
 
 Doména je teda adresa a hosting je miesto, kde web býva. Potrebujete oboje. Samotná doména bez hostingu návštevníkovi nič nezobrazí.
 
-Pri výbere služby si najprv prečítajte aj [čo je webhosting a prečo na ňom záleží](/blog/co-je-webhosting-a-preco-na-nom-zalezi), aby ste si doménu a hosting nezamieňali.
+Pri výbere služby si najprv prečítajte aj [ako si vybrať správnu doménu](/blog/ako-si-vybrat-spravnu-domenu), aby ste si doménu a hosting nezamieňali.
 
 ## Čo hosting ovplyvňuje
 
@@ -830,7 +830,7 @@ Spolupráca s Montwell ukazuje, že nový web nie je iba otázkou vizuálu. Vlas
 
 Za prvé tri mesiace web získal 57 kliknutí z Google pri priemernej pozícii 6,6. Ďalšie výsledky budú závisieť od obsahu, dopytu, konkurencie a toho, ako dobre sa podarí návštevnosť premieňať na kontakty.
 
-**Chcete podobný web pre svoju firmu? [Objednajte si web tu](/#contact) – stačí vyplniť krátky formulár.**`
+**Chcete podobný web pre svoju firmu? [Objednajte si web tu](/kontakt) – stačí vyplniť krátky formulár.**`
   },
   {
     slug: 'webstranka-pre-stavebnu-firmu',
@@ -979,7 +979,7 @@ Nemusíte, ale oplatí sa aspoň raz za mesiac pridať novú realizáciu. Je to 
 
 Web stavebnej firmy nepredáva dizajnom. Predáva tým, že zákazníkovi ukáže, čo ste postavili, kde pracujete, koľko to zhruba stojí a ako s vami prebieha spolupráca. Keď tieto veci napíšete konkrétne a doplníte ich profilom v Google Mapách, web začne pracovať popri odporúčaniach – aj vtedy, keď ste na stavbe a telefón nedvíhate.
 
-**Chcete web pre svoju stavebnú firmu? [Objednajte si web tu](/#contact) – stačí vyplniť krátky formulár.**`
+**Chcete web pre svoju stavebnú firmu? [Objednajte si web tu](/kontakt) – stačí vyplniť krátky formulár.**`
   },
   {
     slug: 'webstranka-pre-autoservis',
@@ -1122,7 +1122,7 @@ Hlavne otváracie hodiny, dovolenky a cenník. Ak ich máte neaktuálne, zákazn
 
 Web autoservisu nemusí byť veľký ani drahý. Musí rýchlo odpovedať na otázky vodiča: robíte to, čo potrebujem? Koľko to stojí? Kde ste? Ako sa objednám? Keď k tomu pridáte dobré recenzie a aktuálny profil v Google Mapách, budete pre ľudí vo vašom okolí jasnou voľbou vo chvíli, keď im zasvieti kontrolka.
 
-**Chcete moderný web pre svoj autoservis? [Objednajte si web tu](/#contact) – stačí vyplniť krátky formulár.**`
+**Chcete moderný web pre svoj autoservis? [Objednajte si web tu](/kontakt) – stačí vyplniť krátky formulár.**`
   },
   {
     slug: 'webstranka-pre-elektrikara',
@@ -1272,7 +1272,7 @@ Jednoduchý prezentačný web nemusí byť drahý. Prehľad cien nájdete v čl�
 
 Web elektrikára má dve úlohy: rýchlo pomôcť človeku, ktorému niečo nefunguje, a presvedčiť toho, kto si vyberá odborníka na väčšiu prácu. Konkrétne služby, oprávnenia, región, fotky z realizácií, referencie a viditeľný telefón – to je celý recept. Nič viac na začiatok nepotrebujete.
 
-**Chcete web pre svoju elektrikársku živnosť? [Objednajte si web tu](/#contact) – stačí vyplniť krátky formulár.**`
+**Chcete web pre svoju elektrikársku živnosť? [Objednajte si web tu](/kontakt) – stačí vyplniť krátky formulár.**`
   },
   {
     slug: 'ako-dostat-firmu-na-google-mapy',
@@ -1446,7 +1446,7 @@ Google Business Profile je najrýchlejší spôsob, ako sa lokálna firma dostan
 
 Ak chcete ďalšie tipy, ako prísť k zákazníkom z vyhľadávania, prečítajte si aj [Ako získať prvých zákazníkov cez Google bez reklamy](/blog/ako-ziskat-zakaznikov-z-google-bez-reklamy).
 
-**Chcete web, ktorý bude s vaším Google profilom spolupracovať a prinášať dopyty? [Napíšte nám](/#contact) – pripravíme ho za pár dní.**`
+**Chcete web, ktorý bude s vaším Google profilom spolupracovať a prinášať dopyty? [Napíšte nám](/kontakt) – pripravíme ho za pár dní.**`
   },
   {
     slug: 'preco-nestaci-mat-len-facebook',
@@ -1568,7 +1568,7 @@ Jednoduchý web nepotrebuje každodennú starostlivosť ako Facebook. Raz sa uro
 
 Facebook je dobrý na udržiavanie kontaktu so zákazníkmi, ktorých už máte. Ak chcete, aby vás našli aj noví ľudia – tí, ktorí práve teraz hľadajú vaše služby na Google –, potrebujete vlastný web. Nemusí byť veľký ani drahý. Musí byť jasný, rýchly a mať všetko, čo zákazník potrebuje vedieť, aby vám zavolal.
 
-**Máte zatiaľ iba Facebook a chcete jednoduchý web, ktorý vás ukáže na Google? [Ozvite sa nám](/#contact) – pripravíme ho za pár dní.**`
+**Máte zatiaľ iba Facebook a chcete jednoduchý web, ktorý vás ukáže na Google? [Ozvite sa nám](/kontakt) – pripravíme ho za pár dní.**`
   },
   {
     slug: 'ako-si-vybrat-dodavatela-webstranky',
@@ -1705,7 +1705,7 @@ Požiadajte dodávateľa o prevod domény na vás. Je to bežná vec a férový 
 
 Dobrého tvorcu webu nespoznáte podľa najkrajšieho portfólia ani najnižšej ceny. Spoznáte ho podľa toho, že vám jasne odpovie na otázky o doméne, poplatkoch, úpravách a termínoch, vysvetlí veci bez zbytočných cudzích slov a nesľubuje nemožné. Uložte si týchto 12 otázok a položte ich každému, s kým sa budete rozprávať. Aj nám.
 
-**Chcete jasnú ponuku bez skrytých poplatkov a s doménou na vaše meno? [Napíšte nám](/#contact) – odpovieme na všetky otázky ešte pred objednávkou.**`
+**Chcete jasnú ponuku bez skrytých poplatkov a s doménou na vaše meno? [Napíšte nám](/kontakt) – odpovieme na všetky otázky ešte pred objednávkou.**`
   },
   {
     slug: 'kolko-stoji-eshop-na-slovensku',
@@ -1859,7 +1859,7 @@ Výrazne menej. Prehľad nájdete v článku [Koľko stojí webstránka na Slove
 
 E-shop môže stáť pár eur mesačne aj desaťtisíce. Správna cena je tá, ktorá zodpovedá vášmu sortimentu, počtu objednávok a tomu, koľko času viete do obchodu vložiť. Pri rozpočte nezabudnite na platobnú bránu, dopravu, fotky, texty a hlavne na marketing – bez návštevníkov nepredá ani najkrajší e-shop.
 
-**Neviete, či potrebujete e-shop, alebo vám stačí web s objednávkovým formulárom? [Napíšte nám](/#contact) – poradíme, čo dáva zmysel pre vašu situáciu.**`
+**Neviete, či potrebujete e-shop, alebo vám stačí web s objednávkovým formulárom? [Napíšte nám](/kontakt) – poradíme, čo dáva zmysel pre vašu situáciu.**`
   },
   {
     slug: 'webstranka-pre-realitnu-kancelariu',
@@ -1995,7 +1995,7 @@ Závisí od toho, či potrebujete napojenie na realitný softvér a koľko ponú
 
 Web realitnej kancelárie nie je ďalší realitný portál. Jeho úlohou je presvedčiť predávajúceho, že práve vy predáte jeho nehnuteľnosť najlepšie. Aktuálna ponuka, stránka pre predávajúcich s ponukou ocenenia, skutoční makléri, overiteľné referencie a viditeľnosť vo vašom meste – to sú veci, ktoré prinášajú zákazky.
 
-**Chcete web, ktorý vašej realitke prinesie viac predávajúcich? [Napíšte nám](/#contact) – navrhneme riešenie podľa toho, ako pracujete.**`
+**Chcete web, ktorý vašej realitke prinesie viac predávajúcich? [Napíšte nám](/kontakt) – navrhneme riešenie podľa toho, ako pracujete.**`
   },
   {
     slug: 'ako-ziskat-viac-dopytov-cez-web',
@@ -2125,7 +2125,7 @@ Väčšinou nie. Mnohé z týchto zmien sa dajú urobiť na existujúcom webe. N
 
 Viac dopytov väčšinou neprinesie krajší dizajn, ale jasnejší web. Povedzte hneď na začiatku, čo robíte a pre koho, ukážte dôkazy, dajte orientačné ceny a umožnite ľuďom ozvať sa jedným ťuknutím. A potom sa im rýchlo ozvite.
 
-**Chcete vedieť, čo na vašom webe brzdí dopyty? [Napíšte nám](/#contact) – pozrieme sa naň a povieme vám, čo zmeniť ako prvé.**`
+**Chcete vedieť, čo na vašom webe brzdí dopyty? [Napíšte nám](/kontakt) – pozrieme sa naň a povieme vám, čo zmeniť ako prvé.**`
   },
   {
     slug: 'kolko-stoji-sprava-webu',
@@ -2253,6 +2253,469 @@ Pri bežných paušáloch väčšinou nie, alebo iba v základnej podobe. Ak chc
 
 Správa webu nemusí byť drahá. Pri jednoduchom webe platíte hlavne doménu a hosting a pár hodín práce ročne. Pri WordPresse a e-shopoch dáva zmysel paušál s aktualizáciami a zálohami. Vždy si však overte, čo presne je v cene, a majte doménu aj hosting na svoje meno.
 
-**Chcete web, ktorého prevádzka vás nebude stáť zbytočné peniaze? [Napíšte nám](/#contact) – povieme vám vopred, koľko bude stáť nielen tvorba, ale aj prevádzka.**`
+**Chcete web, ktorého prevádzka vás nebude stáť zbytočné peniaze? [Napíšte nám](/kontakt) – povieme vám vopred, koľko bude stáť nielen tvorba, ale aj prevádzka.**`
+  },
+  {
+    slug: 'spravca-webu-co-to-je-a-co-robi',
+    title: 'Správca webu: čo to je, čo robí a kedy ho vaša firma skutočne potrebuje',
+    metaTitle: 'Správca webu: čo to je, čo robí a kedy ho potrebujete',
+    excerpt: 'Správca webu udržuje váš web bezpečný, rýchly a aktuálny. Zistite, čo konkrétne robí, kedy ho vaša firma potrebuje a koľko stojí správa webu na Slovensku.',
+    date: '6. novembra 2026',
+    iso: '2026-11-06',
+    readTime: '9 min čítania',
+    content: `Správca webu je človek alebo agentúra, ktorá sa stará o technickú prevádzku vášho webu — aktualizácie, zálohy, bezpečnosť a drobné zmeny obsahu. Na Slovensku sa bežná správa webu pohybuje od 20 do 80 € mesačne. Ak váš web beží na WordPresse alebo inej aktívne vyvíjanej platforme, bez pravidelnej starostlivosti riskujete bezpečnostné diery, pomalý web a stratu zákazníkov.
+  
+  ## Čo je správa webu a čo zahŕňa
+  
+  Správa webu — alebo webová podpora — je súhrn pravidelných činností, ktoré zabezpečujú, že váš web funguje spoľahlivo, je bezpečný a zodpovedá aktuálnym potrebám vašej firmy.
+  
+  Web nie je produkt, ktorý sa raz dodá a potom beží sám. WordPress core vydáva každé tri mesiace hlavnú aktualizáciu a priebežne bezpečnostné záplaty. Pluginy sa aktualizujú ešte častejšie. Nespravovaný web zostáva dlhé mesiace so zastaranými komponentmi — a práve tam útočníci hľadajú vstupné body.
+  
+  Správa webu typicky zahŕňa tieto oblasti:
+  
+  - technické aktualizácie CMS, tém a pluginov,
+  - pravidelné zálohy dát a kódu,
+  - bezpečnostný monitoring a riešenie incidentov,
+  - kontrolu dostupnosti (uptime) a rýchlosti stránky,
+  - drobné obsahové zmeny (ceny, otváracie hodiny, kontaktné údaje),
+  - sledovanie analytiky a základné vyhodnotenie výsledkov.
+  
+  Dôležité rozlíšenie: **správa webu nie je to isté ako webhosting**. Hosting je prenájom serverového priestoru. Správa webu je starostlivosť o to, čo na tomto serveri beží — a tieto dve veci sa dajú kúpiť od rôznych dodávateľov.
+  
+  ## Čo konkrétne robí správca webu
+  
+  Pozrime sa na to, čo správca webu robí v praxi každý mesiac.
+  
+  **Aktualizácie a bezpečnosť.** Správca nasadí všetky dostupné aktualizácie WordPressu, pluginov a témy — ale nie naslepo. Pred každou aktualizáciou sa vytvorí záloha, zmeny sa otestujú a overí sa, že web po aktualizácii správne funguje.
+  
+  **Zálohy.** Automatické denné alebo týždenné zálohy ukladané mimo hlavného servera. Ak sa web pokazí alebo ho niekto hackne, obnova trvá hodiny, nie dni. Bez zálohy môže obnova trvať týždne — alebo sa vám obsah neobnoví vôbec.
+  
+  **Monitoring dostupnosti.** Nástroje na sledovanie uptime upozornia správcu ihneď, keď web prestane fungovať. Majiteľ firmy sa o výpadku dozvie od zákazníka — správca o tom vie v priebehu minút.
+  
+  **Drobné zmeny obsahu.** Zmenil sa váš cenník? Otváracie hodiny? Pribudol nový zamestnanec? Správca webu tieto zmeny zapracuje rýchlo, bez toho, aby ste museli čakať na programátora.
+  
+  **Rýchlosť a technický stav.** Správca pravidelne kontroluje Core Web Vitals, časy načítania a technické chyby — nefunkčné odkazy a chyby 404. Pomalý web odháňa zákazníkov ešte pred tým, ako si prečítajú prvú vetu.
+  
+  ## Čo sa stane, ak web nikto nespravuje
+  
+  Mnohí majitelia malých firiem si povedia: web funguje, nič extra nepotrebujem. Problém je, že web, ktorý sa neaktualizuje, sa nestáva stabilnejším — stáva sa zraniteľnejším každým týždňom.
+  
+  **Bezpečnostné riziká.** WordPress je najrozšírenejší CMS na svete — a práve preto je aj najčastejším cieľom automatizovaných útokov. Botnety prehľadávajú internet a hľadajú weby so zastaranými pluginmi. Hacknutý web môžete dostať na blacklist Googlu — a kým sa problém nevyrieši, vaša návštevnosť klesne na nulu.
+  
+  **Spomalenie.** Bez optimalizácie sa databáza zapĺňa revíziami a dočasnými súbormi. Web spomaľuje postupne — tak postupne, že si to nevšimnete, kým Google nezačne váš web radiť nižšie vo výsledkoch vyhľadávania.
+  
+  **Zastaranie obsahu.** Zákazník nájde staré kontaktné číslo, cenu, ktorú ste zmenili pred rokom, alebo akciu, ktorá dávno skončila. Zastaraný obsah ničí dôveru rýchlejšie, než si myslíte.
+  
+  **Právne riziká.** Zastaraný web môže porušovať aktuálne požiadavky na ochranu osobných údajov (GDPR), prístupnosť alebo správu cookie lišt. Za niektoré porušenia hrozia pokuty.
+  
+  ## Správa webu interná vs. externá — čo sa oplatí pre malú firmu
+  
+  Interná správa znamená, že niekto vo vašom tíme sa venuje webu popri inej práci. Externá správa znamená, že to zveríte špecialistovi alebo agentúre.
+  
+  **Interná správa má zmysel iba vtedy, ak:**
+  - máte v tíme niekoho s technickými znalosťami WordPressu,
+  - web sa mení veľmi často a vyžaduje každodennú pozornosť,
+  - máte čas na pravidelné vzdelávanie v oblasti bezpečnosti webov.
+  
+  **Pre väčšinu malých firiem je externá správa lepšou voľbou:**
+  - nezaberáte čas niekomu, kto má iné priority,
+  - externý správca má nástroje, ktoré by bolo drahé kupovať samostatne — monitoring, automatické zálohovanie, stagingové prostredie,
+  - cena za mesačnú správu je nižšia ako cena jednej opravy hacknutého webu.
+  
+  Predstavte si elektrikára, ktorý trávi hodiny za mesiac riešením WordPressu namiesto zákaziek. Web je dôležitý nástroj, ale nie každý majiteľ firmy musí vedieť, ako ho udržiavať.
+  
+  ## Ako zistiť, či váš web potrebuje správcu
+  
+  Odpovedzte si na tieto otázky:
+  
+  - **Kedy ste naposledy aktualizovali WordPress, pluginy a tému?** Ak si to nepamätáte, je to zlé znamenie.
+  - **Máte aktuálne zálohy webu?** Ak sa web pokazí zajtra, viete ho obnoviť?
+  - **Viete, kto má prístupy k vášmu webu a sú všetky heslá silné?**
+  - **Kontrolujete pravidelne Google Search Console na chyby a výpadky?**
+  - **Má váš web platný SSL certifikát (zámok v adresnom riadku prehliadača)?** Vypršaný alebo chýbajúci certifikát spôsobuje, že prehliadač zobrazí varovanie "Nie je bezpečné" — zákazníci web okamžite opustia a Google ho penalizuje v rebríčkoch.
+  - **Viete, koľko návštevníkov váš web dostáva a odkiaľ prichádzajú?** Bez sledovania analytiky neviete, kedy sa výkonnosť webu zhoršila. Základný prehľad poskytnú [Google Search Console a Google Analytics](/blog/google-search-console-a-google-analytics).
+  
+  Ak ste odpovedali "neviem" alebo "nie" na viac ako dve otázky, váš web pravdepodobne potrebuje aspoň základnú správu. Pomôže vám aj náš [checklist pred spustením webstránky](/blog/checklist-pred-spustenim-webstranky) — obsahuje kontrolné body, ktoré platia rovnako pre existujúce weby.
+  
+  ## Čo si overiť pri výbere správcu webu
+  
+  Keď viete, že správcu potrebujete, treba si vybrať správneho. Spolupráca na správe webu je dlhodobá — zmeniť správcu bez toho, aby ste stratili prístupy alebo dokumentáciu, nie je vždy jednoduché. Pred podpisom zmluvy si overte:
+  
+  - **Čo presne zahŕňa mesačný paušál?** Koľko hodín práce je v cene a čo sa platí zvlášť.
+  - **Kde sú zálohy uložené?** Záloha na tom istom serveri, na ktorom beží web, je pri havárii servera takmer bezcenná. Hľadajte zálohy na externom cloudovom úložisku.
+  - **Aká je garantovaná reakčná doba?** Pri výpadku webu alebo bezpečnostnom incidente potrebujete vedieť, kedy sa správca ozve a kedy bude problém vyriešený.
+  - **Dostanem mesačný prehľad vykonaných prác?** Transparentný správca vie zdokladovať, čo za mesiac urobil: aktualizácie, stav zálohy, výpadky a riešené problémy.
+  - **Čo sa stane s prístupmi pri ukončení spolupráce?** Majiteľ webu musí mať vždy prístupy k hostingu, doméne a CMS. Zmluva by mala výslovne garantovať ich odovzdanie bez podmienok.
+  
+  Viac o tom, ako hodnotiť dodávateľa webu vo všeobecnosti, nájdete v článku [ako si vybrať dodávateľa webstránky](/blog/ako-si-vybrat-dodavatela-webstranky).
+  
+  ## Koľko to stojí a čo dostanete za cenu správy webu
+  
+  Správa webu na Slovensku sa bežne pohybuje od 20 do 80 € mesačne. Agentúry účtujú typicky 100 až 300 € mesačne podľa rozsahu. Cena závisí predovšetkým od toho, čo je zahrnuté: iba technické aktualizácie a zálohy sú najlacnejší základ, obsahové zmeny a pravidelné vyhodnocovanie výsledkov zvyšujú cenu.
+  
+  Čo je v tejto cene typicky zahrnuté:
+  
+  - aktualizácie CMS, pluginov a témy,
+  - pravidelné zálohy,
+  - bezpečnostný monitoring,
+  - malé obsahové zmeny v rozsahu do hodiny mesačne,
+  - e-mailová podpora pri technických problémoch.
+  
+  Čo býva navyše a platí sa osobitne:
+  
+  - väčšie úpravy dizajnu alebo funkcionality,
+  - SEO a správa obsahu,
+  - tvorba nových textov alebo fotografií,
+  - správa Google reklám.
+  
+  Podrobnejší prehľad cien a toho, čo konkrétne dostanete za rôzne sumy, nájdete v článku [koľko stojí správa webu](/blog/kolko-stoji-sprava-webu).
+  
+  Skôr ako sa rozhodnete podľa ceny, zamyslite sa: koľko vás stojí jedna zákazka, ktorú stratíte kvôli nefunkčnému webu? Oproti tomu je mesačná správa dobrá investícia.
+  
+  **Nie ste si istí, čo váš web konkrétne potrebuje? [Napíšte nám](/kontakt) — pozrieme sa na váš web a povieme vám, čo mu chýba.**
+  
+  ## FAQ
+  
+  ### Musím platiť správu webu mesačne, aj keď sa nič nemení?
+  
+  Áno, pretože "nič sa nemení" neznamená, že web je v bezpečí. Zraniteľnosti v pluginoch a CMS sa objavujú priebežne, bez ohľadu na to, či vy čokoľvek meníte. Zálohy a bezpečnostný monitoring musia bežať nepretržite — to nie je jednorazová akcia.
+  
+  ### Čo sa stane, ak si web spravujem sám?
+  
+  Ak máte čas, znalosti a disciplínu na pravidelné aktualizácie, zálohy a monitoring, môžete to zvládnuť sami. Väčšina majiteľov malých firiem však webu venuje pozornosť až vtedy, keď sa niečo pokazí — a to je neskoro. Chýbajú im tiež profesionálne nástroje: stagingové prostredie, automatizovaný monitoring a zálohy uložené mimo servera.
+  
+  ### Ako rýchlo správca webu opraví problém?
+  
+  Závisí to od dohodnutej zmluvy. Väčšina správcov webu reaguje na urgentné problémy — výpadok webu alebo hacknutie — do niekoľkých hodín počas pracovného dňa. Menej urgentné opravy sa riešia do jedného až troch pracovných dní. Pred podpisom zmluvy si overte, aká je garantovaná reakčná doba.
+  
+  ### Je správa webu to isté ako webhosting?
+  
+  Nie. Webhosting je prenájom serverového priestoru, kde váš web sídli — platíte za miesto a dostupnosť servera. Správa webu je starostlivosť o to, čo na tomto serveri beží: aktualizácie, zálohy, opravy, obsah. Môžete mať drahý hosting a pritom zanedbanú správu webu — a naopak. Ak sa chcete dozvedieť viac o webhostingu, prečítajte si [čo je webhosting a prečo na ňom záleží](/blog/co-je-webhosting-a-preco-na-nom-zalezi).
+  `
+  },
+  {
+    slug: 'naklady-na-prevadzku-eshopu-mesacne',
+    title: 'Koľko stojí prevádzka e-shopu mesačne: skutočné náklady, o ktorých vás nikto nevopred neupozorní',
+    metaTitle: 'Koľko stojí prevádzka e-shopu mesačne na Slovensku',
+    excerpt: 'Skutočné mesačné náklady na e-shop zahŕňajú hosting, platobnú bránu, licencie a marketing. Zistite, s čím počítať mesačne a ako naplánovať reálny rozpočet.',
+    date: '17. novembra 2026',
+    iso: '2026-11-17',
+    readTime: '8 min čítania',
+    content: `Mesačná prevádzka malého slovenského e-shopu bez reklamy vás vyjde orientačne od 80 do 220 €. Keď pripočítate skromný marketing, reálne mesačné náklady sú 200–500 €. V tomto článku rozoberieme každú položku zvlášť — ceny k novembru 2026.
+  
+  ## Jednorazová cena vs. prevádzkové náklady — rozdiel, ktorý mnohí podcenia
+  
+  Väčšina budúcich majiteľov e-shopov sa sústredí na jednu otázku: koľko stojí vytvorenie? Jednorazová cena za vytvorenie je len začiatok.
+  
+  Cena za vytvorenie e-shopu — napríklad E-shop Štart od 999 € alebo E-shop Rast od 1 490 € — pokrýva prácu na dizajne, kóde a nasadení. Po spustení prichádzajú mesačné výdavky, ktoré nikto dopredu nepomenuje. Za dva–tri roky prevádzky tieto opakujúce sa náklady môžu ľahko prevýšiť jednorazovú cenu za vytvorenie.
+  
+  Preto si pred spustením e-shopu treba urobiť celkový finančný plán — nie len naceniť "vytvorenie". Prevádzkové náklady rozdeľujeme do piatich kategórií: hosting a domena, platobná brána, licencie a pluginy, správa obsahu, marketing.
+  
+  ## Webhosting a domena — koľko ročne zaplatíte
+  
+  Na Websupport.sk stojí registrácia .sk domény 9,90 € za prvý rok bez DPH a obnova 17,40 € ročne bez DPH — k novembru 2026. Pozor: registrátori lákajú na nízku cenu za prvý rok; rozhodujúca je cena pri obnove. Pre dlhodobú kalkuláciu počítajte s cenou obnovy: pri amortizácii na mesiac je to asi 1,50 €/mes. Domena .com vyjde podobne. SSL certifikát dnes väčšina slovenských hostingov poskytuje bezplatne cez Let's Encrypt.
+  
+  Hosting závisí od toho, aký typ riešenia máte:
+  
+  **SaaS platforma (Shoptet, Upgates):** Hosting je zahrnutý v mesačnom predplatnom. Shoptet ponúka plány od 16,50 € (Basic) do 173,50 € (Enterprise) mesačne bez DPH; Upgates od 19 € (Bronze) do 139 € (Platinum) mesačne bez DPH — ceny overené priamo na webe poskytovateľov k novembru 2026. Základné plány pokryjú desiatky produktov a sú vhodné pre začínajúcich bez technického zázemia.
+  
+  **WooCommerce na vlastnom hostingu:** Pre malý obchod s niekoľkými desiatkmi produktov postačí výkonný zdieľaný alebo cloudový WordPress hosting. Websupport.sk uvádza plány od ~3 €/mes.; výkonnejší tarif závisí od záťaže webu. Lacný hosting s preplnenými servermi spomaľuje e-shop — a každá sekunda zdržania pri načítaní znižuje konverzie. Na čo si dať pozor pri výbere hostingu popisuje článok [čo je webhosting a prečo na ňom záleží](/blog/co-je-webhosting-a-preco-na-nom-zalezi).
+  
+  **VPS hosting (pre rastúce e-shopy):** Pri vyššej návštevnosti a väčšom počte produktov si e-shop vyžiada výkonnejší server. VPS stojí orientačne 15–50 € mesačne podľa parametrov; presnú cenu overte u konkrétneho poskytovateľa.
+  
+  ## Platobná brána a transakčné poplatky — skrytá položka č. 1
+  
+  Každá platba kartou niečo stojí — a toto si mnohí neuvedomia pri plánovaní.
+  
+  Na slovenskom trhu pôsobia domáce brány (ComfortPay, Besteron) aj medzinárodné (Stripe, GoPay). Napríklad Stripe účtuje 1,5 % + 0,25 € za transakciu platobnou kartou EHP a 3,15 % + 0,25 € za medzinárodné karty (k novembru 2026, stripe.com/en-sk/pricing). Domáce brány majú vlastné cenníky — overte ich priamo u poskytovateľa.
+  
+  Ako to vyzerá v praxi: pri 100 objednávkach mesačne s priemernou hodnotou 20 € a sadzbou Stripe EHP zaplatíte za poplatky asi 55 €. Čím vyšší obrat a čím viac transakcií, tým viac sa podmienky platobných brán oplatí porovnávať.
+  
+  **Čo si overiť pred podpisom zmluvy s platobnou bránou:**
+  - Percentuálna sadzba a fixný poplatok za transakciu
+  - Líšia sa sadzby podľa typu karty (EHP, medzinárodná, biznis karta)?
+  - Je mesačný poplatok za prevádzku brány alebo minimálny obrat?
+  - Ako prebieha výplata na bankový účet a ako rýchlo?
+  - Je integrácia s vaším e-shopovým riešením dostupná bez príplatku?
+  
+  ## Licencie, pluginy a aktualizácie — skrytá položka č. 2
+  
+  WooCommerce je open-source a bezplatný — ale e-shop postavený na WooCommerce väčšinou nie je zadarmo.
+  
+  Typické ročné náklady na pluginy pre malý WooCommerce e-shop:
+  
+  - **Napojenie na fakturáciu**: SuperFaktúra (superfaktura.sk) ponúka plány od 4,99 €/mes. (Základný, ~60 €/rok) k novembru 2026. Pohoda a iDoklad majú vlastné cenníky; overte ich priamo u poskytovateľa.
+  - **SEO plugin**: bezplatná verzia postačuje pre základné SEO; Yoast SEO Premium stojí 118,80 €/rok bez DPH — k novembru 2026, podľa yoast.com.
+  - **Zálohovanie a bezpečnosť**: orientačne 20–80 €/rok, alebo je zahrnutá v hostingovom pláne.
+  - **Prémiová šablóna**: jednorazový výdavok; niektoré šablóny požadujú ročné predplatné pre aktualizácie — orientačne 30–80 €/rok.
+  
+  Spolu: 100–350 € ročne na licencie a pluginy je reálny odhad pre malý WooCommerce e-shop. To sú 8–30 € mesačne, ktoré väčšina pri plánovaní zabudne.
+  
+  Praktický tip: pred kúpou plateného pluginu overte, či existuje bezplatná alternatíva. Mnohé WooCommerce e-shopy fungujú výborne na bezplatných pluginoch — platené sú opodstatnené len vtedy, ak riešia konkrétny problém, ktorý bezplatná verzia nevie vyriešiť.
+  
+  Pre SaaS platformy (Shoptet, Upgates) sú aktualizácie a základná bezpečnosť zahrnuté v predplatnom — to je ich hlavná výhoda oproti WooCommerce.
+  
+  ## Správa e-shopu a obsahu — interná alebo externá
+  
+  E-shop nestačí spustiť a nechať bežať bez dozoru. Medzi pravidelné úlohy patria:
+  
+  - Pridávanie a aktualizácia produktov, cien a popisov
+  - Aktualizácie WordPress a pluginov (minimálne raz za mesiac)
+  - Zálohovanie a sledovanie bezpečnostných upozornení
+  - Spracovanie a sledovanie objednávok (ak nemáte napojenie na sklad)
+  - Riešenie technických problémov a výpadkov
+  
+  Ak to robíte sami, nákladom je váš čas. Ak outsourcujete externej firme, orientačne:
+  
+  - Technická správa (aktualizácie, zálohy, opravy): 30–80 €/mes.
+  - Správa obsahu (produkty, kampane, popisky): 50–150 €/mes.
+  
+  **Čo si overiť, keď zverujete správu externému dodávateľovi:**
+  - Čo konkrétne zahŕňa "technická správa" — sú zahrnuté aj opravy po bezpečnostnom incidente?
+  - Ako rýchlo reagujú pri výpadku? Je k dispozícii pohotovostný kontakt?
+  - Dostanete mesačný prehľad vykonaných zmien a stavu webu?
+  
+  Kombinovaný model — majiteľ zvláda správu obsahu sám, technickú časť rieši externe — je pri malých e-shopoch bežný a finančne zmysluplný. Viac o tom, z čoho sa skladá správa webu, nájdete v článku [koľko stojí správa webu](/blog/kolko-stoji-sprava-webu).
+  
+  ## Marketingové náklady — bez čoho e-shop nepredá
+  
+  Toto je položka, ktorá e-shop buď rozbehne alebo pochová. Samotný e-shop zákazníkov nepritahuje — potrebujete zdroj návštevnosti.
+  
+  **SEO (organické vyhľadávanie):** Dlhodobá investícia, výsledky vidno po 3–6 mesiacoch. Čiastočne ho môžete robiť sami cez produktové popisy a blog. Externý SEO špecialista stojí orientačne 100–500 €/mes.
+  
+  **Google Ads / Meta reklama:** Rýchle výsledky, platíte za každý klik. Pre zmysluplné dáta potrebujete minimálne 100–200 €/mes. do reklamného rozpočtu. Správa kampane externe: ďalších 50–200 €/mes.
+  
+  **E-mailový marketing:** Jedno z najlacnejších nástrojov s najlepším návratom investície. Mailchimp Essentials plán začína od 13 $ mesačne (k novembru 2026, mailchimp.com/pricing); presná cena závisí od počtu kontaktov a kurzu. Ak budujete zoznam od nuly, prvé mesiace sú bezplatné.
+  
+  V prvom roku bývajú marketingové náklady vyššie — budujete povedomie od nuly. Od druhého roku, keď máte organickú návštevnosť a existujúcich zákazníkov, môžu výdavky na reklamu klesnúť.
+  
+  Realita: e-shop bez akéhokoľvek marketingového výdavku v prvom roku väčšinou nepredáva. Ak vás zaujíma, prečo e-shop nepredáva aj napriek existencii, pozrite si [prečo váš e-shop nepredáva](/blog/preco-vas-eshop-nepredava).
+  
+  ## Reálny mesačný rozpočet pre malý slovenský e-shop
+  
+  Pre ilustráciu: malý e-shop s do 100 produktmi, spustený v novembri 2026.
+  
+  **Varianta A — WooCommerce na vlastnom hostingu:**
+  
+  | Položka | Mesačný náklad |
+  |---|---|
+  | WordPress hosting (výkonný zdieľaný alebo cloudový) | 8–20 € |
+  | Domena .sk (obnova 17,40 €/rok bez DPH, amortizovaná) | ~1,50 € |
+  | SSL certifikát | 0 € (Let's Encrypt) |
+  | Pluginy a licencie (ročné, amortizované) | 8–30 € |
+  | Platobná brána (Stripe EHP 1,5 % + 0,25 €/transakcia; orientačne pri obrate 2 000 €/mes., ~100 objednávkach) | ~55–70 € |
+  | Technická správa (externa, orientačne) | 30–80 € |
+  | **Súčet bez marketingu** | **~102–202 €** |
+  
+  **Varianta B — SaaS platforma (Shoptet alebo Upgates):**
+  
+  | Položka | Mesačný náklad |
+  |---|---|
+  | Predplatné platformy: Shoptet Basic 16,50 € alebo Upgates Bronze 19 € (bez DPH) | 16,50–50 € |
+  | Domena .sk (amortizovaná) | ~1,50 € |
+  | Platobná brána (pri obrate 2 000 €/mes., orientačne) | ~55–70 € |
+  | Správa obsahu (ak externa, orientačne) | 50–100 € |
+  | **Súčet bez marketingu** | **~123–222 €** |
+  
+  K tomu pripočítajte marketing: 100–300 €/mes. pre reálnu viditeľnosť v prvom roku.
+  
+  **Celkový odhad:** Malý e-shop si vyžiada 200–500 € mesačne vrátane skromnej reklamy. To je číslo na plánovanie — nie cena z prospektu.
+  
+  Pre porovnanie jednorazových nákladov na vytvorenie pozrite [koľko stojí e-shop na Slovensku](/blog/kolko-stoji-eshop-na-slovensku).
+  
+  ## FAQ
+  
+  ### Koľko mesačne stojí prevádzka jednoduchého e-shopu na WooCommerce?
+  
+  Základná infraštruktúra (hosting, domena, pluginy) vás vyjde od 25 do 55 € mesačne. K tomu sa pripočítajú poplatky platobnej brány a prípadná externá správa. Bez marketingu: orientačne 100–200 €/mes. S reklamou: 200–500 €/mes.
+  
+  ### Je lacnejšie mať e-shop na Shoptete alebo na vlastnom webe?
+  
+  Záleží na situácii. Shoptet Basic stojí 16,50 €/mes. bez DPH, Upgates Bronze 19 €/mes. bez DPH — predvídateľná platba bez technických prekvapení, vhodná pre začínajúcich. WooCommerce na vlastnom hostingu je pri malých obratoch lacnejší, ale vyžaduje väčšiu technickú starostlivosť. Pri väčšom obrate a špeciálnych potrebách (integrácie so skladom, B2B ceny, vlastný dizajn) dáva WooCommerce viac slobody.
+  
+  ### Dá sa prevádzkovať e-shop bez mesačných nákladov?
+  
+  Prakticky nie. Minimálne zaplatíte za doménu a hosting, hoci aj pár eur mesačne. Platobná brána si vždy berie percento z transakcií. Bez marketingového výdavku e-shop v prvom roku väčšinou nepredáva.
+  
+  ### Čo je zahrnuté v cene e-shopu od WebKlienti a čo nie?
+  
+  WebKlienti ponúka E-shop Štart od 999 € (do 100 produktov, platby kartou, doprava, automatické faktúry) a E-shop Rast od 1 490 € (stovky produktov, varianty, integrácie). Táto jednorazová cena pokrýva vytvorenie. Hosting, doménu, platobnú bránu, marketing a priebežnú správu si zabezpečujete sami alebo ich dojednáme zvlášť. Viac na [cenníku](/cennik).
+  
+  ---
+  
+  Plánujete e-shop a chcete vedieť, s čím presne počítať pre váš prípad? **Napíšte nám na [kontakt](/kontakt) alebo si pozrite [cenník](/cennik)** — poradíme vám, čo je zahrnuté v cene a aké mesačné náklady vás čakajú.`
+  },
+  {
+    slug: 'kolko-stoji-redizajn-webu',
+    title: 'Koľko stojí redizajn webu na Slovensku a čo za tie peniaze dostanete',
+    metaTitle: 'Redizajn webu: cena, rozsah a čo za to dostanete',
+    excerpt: 'Zistite, čo zahŕňa redizajn webu, čo ovplyvňuje jeho cenu a kedy sa oplatí nový web namiesto redizajnu. Praktický sprievodca pre slovenských podnikateľov.',
+    date: '25. novembra 2026',
+    iso: '2026-11-25',
+    readTime: '8 min čítania',
+    content: `Cena redizajnu webu závisí od rozsahu zmien, stavu pôvodného webu a od toho, čo si klient pripraví sám. Väčšina slovenských dodávateľov redizajn oceňuje individuálne – explicitné cenníky pre redizajn zverejňuje len málokto. V tomto článku sa dozviete, čo redizajn zahŕňa, čo cenu posúva nahor alebo nadol a kedy je výhodnejší úplne nový web.
+  
+  ## Čo je redizajn webu a čím sa líši od opravy chýb
+  
+  Oprava chýb rieši konkrétne technické problémy – formulár neprijíma správy, stránka sa nezobrazuje na mobile, obrázky majú rozbitý odkaz. Redizajn je komplexnejší krok: ide o zmenu vizuálneho spracovania, štruktúry stránok alebo obidvoch súčasne. Väčšinou zahŕňa aj technickú aktualizáciu platformy.
+  
+  Typické dôvody, pre ktoré sa firmy rozhodujú pre redizajn:
+  
+  - web vyzerá staromódne v porovnaní s konkurenciou;
+  - nie je prispôsobený mobilným zariadeniam;
+  - zákazníci nenachádzajú na stránke, čo hľadajú;
+  - firma zmenila svoju ponuku alebo vizuálnu identitu;
+  - stará platforma (napríklad zastaraný WordPress) sa stala bezpečnostným rizikom.
+  
+  Podrobnejšie o tom, kedy je správny čas na redizajn, píšeme v článku [Redizajn webu: kedy je správny čas](/blog/redizajn-webu-kedy-je-spravny-cas).
+  
+  ## Čo konkrétne zahŕňa redizajn
+  
+  Štandardný redizajn prezentačného webu (3–6 strán) obsahuje tieto položky:
+  
+  **Dizajn**
+  
+  Nový vizuálny koncept – farby, typografia, rozloženie stránok. Pri väčšine projektov dodávateľ pripraví návrhy hlavných stránok vo forme mockupov pred samotnou implementáciou. Súčasťou je vždy aj prispôsobenie pre mobily a tablety.
+  
+  **Kód a platforma**
+  
+  Implementácia nového dizajnu do redakčného systému (WordPress, vlastná téma alebo iný CMS). Ak je stará šablóna nevyhovujúca, nahrádza sa novou. Štandardom je aj základná optimalizácia rýchlosti načítania.
+  
+  **Obsah**
+  
+  Prenos a úprava existujúcich textov na nové stránky, doplnenie nových sekcií (galéria realizácií, recenzie zákazníkov, dopytový formulár) a aktualizácia fotografií.
+  
+  **SEO**
+  
+  Zachovanie pôvodných URL adries alebo nastavenie presmerovaní zo starých adries na nové, aktualizácia meta popisov a titulkov stránok a kontrola štruktúry nadpisov.
+  
+  **Čo overiť, že je v cene**
+  
+  Pred podpisom zmluvy si prejdite tieto body:
+  
+  - Je v cene záloha pôvodného webu pred začatím prác?
+  - Kto nastaví presmerovania URL a skontroluje ich funkčnosť po spustení?
+  - Sú texty a fotografie súčasťou ceny, alebo ich dodávate vy?
+  - Dostanete po odovzdaní zdrojové súbory aj plný prístup do CMS?
+  - Koľko kôl spätnej väzby je v cene?
+  
+  Príklad z praxe: pri jednom z našich projektov sme robili redizajn webu pre výrobcu interiérov a nábytku z Bratislavy. Stará téma z Elementoru ustúpila vlastnej WordPress téme s oddelenou stránkou pre každú službu (kuchyne, skrine, ...), galériou realizácií, recenziami z Googlu na domovskej stránke, stránkou záručných podmienok a dopytovým formulárom. Doména a URL adresy zostali zachované, staré adresy presmerované. Prípad nájdete v [portfóliu](/portfolio).
+  
+  ## Koľko stojí redizajn webu na Slovensku
+  
+  Explicitné cenníky pre redizajn uverejňuje na Slovensku len zopár dodávateľov – väčšina posiela individuálnu ponuku po analýze pôvodného webu. Zo slovenských agentúr s verejnou cenou: cottoncloud.sk uvádza Redizajn štart od 250 €, čo zahŕňa nové hero bloky, farby, typografiu, mobilné úpravy a základný vizuálny štýl existujúceho webu. Za komplexnejší redizajn alebo e-shop je ponuka individuálna.
+  
+  Podľa analýzy 16 verejných cenníkov slovenských dodávateľov je mediánová cena prezentačného webu okolo 520 €. Redizajn v porovnateľnom rozsahu – nový vizuál, zachované URL, rovnaký počet strán – vychádza podobne, pretože množstvo práce je takmer totožné. Niekedy môže byť redizajn dokonca drahší, ak pôvodný web zanechal technický dlh (rozbitý kód, zastarané pluginy, nekonzistentná štruktúra súborov), ktorý treba najprv odstrániť.
+  
+  Čo finálnu cenu posúva nahor:
+  
+  - technický dlh pôvodného webu (rozbitý kód, zastarané pluginy, roky bez aktualizácií);
+  - zmena CMS alebo hostingového prostredia;
+  - veľký objem obsahu, ktorý treba preniesť a prispôsobiť;
+  - špeciálne funkcie: kalkulačky, filtrovanie, online rezervácia.
+  
+  Čo finálnu cenu znižuje:
+  
+  - klient dodá finálne texty a fotografie vo formáte vhodnom na web;
+  - web má čistú štruktúru a aktuálnu platformu;
+  - obmedzený rozsah (1–3 strany, žiadne špeciálne funkcie).
+  
+  Na [WebKlienti.com](/cennik) stojí prezentačný web od 499 €, jednoduchá landing page od 249 €. Cenu redizajnu vám povieme po tom, ako si pôvodný web pozrieme – závisí od jeho stavu a od rozsahu zmien.
+  
+  Viac o cenách tvorby nového webu nájdete v článku [Koľko stojí webstránka na Slovensku](/blog/kolko-stoji-webstranka-na-slovensku).
+  
+  ## Ako si porovnať cenové ponuky na redizajn
+  
+  Keď dostanete viac ponúk naraz, nie je vždy zrejmé, čo všetko cena zahŕňa. Ponuky v rovnakom cenovom rozmedzí sa môžu líšiť v rozsahu aj kvalite.
+  
+  Pýtajte sa na tieto veci pred rozhodnutím:
+  
+  - Koľko strán je presne v cene? (Overte konkrétny zoznam, nie len "prezentačný web".)
+  - Ako riešite presmerovania URL, ak sa niektoré adresy menia?
+  - Čo sa stane, ak sa po spustení objavia chyby – je to v cene alebo nie?
+  - Dostaneme plný prístup do CMS a zdrojové súbory po odovzdaní?
+  - Je v cene záloha pôvodného webu pred začatím prác?
+  
+  Príklad (hypotetický): Predstavte si dve ponuky – jedna za 450 €, druhá za 650 €. Lacnejšia nezahŕňa nastavenie presmerovaní URL ani aktualizáciu SEO nastavení. Ak má váš web dobre zaradené stránky v Googli, chybné alebo chýbajúce presmerovania vám môžu spôsobiť pokles pozícií. V takom prípade je "drahšia" ponuka v skutočnosti lacnejším riešením. Porovnávajte ponuky podľa rozsahu, nie len podľa ceny.
+  
+  ## Kedy sa redizajn oplatí a kedy je lepší nový web
+  
+  Redizajn má zmysel, ak:
+  
+  - web má dobrú štruktúru a fungujúci obsah, ale vizuálne zastaral;
+  - máte pozície v Googli, o ktoré nechcete prísť presunom na novú doménu;
+  - platforma je aktuálna a bezpečná (pravidelne aktualizovaný WordPress);
+  - cieľom je vizuálna a štruktúrna zmena, nie prechod na úplne inú technológiu.
+  
+  Nový web od základu dáva viac zmyslu, ak:
+  
+  - pôvodná inštalácia je zastaraná a neopraviteľne zamorená (roky bez aktualizácií, napadnutý server);
+  - chcete zásadne zmeniť štruktúru stránok alebo prejsť na iný systém;
+  - firma prešla na iné zameranie a väčšina obsahu aj tak zanikne;
+  - technický dlh je taký veľký, že oprava by trvala dlhšie ako tvorba od nuly.
+  
+  Hranica nie je vždy zrejmá. Preto odporúčame konzultovať konkrétnu situáciu – v niektorých prípadoch je redizajn rýchlejší a lacnejší, v iných by bol len záplatou na hlbší problém. Viac o chybách, ktoré vedú k potrebe predčasného redizajnu, nájdete v článku [Najčastejšie chyby na firemnom webe](/blog/najcastejsie-chyby-na-firemnom-webe).
+  
+  ## Čo si pripraviť, aby redizajn prebehol hladko
+  
+  Dobrá príprava skráti trvanie projektu a môže znížiť aj cenu. Pred začatím si zabezpečte:
+  
+  **Prístupy**
+  
+  - WordPress admin alebo prístup k inému CMS;
+  - prístup k webhostingu alebo FTP – na zálohu pôvodného webu pred akýmikoľvek zmenami;
+  - Google Search Console, ak máte – na sledovanie pozícií pred zmenou a po nej.
+  
+  **Podklady**
+  
+  - logo vo vektorovom formáte (SVG alebo AI); ak nemáte, stačí kvalitné PNG;
+  - firemné farby v hex kódoch – ak ich nepoznáte, dodávateľ ich navrhne;
+  - fotografie produktov alebo realizácií vo vysokom rozlíšení – vlastné fotky fungujú lepšie ako stock.
+  
+  **Zadanie**
+  
+  - čo konkrétne na pôvodnom webe nefunguje alebo vám vadí;
+  - čo chcete dosiahnuť (viac dopytov, modernejší dojem, plná responzivita);
+  - príklady webov, ktoré sa vám páčia a prečo.
+  
+  Čím presnejšie zadanie, tým presnejšia cenová ponuka a menej prekvapení v priebehu projektu.
+  
+  ## Na čo si dávať pozor pri výbere dodávateľa redizajnu
+  
+  **Portfólio:** skutočné referencie, nie len témy stiahnuté z internetu. Ak dodávateľ portfólio nemá, pýtajte sa na konkrétne príklady alebo kontakty na predchádzajúcich zákazníkov.
+  
+  **Písomná zmluva:** dôležité je mať čierne na bielom, čo je v cene a čo nie – texty, fotografie, SEO nastavenie, spustenie, podpora po odovzdaní. Bez zmluvy vznikajú nedorozumenia o tom, čo je "extra".
+  
+  **Prístupy patria vám:** pri odovzdaní musíte dostať plný prístup do CMS a k zdrojovým súborom. Web patrí vám – nie dodávateľovi.
+  
+  **URL adresy a presmerovania:** overte, že dodávateľ vie zachovať existujúce adresy alebo správne nastaviť presmerovania 301. Bez toho prídete o pozície v Googli.
+  
+  **Podpora po spustení:** drobné chyby objavené do 30 dní od spustenia by mal seriózny dodávateľ opraviť bezplatne. Spýtajte sa na to pred podpisom zmluvy.
+  
+  Podrobnejšie porovnanie dodávateľov nájdete v článku [Ako si vybrať dodávateľa webstránky](/blog/ako-si-vybrat-dodavatela-webstranky).
+  
+  ## FAQ
+  
+  ### Môžem mať redizajn bez zmeny domény a URL?
+  
+  Áno, a je to štandard. Doména aj väčšina URL adries zostávajú zachované. Ak si redizajn vyžaduje zmenu niektorých adries (napríklad pri reštrukturalizácii ponuky), nastaví sa presmerovanie 301. Google tieto presmerovania rešpektuje a pozície sa pri správnom postupe zachovajú.
+  
+  ### Ako dlho trvá redizajn webu?
+  
+  Štandardný redizajn prezentačného webu trvá 2–6 týždňov. Závisí od rozsahu zmien, rýchlosti odovzdania podkladov a od počtu kôl spätnej väzby. Viac o časovom rámci sa dozviete v článku [Ako dlho trvá vytvorenie webstránky](/blog/kolko-trva-vytvorenie-webstranky).
+  
+  ### Stratím pri redizajne pozície v Google?
+  
+  Nie, ak je redizajn vykonaný správne: URL adresy sú zachované alebo presmerované, meta popisky a štruktúra nadpisov sú aktualizované, kľúčový obsah zostal. Krátkodobý výkyv pozícií (dni až týždne) je bežný – Google preindexuje zmenený web. Trvalý pokles nastáva len pri chybnom postupe: zmena URL bez presmerovania alebo zmazanie dôležitého obsahu.
+  
+  ### Oplatí sa robiť redizajn na starom WordPresse alebo je lepší nový web?
+  
+  Závisí od stavu inštalácie. Aktuálny WordPress s pravidelnou údržbou je dobrý základ pre redizajn. Zastaraná inštalácia (roky bez aktualizácií, napadnutý server) si vyžaduje technické čistenie, ktoré niekedy vychádza drahšie ako tvorba nového webu. V takom prípade dáva viac zmyslu začať od základu a súčasne prejsť na modernejší základ.
+  
+  ### Môžem požiadať o čiastočný redizajn – napríklad len úvodnej stránky?
+  
+  Áno. Niektorí dodávatelia ponúkajú čiastočný redizajn. cottoncloud.sk napríklad uvádza Redizajn štart od 250 € pre základné vizuálne úpravy existujúceho webu (hero sekcia, farby, typografia, mobilné zobrazenie). Je to dobrá možnosť, ak je zvyšok webu funkčný a chcete zlepšiť len prvý dojem zákazníka. Overte, že zmeny budú konzistentné s ostatnými stránkami.
+  
+  **Zvažujete redizajn alebo nový web pre svoju firmu? Napíšte nám na [/kontakt](/kontakt) – spoločne posúdime, čo pre váš web dáva väčší zmysel. Všetky aktuálne balíky nájdete aj na [/cennik](/cennik).**`
   },
 ];

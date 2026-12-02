@@ -665,7 +665,7 @@ Vďaka moderným nástrojom a efektívnejším pracovným postupom dnes vzniká 
 - **Web-vizitka (landing page) — od 249 €:** jedna prehľadná stránka, mobilná verzia, kontaktný formulár, prepojenie na telefón, e-mail, WhatsApp a mapu, základné SEO, cookies lišta a nastavenie Google Business profilu. Odovzdanie od 3 pracovných dní.
 - **Biznis web na dopyty — od 499 €:** všetko z vizitky a k tomu až 5 podstránok (služby, o nás, referencie…), galéria projektov, SEO podľa toho, čo vaši zákazníci hľadajú na Google, a meranie, koľko ľudí vám z webu zavolalo alebo napísalo. Odovzdanie do 5 pracovných dní.
 
-Bez skrytých mesačných poplatkov za web — doménu a hosting platíte zvlášť a pomôžeme vám ich nastaviť. Obe ceny sú pod mediánom trhu z prieskumu vyššie. Pozrite si [cenník a balíky](/#pricing) alebo nám rovno [napíšte](/#contact).
+Bez skrytých mesačných poplatkov za web — doménu a hosting platíte zvlášť a pomôžeme vám ich nastaviť. Obe ceny sú pod mediánom trhu z prieskumu vyššie. Pozrite si [cenník a balíky](/cennik) alebo nám rovno [napíšte](/kontakt).
 
 Ak zvažujete práve túto cenovú kategóriu, prečítajte si aj podrobnejší rozbor v článku [web za 249 € – je to dobrá voľba?](/blog/web-za-149-eur), kde rozoberáme, pre koho je toto riešenie ideálne a kedy sa oplatí investovať viac.
 
@@ -2374,6 +2374,7 @@ export default function BlogPost() {
         <meta property="og:title" content={post.title} />
         <meta property="og:description" content={post.excerpt} />
         <meta property="og:url" content={`https://www.webklienti.com/blog/${slug}`} />
+        <meta property="og:image" content={`https://www.webklienti.com/og/blog/${slug}.jpg`} />
         <meta property="og:site_name" content="WebKlienti" />
         <meta property="og:locale" content="sk_SK" />
         <meta property="article:published_time" content={post.iso} />

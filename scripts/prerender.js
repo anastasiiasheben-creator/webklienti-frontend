@@ -182,6 +182,11 @@ function render(page) {
   // FAQ sekcia je iba na /cennik, preto FAQPage schéma ostáva len tam; články majú vlastné FAQPage z BlogPost.jsx
   if (page.route !== '/cennik') replacements.push([FAQ_SCHEMA, '']);
   if (page.article) replacements.push([/<meta property="og:type" content="[^"]*"/, '<meta property="og:type" content="article"']);
+  if (page.article) replacements.push(
+    [/<meta property="og:image" content="[^"]*"/, `<meta property="og:image" content="https://www.webklienti.com/og${page.route}.jpg"`],
+    [/<meta name="twitter:image" content="[^"]*"/, `<meta name="twitter:image" content="https://www.webklienti.com/og${page.route}.jpg"`],
+    [/<meta property="og:image:alt" content="[^"]*"/, `<meta property="og:image:alt" content="${esc(ogTitle)}"`],
+  );
   if (page.redirect) replacements.push([/<title>/, `<meta http-equiv="refresh" content="0; url=${page.canonicalRoute}"><title>`]);
 
   let html = template;

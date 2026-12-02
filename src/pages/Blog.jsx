@@ -73,6 +73,9 @@ const POST_CATEGORY = {
   'webstranka-pre-realitnu-kancelariu': 'odvetvia',
   'ako-ziskat-viac-dopytov-cez-web': 'viac-zakaznikov',
   'kolko-stoji-sprava-webu': 'ceny',
+  'kolko-stoji-redizajn-webu': 'ceny',
+  'naklady-na-prevadzku-eshopu-mesacne': 'ceny',
+  'spravca-webu-co-to-je-a-co-robi': 'ceny',
   'tvorba-webu-trnava': 'odvetvia',
   'spolupraca-s-montwell-webstranka': 'referencie',
 };
