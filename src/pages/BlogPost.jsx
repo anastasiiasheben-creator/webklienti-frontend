@@ -2200,6 +2200,15 @@ const FAQ_CSS = `
   .post-faq summary:focus-visible { outline: 2px solid #B45309; outline-offset: -2px; }
 `;
 
+const TABLE_CSS = `
+  .post-table-wrap { overflow-x: auto; margin: 16px 0 20px; border: 1px solid #E5E7EB; border-radius: 12px; }
+  .post-table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  .post-table th, .post-table td { text-align: left; vertical-align: top; padding: 12px 16px; border-bottom: 1px solid #E5E7EB; }
+  .post-table th { background: #F9FAFB; color: #111827; font-weight: 600; }
+  .post-table td { color: #374151; }
+  .post-table tr:last-child td { border-bottom: 0; }
+`;
+
 function renderContent(content) {
   const lines = content.split('\n');
   const result = [];
@@ -2233,8 +2242,26 @@ function renderContent(content) {
       listBuffer = [];
     }
   };
+  let tableBuffer = [];
+  const cells = (row) => row.trim().replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
+  const flushTable = (key) => {
+    if (tableBuffer.length === 0) return;
+    const rows = tableBuffer.filter((r) => !/^\|?\s*:?-{2,}/.test(r.trim()));
+    const [head, ...body] = rows.map(cells);
+    target.push(
+      <div key={`tbl-${key}`} className="post-table-wrap">
+        <table className="post-table">
+          <thead><tr>{head.map((c, j) => <th key={j} scope="col">{renderInline(c)}</th>)}</tr></thead>
+          <tbody>{body.map((r, k) => <tr key={k}>{r.map((c, j) => <td key={j}>{renderInline(c)}</td>)}</tr>)}</tbody>
+        </table>
+      </div>
+    );
+    tableBuffer = [];
+  };
   lines.forEach((line, i) => {
     const l = line.trimStart();
+    if (l.startsWith('|')) { flushList(i); tableBuffer.push(l); return; }
+    flushTable(i);
     if (l.startsWith('## ')) {
       flushList(i);
       closeFaq();
@@ -2271,8 +2298,10 @@ function renderContent(content) {
       );
     }
   });
+  flushTable('end');
   flushList('end');
   closeFaq();
+  result.unshift(<style key="tbl-css">{TABLE_CSS}</style>);
   if (hasFaq) result.unshift(<style key="faq-css">{FAQ_CSS}</style>);
   return result;
 }

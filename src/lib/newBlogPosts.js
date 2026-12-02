@@ -738,99 +738,127 @@ Vo WebKlienti odovzdávame web až po kontrole kľúčových bodov. Ak chcete ma
   },
   {
     slug: 'spolupraca-s-montwell-webstranka',
-    title: 'Spolupráca s Montwell: čo priniesla nová webstránka',
-    metaTitle: 'Montwell case study: 822 zobrazení v Google za 5 mesiacov bez reklamy',
-    excerpt: 'Case study spolupráce WebKlientov s Montwell: nová webstránka, slovenská a nemecká verzia a organické výsledky Google za prvé 3 mesiace.',
+    title: 'Montwell: web za 3 dni a 822 zobrazení v Google bez reklamy',
+    metaTitle: 'Montwell: web za 3 dni a 822 zobrazení bez reklamy',
+    excerpt: 'Prípadová štúdia Montwell: z Instagramu na vlastný web za 3 dni. Slovenská a nemecká verzia, 822 zobrazení a 93 kliknutí v Google za 5 mesiacov bez reklamy.',
     date: '21. septembra 2026',
     iso: '2026-09-21',
-    modified: '2026-11-30',
-    readTime: '7 min čítania',
-    content: `Dobrá case study nemá byť iba zoznam pekných obrazoviek. Má ukázať, aký problém firma riešila, čo sa na webe zmenilo a čo sa dá po spustení reálne zmerať. Príkladom je spolupráca WebKlientov s Montwell, firmou, ktorá pred vytvorením webu komunikovala najmä cez Instagram.
+    modified: '2026-12-02',
+    readTime: '8 min čítania',
+    content: `Montwell s.r.o. nemal webstránku – zákazníkov oslovoval hlavne cez Instagram. Web montwell.sk sme spustili do 3 dní a od 27. júna do 28. novembra 2026 sa bez jediného eura za reklamu zobrazil v Google **822-krát** a priniesol **93 kliknutí**. Táto prípadová štúdia ukazuje, z čoho sme vychádzali, čo sme postavili, aké čísla web dosiahol a čo si z toho môže zobrať aj vaša firma.
+
+## Montwell v skratke
+
+- **Klient:** Montwell s.r.o., Bratislava – montáž nábytku, preprava, ekologická likvidácia odpadu a zastrešenie projektu od A do Z po celom Slovensku aj v zahraničí
+- **Pred spoluprácou:** žiadny web, komunikácia hlavne cez Instagram
+- **Čo vzniklo:** web montwell.sk v slovenčine a nemčine, stránka objednávky, realizácie, tím, blog s 8 článkami
+- **Termín:** spustený do 3 dní, online od 27. júna 2026
+- **Výsledok za 5 mesiacov:** 822 zobrazení a 93 kliknutí z Google, priemerná pozícia okolo 8, bez Google Ads
+- **Web:** [montwell.sk](https://www.montwell.sk)
+
+## Cieľ projektu
+
+Cieľ bol jednoduchý: aby Montwell našiel aj zákazník, ktorý firmu ešte nepozná. Človek, ktorý potrebuje zmontovať kuchyňu alebo presťahovať nábytok, nezačína na Instagrame. Otvorí Google a napíše, čo potrebuje.
+
+Firma preto potrebovala vlastné miesto na internete, kde zákazník na jednej stránke nájde, čo Montwell robí, ako vyzerá jeho práca a ako ho kontaktovať – a ktoré Google dokáže zobraziť vo výsledkoch vyhľadávania.
 
 ## Situácia pred spoluprácou
 
-Montwell mal prezentáciu na sociálnej sieti, ale chýbala mu vlastná webstránka. Zákazník si preto nevedel na jednom mieste pozrieť služby, realizácie, kontaktné údaje a ďalšie informácie o firme.
+Montwell komunikoval hlavne cez Instagram. Profil funguje pre ľudí, ktorí firmu už sledujú, no má tri slabiny, ktoré poznajú mnohé malé firmy:
 
-Pri montáži nábytku je dôležité ukázať nielen názov služby, ale aj kvalitu práce. Fotografie realizácií, jasný kontakt a dôveryhodná prezentácia pomáhajú návštevníkovi rozhodnúť sa, či firmu osloví.
+1. **Google ho pri bežnom hľadaní neukáže.** Zákazník, ktorý hľadá „montáž nábytku“, sa k príspevkom na Instagrame cez vyhľadávanie takmer nedostane.
+2. **Chýba prehľad.** Služby, ukážky práce a kontakt sú rozhádzané v príspevkoch a zákazník ich musí hľadať.
+3. **Chýba dôvera pre nového zákazníka.** Firma bez webu pôsobí pri väčšej zákazke menej istým dojmom, najmä ak ju zákazník porovnáva s konkurenciou.
 
-## Čo sme pre Montwell vytvorili
+Prečo samotné sociálne siete nestačia, podrobnejšie rozoberáme v článku [Prečo nestačí mať len Facebook](/blog/preco-nestaci-mat-len-facebook).
 
-Výsledkom spolupráce je profesionálna webstránka montwell.sk s praktickou štruktúrou a obsahom pripraveným pre návštevníkov aj vyhľadávače.
+## Požiadavky
 
-Web obsahuje:
+Zo situácie vyplynulo, čo musí web zvládnuť:
 
-- slovenskú a nemeckú jazykovú verziu
-- prezentáciu služieb a tímu
-- galériu realizácií
-- kontaktné stránky a formulár
-- Google Maps a ďalšie kontaktné možnosti
-- základné SEO nastavenie
-- blog pripravený na ďalšie rozširovanie obsahu
+- **Ukázať všetky služby naraz** – montáž, prepravu aj likvidáciu odpadu, aby zákazník videl, že firma vybaví celý projekt.
+- **Dokázať kvalitu práce** – pri montáži nábytku sú fotky hotových realizácií najsilnejší argument.
+- **Uľahčiť prvý kontakt** – samostatná stránka objednávky, kontaktný formulár, telefón a mapa.
+- **Hovoriť aj po nemecky** – Montwell realizuje projekty aj v Nemecku (medzi referenciami je napríklad dubový obklad v Hamburgu), preto web potreboval plnohodnotnú nemeckú verziu, nie len preložený úvod.
+- **Byť pripravený pre Google** – správne nadpisy, titulky a popisy v oboch jazykoch.
+- **Rásť ďalej** – blog, do ktorého sa dajú pridávať články.
 
-Web tak nie je iba online vizitkou. Návštevník rýchlo pochopí, čo Montwell robí, pozrie si ukážky práce a dostane sa ku kontaktu bez zbytočného hľadania.
+## Priebeh realizácie
 
-## Dvojjazyčný web pre širší dosah
+Web bol spustený do 3 dní. Kľúčom nebola rýchlosť písania kódu, ale to, že štruktúra bola jasná od prvého dňa: ktoré stránky web potrebuje, čo bude na každej z nich a kam má návštevník kliknúť ďalej.
 
-Montwell pôsobí v prostredí, kde dáva zmysel komunikovať aj po nemecky. Nemecká verzia preto nie je iba dekoratívny preklad. Má vlastné stránky a umožňuje návštevníkom z nemecky hovoriacich krajín nájsť základné informácie v ich jazyku.
+Postup v skratke:
 
-Pri viacjazyčnom webe treba myslieť na štruktúru, navigáciu, titulky, meta údaje a technické prepojenia medzi jazykmi. Samotné preloženie textu ešte neznamená, že sa stránka začne zobrazovať v zahraničí.
+1. **Štruktúra** – zoznam stránok a navigácia pre slovenskú aj nemeckú verziu.
+2. **Obsah a dizajn** – texty služieb, realizácie, tím a stránka objednávky v jednotnom vizuále.
+3. **Technické nastavenie** – nadpisy, titulky, popisy a prepojenie jazykových verzií, aby Google vedel, ktorá stránka je pre koho.
+4. **Spustenie a kontrola** – web online, napojený na Google Search Console, aby sa dali sledovať výsledky.
 
-## Výsledky po prvých troch mesiacoch
+Ak vás zaujíma, ako dlho trvajú iné typy webov a čo projekt zrýchli, pozrite si článok [Koľko trvá vytvorenie webstránky](/blog/kolko-trva-vytvorenie-webstranky).
 
-Web existuje približne tri mesiace. Od začiatku neboli spustené Google Ads kampane, preto nižšie uvedené výsledky pochádzajú z organického vyhľadávania.
+## Použité riešenia
 
-Podľa Google Search Console sa web počas prvých troch mesiacov zobrazil vo výsledkoch Google **321-krát** a získal **57 organických kliknutí**. Priemerná miera prekliknutia bola **17,8 %** a priemerná pozícia **6,6**.
+**Rýchle statické stránky.** Web nestojí na ťažkom stavebnicovom systéme s desiatkami pluginov. Stránky sú ľahké, rýchlo sa načítajú na mobile aj na počítači a majú menej vecí, ktoré sa môžu pokaziť alebo potrebujú neustále aktualizácie.
 
-Priemerná pozícia 6,6 znamená, že web sa v sledovanom období zobrazoval v priemere na prvej stránke výsledkov Google. Najvýkonnejší bol značkový dopyt „montwell“, ktorý priniesol 36 kliknutí zo 66 zobrazení.
+**Slovenská verzia – 7 stránok a blog:** domov, služby, o nás, náš tím, realizácie, objednávka a kontakt. K tomu blog s 8 článkami, napríklad o tom, čo preveriť pred výberom montážnej firmy alebo ako predísť poškodeniu nábytku počas montáže.
 
-## Aktualizácia: výsledky po 5 mesiacoch (november 2026)
+**Nemecká verzia – 7 stránok:** úvod, Leistungen, Über uns, Unser Team, Anfrage, Referenzen a Kontakt. Každá stránka má vlastnú adresu, titulok a popis v nemčine, takže ju Google môže zobraziť nemecky hovoriacim ľuďom.
 
-Od spustenia webu (27. júna – 28. novembra 2026) a stále bez Google Ads ukazuje Google Search Console tieto čísla:
+**Cesta k objednávke.** Zákazník nemusí hľadať, ako sa ozvať: stránka objednávky, formulár, telefón aj mapa sú na dosah z každej stránky.
 
-- **822 zobrazení** vo výsledkoch Google (po 3 mesiacoch to bolo 321)
-- **93 organických kliknutí** (po 3 mesiacoch 57)
-- priemerná miera prekliknutia **11,3 %**
-- priemerná pozícia približne **8** – stále prvá strana výsledkov
+## Výsledný web
 
-Najdôležitejší je trend: web sa v júli zobrazil 46-krát, v novembri už **222-krát za mesiac**. Google mu teda dôveruje čoraz viac.
+Hotový web nájdete na [montwell.sk](https://www.montwell.sk). Na úvodnej stránke návštevník hneď vidí, čo Montwell robí a kde pôsobí. Realizácie ukazujú hotové projekty, stránka objednávky vedie k nezáväznej cenovej ponuke a nemecká verzia je dostupná priamo z navigácie. Ukážku nájdete aj v našom [portfóliu](/portfolio).
 
-Kliknutia prišli zo Slovenska (73), Nemecka (7), Česka (6) a Rakúska (5) – nemecká verzia webu teda prináša návštevníkov aj zo zahraničia. Väčšina kliknutí je zatiaľ z hľadania názvu firmy „montwell“; to je pri novom webe bežné. Ďalším krokom je získať viac návštev z všeobecných hľadaní, napríklad „montáž nábytku Bratislava“, kde je web zatiaľ okolo 11. – 12. pozície.
+## Výsledky
 
-## Ktoré stránky získali najviac návštev
+Všetky čísla sú z Google Search Console za obdobie 27. 6. – 28. 11. 2026. Montwell počas celého obdobia nepoužíval Google Ads, ide výhradne o organické vyhľadávanie.
 
-Hlavná stránka získala **46 kliknutí** a **118 zobrazení**. Kontaktná stránka získala **3 kliknutia** a **135 zobrazení**. Nemecká verzia úvodu získala **3 kliknutia** a **28 zobrazení**, čo predstavuje prvý signál zahraničnej organickej viditeľnosti.
+| Ukazovateľ | Po 3 mesiacoch | Po 5 mesiacoch |
+|---|---|---|
+| Zobrazenia v Google | 321 | 822 |
+| Kliknutia | 57 | 93 |
+| Miera prekliknutia (CTR) | 17,8 % | 11,3 % |
+| Priemerná pozícia | 6,6 | ~8 |
 
-Návštevnosť prišla najmä zo Slovenska, no kliknutia boli zaznamenané aj z Nemecka, Česka, Rakúska a Talianska. To je dôležitý základ pre ďalšie rozširovanie nemeckého obsahu.
+**Rast mesiac po mesiaci.** V júli sa web zobrazil 46-krát, v novembri už 222-krát za mesiac – takmer päťnásobne viac. Google ukazuje web pri čoraz väčšom počte hľadaní.
 
-Tieto čísla predstavujú kliknutia z Google, nie automaticky počet dopytov alebo zákaziek. Počet odoslaných formulárov, telefonátov a objednávok treba sledovať samostatne cez konverzné meranie.
+**Odkiaľ prišli kliknutia.** Slovensko 73, Nemecko 7, Česko 6, Rakúsko 5. Nemecká úvodná stránka sama získala 3 kliknutia a 28 zobrazení – prvý signál, že nemecká verzia funguje.
 
-## Čo z toho vyplýva pre ďalší rast
+**Ktoré stránky ťahajú.** Hlavná stránka získala 46 kliknutí zo 118 zobrazení. Kontaktná stránka sa zobrazila 135-krát a priniesla 3 kliknutia.
 
-Prvé tri mesiace ukazujú, že web už dokáže získavať organickú viditeľnosť bez Google Ads. Ďalší rast môže podporiť pravidelné dopĺňanie článkov, rozšírenie stránok služieb, získavanie recenzií a presnejšie meranie kontaktov.
+**Kde je priestor na rast.** Väčšina kliknutí zatiaľ prichádza z hľadania názvu firmy „montwell“ – v prvých troch mesiacoch to bolo 36 kliknutí zo 66 zobrazení. Pri všeobecnom hľadaní „montáž nábytku Bratislava“ je web okolo 11. – 12. pozície, teda tesne pod prvou stranou. To je najbližší cieľ.
 
-Najväčšiu hodnotu má kombinácia jasnej ponuky, dôveryhodných ukážok práce a obsahu, ktorý odpovedá na otázky zákazníkov. SEO potom nie je iba technická úloha, ale spôsob, ako dostať správnych ľudí na správnu stránku.
+## Čo z toho plynie pre vašu firmu
+
+**1. Spustiť skôr je lepšie ako spustiť dokonale.** Web, ktorý je online za pár dní, začne v Google zbierať históriu o mesiace skôr ako projekt, ktorý sa odkladá. Montwell mal po piatich mesiacoch už 822 zobrazení – tie by pri odkladaní jednoducho chýbali.
+
+**2. Nenechajte sa zmiasť, že pozícia „klesla“.** Priemerná pozícia sa zmenila zo 6,6 na približne 8, no zobrazenia vzrástli viac ako dvojnásobne. Web sa začal ukazovať aj pri nových, menej presných hľadaniach, kde je zatiaľ nižšie. Rast zobrazení je pri novom webe dôležitejší signál ako jedno číslo pozície.
+
+**3. Najprv vás nájdu tí, čo vás poznajú.** Kliknutia z hľadania názvu firmy prichádzajú ako prvé. Pre všeobecné hľadania, ako „montáž nábytku Bratislava“, treba čas, obsah a recenzie. Ako na to, popisujeme v článku [Čo je lokálne SEO a prečo na ňom záleží](/blog/lokalne-seo-slovensko).
+
+**4. Druhý jazyk má zmysel, ak za ním je reálna práca.** Montwell robí zákazky aj v Nemecku, takže nemecká verzia nie je ozdoba. Má vlastné stránky, titulky a popisy aj referencie v nemčine – preto ju Google ukazuje ľuďom z Nemecka a Rakúska a prvé kliknutia odtiaľ prišli už v prvých mesiacoch.
+
+**5. Kliknutie ešte nie je zákazka.** Search Console meria návštevy z Google, nie telefonáty ani objednávky. Ak chcete vedieť, koľko ľudí sa cez web ozvalo, treba sledovať aj odoslané formuláre a hovory.
 
 ## FAQ
 
-### Ako dlho existuje web Montwell?
-Web existuje približne tri mesiace. Výsledky Google Search Console sa týkajú jeho prvých troch mesiacov.
+### Ako dlho trvalo vytvorenie webu Montwell?
+Web bol spustený do 3 dní. Rýchlosť umožnila jasná štruktúra stránok dohodnutá na začiatku.
 
-### Koľko kliknutí web získal?
-Za sledované obdobie získal 57 organických kliknutí a 321 zobrazení vo výsledkoch Google.
+### Koľko návštev web získal z Google?
+Za päť mesiacov (27. 6. – 28. 11. 2026) 93 kliknutí pri 822 zobrazeniach, priemerná pozícia okolo 8.
 
-### Znamená 57 kliknutí 57 zákazníkov?
-Nie. Ide o kliknutia z organického vyhľadávania. Zákaznícke dopyty a objednávky treba vyhodnocovať cez konverzné meranie.
+### Platil Montwell za reklamu v Google?
+Nie. Všetky zobrazenia a kliknutia pochádzajú z bežného (organického) vyhľadávania bez Google Ads.
 
-### Boli spustené Google Ads?
-Nie. Od začiatku boli výsledky získavané organicky, bez Google Ads kampaní.
+### Znamená 93 kliknutí 93 zákazníkov?
+Nie. Sú to návštevy z Google. Koľko z nich sa zmenilo na dopyt, sa meria osobitne, cez odoslané formuláre a telefonáty – tieto čísla štúdia neobsahuje.
 
-## Záver
+### Oplatí sa malej firme web v dvoch jazykoch?
+Ak chce osloviť aj zahraničných zákazníkov, áno – no len vtedy, keď má druhá jazyková verzia vlastné stránky, titulky a popisy. Samotný preklad úvodnej stránky nestačí.
 
-Spolupráca s Montwell ukazuje, že nový web nie je iba otázkou vizuálu. Vlastná webstránka vytvorila priestor pre služby, realizácie, kontakty, viac jazykov a merateľnú organickú viditeľnosť.
-
-Za prvé tri mesiace web získal 57 kliknutí z Google pri priemernej pozícii 6,6. Ďalšie výsledky budú závisieť od obsahu, dopytu, konkurencie a toho, ako dobre sa podarí návštevnosť premieňať na kontakty.
-
-**Chcete podobný web pre svoju firmu? [Objednajte si web tu](/kontakt) – stačí vyplniť krátky formulár.**`
+**Chcete web, ktorý vás ukáže v Google aj bez platenej reklamy? [Napíšte nám](/kontakt) – návrh pripravíme do 24 hodín zdarma. Ceny nájdete v [cenníku](/cennik).**`
   },
   {
     slug: 'webstranka-pre-stavebnu-firmu',

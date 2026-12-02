@@ -66,8 +66,19 @@ function markdown(content) {
   const out = [];
   let list = null;
   const closeList = () => { if (list) { out.push(`<ul>${list.join('')}</ul>`); list = null; } };
+  let table = null;
+  const cells = (r) => r.replace(/^\||\|$/g, '').split('|').map((c) => c.trim());
+  const closeTable = () => {
+    if (!table) return;
+    const [h, ...b] = table.filter((r) => !/^\|?\s*:?-{2,}/.test(r)).map(cells);
+    out.push(`<table><thead><tr>${h.map((c) => `<th>${inline(c)}</th>`).join('')}</tr></thead><tbody>` +
+      b.map((r) => `<tr>${r.map((c) => `<td>${inline(c)}</td>`).join('')}</tr>`).join('') + '</tbody></table>');
+    table = null;
+  };
   for (const raw of content.split('\n')) {
     const line = raw.trim();
+    if (line.startsWith('|')) { closeList(); (table = table || []).push(line); continue; }
+    closeTable();
     if (line.startsWith('- ')) { (list = list || []).push(`<li>${inline(line.slice(2))}</li>`); continue; }
     closeList();
     if (!line) continue;
@@ -76,6 +87,7 @@ function markdown(content) {
     else out.push(`<p>${inline(line)}</p>`);
   }
   closeList();
+  closeTable();
   return out.join('\n');
 }
 
