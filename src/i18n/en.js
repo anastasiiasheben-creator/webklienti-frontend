@@ -103,6 +103,12 @@ const en = {
   "eshopNote": "The price of an online store depends mainly on the number of products and integrations (payments, shipping, accounting, inventory). We give you an exact price after a short call.",
   "eshopTeaser": "Selling products? Online stores from 999 €",
   "eshopTeaserLink": "See online store prices →",
+  "careGroup": "Website care",
+  "careTitle": "Website care from €25 per month",
+  "careNote": "We keep your website secure, backed up and up to date.",
+  "careFeatures": ["WordPress, plugin and theme updates", "Weekly website backup", "Uptime check", "Small text or photo changes up to 30 minutes per month"],
+  "careExtra": "Work beyond 30 minutes by agreement.",
+  "careBtn": "I am interested in website care →",
   "eshopCards": [
     {
       "tag": "Store Start",

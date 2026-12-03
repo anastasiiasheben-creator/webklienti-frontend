@@ -621,3 +621,17 @@
   .m-price-list b { color: var(--gold); font-size: 18px; font-weight: 800; white-space: nowrap; }
   .m-price-cta { display: flex !important; justify-content: center; width: 100%; text-decoration: none; }
 }
+
+/* Mobil: karta Montwell PRED/PO – stĺpce pod sebou, menej paddingu (portfólio + /web-249) */
+@media (max-width: 640px) {
+  .case-card { padding: 20px !important; }
+  .ba-grid { grid-template-columns: 1fr !important; }
+}
+
+/* Cenník: Správa webu (2026-12-03) */
+.care-box { display: flex; align-items: center; justify-content: space-between; gap: 32px; margin-top: 72px; padding: 32px 36px; max-width: 860px; border: 1px solid rgba(251, 191, 36, 0.3); border-radius: 20px; background: rgba(255, 255, 255, 0.03); }
+.care-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+.care-list li { color: var(--text-d); font-size: 15px; padding-left: 26px; position: relative; }
+.care-list li::before { content: '✓'; position: absolute; left: 0; color: var(--gold); font-weight: 800; }
+.care-box .btn-ghost { flex-shrink: 0; }
+@media (max-width: 760px) { .care-box { flex-direction: column; align-items: stretch; padding: 24px 20px; margin-top: 48px; } }

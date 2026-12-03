@@ -54,6 +54,19 @@ export default function PricingSection({ t, onSelectPackage, home = false }) {
             </div>
           </section>
         )}
+
+        {!home && t.careTitle && (
+          <section id="sprava-webu" className="price-group care-box">
+            <div>
+              <p className="pack-tag">{t.careGroup}</p>
+              <h3 style={{ fontSize: 24, fontWeight: 800, color: '#fff', margin: '4px 0 10px' }}>{t.careTitle}</h3>
+              <p className="sec-sub" style={{ fontSize: 15, marginBottom: 16 }}>{t.careNote}</p>
+              <ul className="care-list">{t.careFeatures.map((f) => <li key={f}>{f}</li>)}</ul>
+              <p className="sec-sub" style={{ fontSize: 14, marginTop: 12 }}>{t.careExtra}</p>
+            </div>
+            <button onClick={() => onSelectPackage(t.careTitle)} className="btn-ghost">{t.careBtn}</button>
+          </section>
+        )}
       </div>
     </div>
   );

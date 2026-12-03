@@ -10,7 +10,7 @@ import { API } from '../lib/constants';
 
 const C = {
   bg: '#F9FAFB', white: '#FFFFFF', text: '#111827', textSub: '#4B5563',
-  border: '#E5E7EB', blue: '#2563EB', blueDark: '#1D4ED8',
+  border: '#E5E7EB', blue: '#B45309', blueDark: '#92400E', ink: '#0B1020', gold: '#FBBF24',
   green: '#16A34A', red: '#DC2626', orange: '#C2410C',
 };
 
@@ -94,8 +94,8 @@ export default function Web149() {
       <style>{`
         * { box-sizing: border-box; margin: 0; padding: 0; }
         body { font-family: 'Inter', -apple-system, sans-serif; }
-        .btn-primary { display: inline-flex; align-items: center; justify-content: center; height: 52px; padding: 0 28px; border-radius: 12px; background: #2563EB; color: #fff; font-size: 16px; font-weight: 600; border: none; cursor: pointer; transition: all .15s; text-decoration: none; font-family: 'Inter', sans-serif; white-space: nowrap; }
-        .btn-primary:hover { background: #1D4ED8; box-shadow: 0 8px 20px rgba(37,99,235,0.25); transform: translateY(-1px); }
+        .btn-primary { display: inline-flex; align-items: center; justify-content: center; height: 52px; padding: 0 28px; border-radius: 12px; background: #FBBF24; color: #0B1020; font-size: 16px; font-weight: 600; border: none; cursor: pointer; transition: all .15s; text-decoration: none; font-family: 'Inter', sans-serif; white-space: nowrap; }
+        .btn-primary:hover { background: #FCD34D; box-shadow: 0 8px 20px rgba(251,191,36,0.3); transform: translateY(-1px); }
         .btn-primary:active { transform: translateY(0); }
         .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; transform: none; }
         .btn-primary-lg { height: 56px; padding: 0 36px; font-size: 17px; font-weight: 700; border-radius: 14px; }
@@ -103,8 +103,8 @@ export default function Web149() {
         .btn-secondary:hover { background: #F9FAFB; transform: translateY(-1px); }
         .card { background: #fff; border: 1px solid #E5E7EB; border-radius: 16px; padding: 24px; transition: all .2s; }
         .card:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,0.08); }
-        .section-label { font-size: 13px; font-weight: 600; color: #2563EB; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
-        input:focus, textarea:focus { outline: none; border-color: #2563EB !important; box-shadow: 0 0 0 3px rgba(37,99,235,0.12); }
+        .section-label { font-size: 13px; font-weight: 600; color: #B45309; text-transform: uppercase; letter-spacing: 1.5px; margin-bottom: 12px; }
+        input:focus, textarea:focus { outline: none; border-color: #B45309 !important; box-shadow: 0 0 0 3px rgba(251,191,36,0.25); }
         .faq-item { background: #F9FAFB; border-radius: 0; overflow: hidden; border: 1px solid #E5E7EB; border-top: none; }
         .faq-item:first-child { border-radius: 12px 12px 0 0; border-top: 1px solid #E5E7EB; }
         .faq-item:last-child { border-radius: 0 0 12px 12px; }
@@ -126,26 +126,28 @@ export default function Web149() {
           .price-box { flex-direction: column !important; text-align: center; }
           .benefit-list { grid-template-columns: 1fr !important; }
           .sticky-cta { display: flex !important; }
+          .btn-primary, .btn-primary-lg { white-space: normal; height: auto !important; min-height: 48px; padding-top: 12px !important; padding-bottom: 12px !important; line-height: 1.3; text-align: center; }
         }
+        @media (max-width: 480px) { .what-grid { grid-template-columns: 1fr !important; } }
       `}</style>
 
       {/* NAV */}
-      <nav style={{ background: 'rgba(255,255,255,0.97)', backdropFilter: 'blur(8px)', borderBottom: `1px solid ${C.border}`, padding: '0 24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: 64, position: 'sticky', top: 0, zIndex: 100, gap: 12 }}>
+      <nav style={{ background: 'rgba(11,16,32,0.97)', backdropFilter: 'blur(8px)', borderBottom: '1px solid rgba(255,255,255,0.10)', padding: '0 24px', display: 'flex', justifyContent: 'space-between', alignItems: 'center', height: 64, position: 'sticky', top: 0, zIndex: 100, gap: 12 }}>
         <Link to="/" style={{ display: 'flex', alignItems: 'center', gap: 10, textDecoration: 'none', flexShrink: 0 }}>
           <img src={logoImg} alt="WebKlienti logo" width="34" height="34" style={{ height: 34, width: 34, objectFit: 'contain', borderRadius: '50%' }} />
-          <span style={{ fontWeight: 700, fontSize: 17, color: C.text, letterSpacing: -0.5 }}>Web<span style={{ color: C.blue }}>Klienti</span></span>
+          <span style={{ fontWeight: 700, fontSize: 17, color: '#fff', letterSpacing: -0.5 }}>Web<span style={{ color: C.gold }}>Klienti</span></span>
         </Link>
         <div className="desktop-nav-links">
-          <a href="#portfolio" style={{ fontSize: 14, color: C.textSub, textDecoration: 'none', fontWeight: 500 }}>Referencie</a>
-          <a href="#cena" style={{ fontSize: 14, color: C.textSub, textDecoration: 'none', fontWeight: 500 }}>Cenník</a>
-          <a href="#faq" style={{ fontSize: 14, color: C.textSub, textDecoration: 'none', fontWeight: 500 }}>FAQ</a>
+          <a href="#portfolio" style={{ fontSize: 14, color: '#CBD5E1', textDecoration: 'none', fontWeight: 500 }}>Referencie</a>
+          <a href="#cena" style={{ fontSize: 14, color: '#CBD5E1', textDecoration: 'none', fontWeight: 500 }}>Cenník</a>
+          <a href="#faq" style={{ fontSize: 14, color: '#CBD5E1', textDecoration: 'none', fontWeight: 500 }}>FAQ</a>
           <button onClick={scrollToForm} className="btn-primary" style={{ height: 40, fontSize: 14, padding: '0 18px' }}>Získať návrh zdarma</button>
         </div>
         <button className="hamburger-btn" onClick={() => setMenuOpen(!menuOpen)} aria-label="Menu"
           style={{ background: 'none', border: 'none', cursor: 'pointer', padding: 8, flexDirection: 'column', gap: 5 }}>
-          <span style={{ display: 'block', width: 24, height: 2, background: menuOpen ? C.blue : C.text, transition: 'all .3s', transform: menuOpen ? 'rotate(45deg) translate(5px, 5px)' : 'none' }} />
-          <span style={{ display: 'block', width: 24, height: 2, background: menuOpen ? 'transparent' : C.text, transition: 'all .3s' }} />
-          <span style={{ display: 'block', width: 24, height: 2, background: menuOpen ? C.blue : C.text, transition: 'all .3s', transform: menuOpen ? 'rotate(-45deg) translate(5px, -5px)' : 'none' }} />
+          <span style={{ display: 'block', width: 24, height: 2, background: menuOpen ? C.gold : '#fff', transition: 'all .3s', transform: menuOpen ? 'rotate(45deg) translate(5px, 5px)' : 'none' }} />
+          <span style={{ display: 'block', width: 24, height: 2, background: menuOpen ? 'transparent' : '#fff', transition: 'all .3s' }} />
+          <span style={{ display: 'block', width: 24, height: 2, background: menuOpen ? C.gold : '#fff', transition: 'all .3s', transform: menuOpen ? 'rotate(-45deg) translate(5px, -5px)' : 'none' }} />
         </button>
       </nav>
 
@@ -159,18 +161,18 @@ export default function Web149() {
       )}
 
       {/* 1. HERO */}
-      <div style={{ background: C.white, borderBottom: `1px solid ${C.border}`, padding: '56px 24px 48px' }}>
+      <div style={{ background: C.ink, borderBottom: '1px solid rgba(255,255,255,0.10)', padding: '56px 24px 48px' }}>
         <div style={{ maxWidth: 760, margin: '0 auto', textAlign: 'center' }}>
-          <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: 'rgba(37,99,235,0.07)', border: `1px solid rgba(37,99,235,0.18)`, padding: '5px 14px', borderRadius: 100, fontSize: 13, fontWeight: 600, color: C.blue, marginBottom: 20 }}>
+          <div style={{ display: 'inline-flex', alignItems: 'center', gap: 6, background: 'rgba(251,191,36,0.12)', border: `1px solid rgba(251,191,36,0.35)`, padding: '5px 14px', borderRadius: 100, fontSize: 13, fontWeight: 600, color: C.gold, marginBottom: 20 }}>
             ✓ Realizácia Montwell.sk – web, ktorý prináša dopyty z Google aj priamo z prehliadača
           </div>
-          <h1 style={{ fontSize: 'clamp(28px, 5.5vw, 56px)', fontWeight: 800, lineHeight: 1.1, letterSpacing: -2, color: C.text, marginBottom: 16 }}>
+          <h1 style={{ fontSize: 'clamp(28px, 5.5vw, 56px)', fontWeight: 800, lineHeight: 1.1, letterSpacing: -2, color: '#fff', marginBottom: 16 }}>
             Web, ktorý vašej firme reálne<br />
-            <span style={{ color: C.blue }}>prinesie nových zákazníkov</span>
+            <span style={{ color: C.gold }}>prinesie nových zákazníkov</span>
           </h1>
-          <p style={{ fontSize: 17, color: C.textSub, lineHeight: 1.65, marginBottom: 28, maxWidth: 580, margin: '0 auto 28px' }}>
+          <p style={{ fontSize: 17, color: '#CBD5E1', lineHeight: 1.65, marginBottom: 28, maxWidth: 580, margin: '0 auto 28px' }}>
             Moderný dizajn navrhnutý na získavanie dopytov + silné SEO + kontaktný formulár a mapy — všetko v cene.<br />
-            <strong style={{ color: C.text }}>Hotovo už od 3 dní za 249 €.</strong>
+            <strong style={{ color: '#fff' }}>Hotovo už od 3 dní za 249 €.</strong>
           </p>
           <div className="benefit-list" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px 16px', maxWidth: 560, margin: '0 auto 28px', textAlign: 'left' }}>
             {[
@@ -181,8 +183,8 @@ export default function Web149() {
               'Bleskové dodanie od 3 dní bez zbytočného naťahovania',
               'Úvodný vizuálny návrh do 24 hodín ZDARMA',
             ].map(b => (
-              <div key={b} style={{ display: 'flex', alignItems: 'flex-start', gap: 8, fontSize: 14, color: C.textSub }}>
-                <span style={{ color: C.green, fontWeight: 700, flexShrink: 0, marginTop: 1 }}>✓</span> {b}
+              <div key={b} style={{ display: 'flex', alignItems: 'flex-start', gap: 8, fontSize: 14, color: '#CBD5E1' }}>
+                <span style={{ color: C.gold, fontWeight: 700, flexShrink: 0, marginTop: 1 }}>✓</span> {b}
               </div>
             ))}
           </div>
@@ -190,7 +192,7 @@ export default function Web149() {
             <button onClick={scrollToForm} className="btn-primary btn-primary-lg">Chcem nezáväzný návrh webu zdarma</button>
             <a href="https://wa.me/421907890600" target="_blank" rel="noopener noreferrer" className="btn-secondary" style={{ height: 56, fontSize: 15 }}>💬 WhatsApp</a>
           </div>
-          <p style={{ fontSize: 13, color: C.textSub, marginTop: 12 }}>prvý koncept do 24 hodín · úplne bez záväzkov · ukážeme vám, ako predávať viac</p>
+          <p style={{ fontSize: 13, color: '#CBD5E1', marginTop: 12 }}>prvý koncept do 24 hodín · úplne bez záväzkov · ukážeme vám, ako predávať viac</p>
         </div>
       </div>
 
@@ -218,13 +220,13 @@ export default function Web149() {
               </div>
             ))}
           </div>
-          <div className="price-box" style={{ background: 'linear-gradient(135deg, #EFF6FF 0%, #DBEAFE 100%)', border: `1.5px solid rgba(37,99,235,0.2)`, borderRadius: 20, padding: '28px 32px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 20 }}>
+          <div className="price-box" style={{ background: 'linear-gradient(135deg, #111833 0%, #0B1020 100%)', border: `1.5px solid rgba(251,191,36,0.45)`, borderRadius: 20, padding: '28px 32px', display: 'flex', alignItems: 'center', justifyContent: 'space-between', flexWrap: 'wrap', gap: 20 }}>
             <div>
-              <p style={{ fontSize: 13, fontWeight: 600, color: C.blue, textTransform: 'uppercase', letterSpacing: 1, marginBottom: 6 }}>Jednorazová cena · Žiadne mesačné poplatky</p>
+              <p style={{ fontSize: 13, fontWeight: 600, color: C.gold, textTransform: 'uppercase', letterSpacing: 1, marginBottom: 6 }}>Jednorazová cena · Žiadne mesačné poplatky</p>
               <div style={{ display: 'flex', alignItems: 'baseline', gap: 10 }}>
-                <span style={{ fontSize: 48, fontWeight: 800, color: C.text, letterSpacing: -2 }}>249 €</span>
+                <span style={{ fontSize: 48, fontWeight: 800, color: '#fff', letterSpacing: -2 }}>249 €</span>
               </div>
-              <p style={{ fontSize: 14, color: C.textSub, marginTop: 4 }}>Kompletné odovzdanie od 3 pracovných dní</p>
+              <p style={{ fontSize: 14, color: '#CBD5E1', marginTop: 4 }}>Kompletné odovzdanie od 3 pracovných dní</p>
             </div>
             <button onClick={scrollToForm} className="btn-primary btn-primary-lg" style={{ width: '100%', maxWidth: 280 }}>Zvoliť tento balík a získať návrh →</button>
           </div>
@@ -237,7 +239,7 @@ export default function Web149() {
           <p className="section-label" style={{ textAlign: 'center' }}>Case Study</p>
           <h2 style={{ fontSize: 'clamp(22px, 3vw, 36px)', fontWeight: 800, letterSpacing: -1, textAlign: 'center', marginBottom: 40 }}>Overený projekt</h2>
           
-          <div className="card" style={{ padding: 32, marginBottom: 24 }}>
+          <div className="card case-card" style={{ padding: 32, marginBottom: 24 }}>
             <div className="montwell-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 40, alignItems: 'stretch', marginBottom: 28 }}>
               <div style={{ borderRadius: 12, overflow: 'hidden', border: `1px solid ${C.border}`, display: 'flex' }}>
                 <a href="https://montwell.sk" target="_blank" rel="noopener noreferrer" style={{ display: 'block', width: '100%' }}>
@@ -249,7 +251,7 @@ export default function Web149() {
                 <p style={{ fontSize: 14, color: C.textSub, marginBottom: 12 }}>Reálny výsledok práce s klientom — bez šablón</p>
                 <h3 style={{ fontSize: 24, fontWeight: 700, marginBottom: 20 }}>Montwell</h3>
 
-                <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, flexGrow: 1, alignItems: 'stretch' }}>
+                <div className="ba-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, flexGrow: 1, alignItems: 'stretch' }}>
                   {/* PRED */}
                   <div style={{ background: '#FEF2F2', border: '1px solid #FECACA', borderRadius: 12, padding: '20px 18px', display: 'flex', flexDirection: 'column' }}>
                     <div style={{ display: 'inline-block', background: '#FEE2E2', color: '#991B1B', padding: '2px 10px', borderRadius: 100, fontSize: 11, fontWeight: 700, letterSpacing: 1, marginBottom: 14, alignSelf: 'flex-start' }}>PRED</div>
@@ -284,7 +286,7 @@ export default function Web149() {
             </div>
 
             {/* Result bar */}
-            <div style={{ background: 'rgba(37,99,235,0.05)', border: `1px solid rgba(37,99,235,0.15)`, borderRadius: 12, padding: '14px 20px' }}>
+            <div style={{ background: 'rgba(251,191,36,0.10)', border: `1px solid rgba(180,83,9,0.25)`, borderRadius: 12, padding: '14px 20px' }}>
               <span style={{ fontSize: 14, fontWeight: 700, color: C.blue }}>🎯 Montwell.sk spustený od 3 pracovných dní · profesionálny web, ktorý buduje dôveru</span>
             </div>
             <Link to="/blog/spolupraca-s-montwell-webstranka" style={{ display: 'inline-block', marginTop: 16, color: C.blue, fontWeight: 700, textDecoration: 'none' }}>
@@ -393,7 +395,7 @@ export default function Web149() {
       </div>
 
       {/* 8. FINAL CTA */}
-      <div id="final-cta" style={{ background: C.blue, padding: '96px 24px' }}>
+      <div id="final-cta" style={{ background: C.ink, padding: '96px 24px' }}>
         <div style={{ maxWidth: 680, margin: '0 auto', textAlign: 'center' }}>
           <h2 style={{ fontSize: 'clamp(26px, 3.5vw, 40px)', fontWeight: 700, color: '#fff', letterSpacing: '-0.01em', marginBottom: 16 }}>
             Chcete web, ktorý bude pre vašu firmu reálne zarábať?
@@ -401,7 +403,7 @@ export default function Web149() {
           <p style={{ fontSize: 18, color: 'rgba(255,255,255,0.92)', marginBottom: 40, lineHeight: 1.6 }}>
             Nečakajte, kým vás konkurencia predbehne úplne. Vyplňte formulár a zajtra máte na stole riešenie.
           </p>
-          <button onClick={scrollToForm} style={{ display: 'inline-flex', alignItems: 'center', height: 56, padding: '0 32px', background: '#fff', color: C.blue, border: 'none', borderRadius: 12, fontSize: 17, fontWeight: 700, cursor: 'pointer', fontFamily: 'Inter, sans-serif' }}>
+          <button onClick={scrollToForm} style={{ display: 'inline-flex', alignItems: 'center', height: 56, padding: '0 32px', background: C.gold, color: C.ink, border: 'none', borderRadius: 12, fontSize: 17, fontWeight: 700, cursor: 'pointer', fontFamily: 'Inter, sans-serif' }}>
             Získať nezáväzný návrh riešenia →
           </button>
           <p style={{ fontSize: 14, color: 'rgba(255,255,255,0.9)', marginTop: 16 }}>prvý koncept do 24 hodín · úplne bez záväzkov · ukážeme vám, ako predávať viac</p>
@@ -461,7 +463,7 @@ export default function Web149() {
       <footer style={{ background: '#111827', padding: '48px 24px', textAlign: 'center' }}>
         <Link to="/" style={{ display: 'inline-flex', alignItems: 'center', gap: 8, textDecoration: 'none', marginBottom: 16 }}>
           <img src={logoImg} alt="WebKlienti logo" width="36" height="36" style={{ height: 36, width: 36, objectFit: 'contain', borderRadius: '50%' }} />
-          <span style={{ fontWeight: 700, fontSize: 17, color: '#fff' }}>Web<span style={{ color: '#60A5FA' }}>Klienti</span></span>
+          <span style={{ fontWeight: 700, fontSize: 17, color: '#fff' }}>Web<span style={{ color: C.gold }}>Klienti</span></span>
         </Link>
         <div style={{ display: 'flex', gap: 20, justifyContent: 'center', flexWrap: 'wrap', marginBottom: 12 }}>
           <a href="mailto:info@webklienti.com" style={{ color: 'rgba(255,255,255,0.6)', textDecoration: 'none', fontSize: 14 }}>info@webklienti.com</a>

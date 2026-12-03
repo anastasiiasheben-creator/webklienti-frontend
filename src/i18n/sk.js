@@ -103,6 +103,12 @@ const sk = {
   "eshopNote": "Cena e-shopu závisí hlavne od počtu produktov a prepojení (platby, doprava, účtovníctvo, sklad). Presnú cenu vám povieme po krátkom rozhovore.",
   "eshopTeaser": "Predávate produkty? E-shopy od 999 €",
   "eshopTeaserLink": "Pozrieť ceny e-shopov →",
+  "careGroup": "Správa webu",
+  "careTitle": "Správa webu od 25 € mesačne",
+  "careNote": "Postaráme sa, aby váš web bol bezpečný, zálohovaný a aktuálny.",
+  "careFeatures": ["Aktualizácie WordPressu, pluginov a témy", "Záloha webu raz týždenne", "Kontrola, či web funguje", "Drobné zmeny textov alebo fotiek do 30 minút mesačne"],
+  "careExtra": "Práca nad rámec 30 minút po dohode.",
+  "careBtn": "Mám záujem o správu webu →",
   "eshopCards": [
     {
       "tag": "E-shop Štart",

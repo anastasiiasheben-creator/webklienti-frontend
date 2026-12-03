@@ -77,7 +77,7 @@ export default function CaseStudySection({ t, lang }) {
         </h2>
 
         {/* ── MONTWELL PRED / PO ── */}
-        <div className="card" style={{ padding: 32, marginBottom: 24 }}>
+        <div className="card case-card" style={{ padding: 32, marginBottom: 24 }}>
           <div className="montwell-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 40, alignItems: 'stretch', marginBottom: 28 }}>
             
             <div style={{ borderRadius: 12, overflow: 'hidden', border: `1px solid ${C.border}`, display: 'flex' }}>
@@ -92,7 +92,7 @@ export default function CaseStudySection({ t, lang }) {
               </p>
               <h3 style={{ fontSize: 24, fontWeight: 700, marginBottom: 20 }}>Montwell</h3>
 
-              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, flexGrow: 1, alignItems: 'stretch' }}>
+              <div className="ba-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, flexGrow: 1, alignItems: 'stretch' }}>
                 {/* PRED */}
                 <div style={{ background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: 12, padding: '20px 18px', display: 'flex', flexDirection: 'column' }}>
                   <div style={{ display: 'inline-block', background: '#E2E8F0', color: '#475569', padding: '2px 10px', borderRadius: 100, fontSize: 11, fontWeight: 700, letterSpacing: 1, marginBottom: 14, alignSelf: 'flex-start' }}>

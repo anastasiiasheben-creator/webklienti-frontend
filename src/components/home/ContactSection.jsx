@@ -100,6 +100,26 @@ export default function ContactSection({ t, lang, form, setForm, formStatus, set
                 </div>
               </fieldset>
 
+              {t.careTitle && (
+                <fieldset className="cf-group">
+                  <legend className="cf-group-label">{t.careGroup}</legend>
+                  <div className="cf-cards">
+                    <label className={`cf-card${form.package === t.careTitle ? ' cf-card--selected' : ''}`}>
+                      <input
+                        type="radio"
+                        name="cf-package"
+                        value={t.careTitle}
+                        checked={form.package === t.careTitle}
+                        onChange={() => setForm(p => ({ ...p, package: t.careTitle }))}
+                        className="cf-radio-input"
+                      />
+                      <span className="cf-card-name">{t.careGroup}</span>
+                      <span className="cf-card-price">{t.careTitle.replace(/^.*?(od|from) /, '$1 ')}</span>
+                    </label>
+                  </div>
+                </fieldset>
+              )}
+
               <fieldset className="cf-group cf-group--standalone">
                 <legend className="cf-sr-only">{t.intentNote}</legend>
                 <label
