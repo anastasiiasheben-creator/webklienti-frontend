@@ -602,3 +602,22 @@
   .step-card .step-title { margin-bottom: 0 !important; font-size: 16px !important; }
   .step-card .step-desc { display: none; }
 }
+
+/* Mobil – úvodná stránka kratšia a hustejšia (DESIGN-011) */
+.m-price { display: none; }
+@media (max-width: 767px) {
+  .m-hide { display: none; }
+  .m-tight > div { padding-top: 56px !important; padding-bottom: 56px !important; padding-left: 20px !important; padding-right: 20px !important; }
+  .m-tight h2 { margin-bottom: 20px !important; }
+  .m-tight .solution-grid { margin-top: 24px !important; margin-bottom: 28px !important; gap: 12px !important; }
+  .m-tight .problem-grid { gap: 12px !important; margin-bottom: 20px !important; }
+  .m-tight .problem-grid .card { padding: 16px 18px; }
+  .m-problem .problem-grid > :nth-child(n+4) { display: none !important; }
+  #final-cta.m-tight h2 { margin-bottom: 14px !important; }
+  #final-cta.m-tight .sec-sub { margin-bottom: 24px !important; }
+  .m-price { display: block; padding: 48px 20px; background: var(--ink); border-top: 1px solid var(--line); }
+  .m-price-list { list-style: none; margin: 4px 0 20px; padding: 0; }
+  .m-price-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); color: var(--text-d); font-size: 16px; }
+  .m-price-list b { color: var(--gold); font-size: 18px; font-weight: 800; white-space: nowrap; }
+  .m-price-cta { display: flex !important; justify-content: center; width: 100%; text-decoration: none; }
+}

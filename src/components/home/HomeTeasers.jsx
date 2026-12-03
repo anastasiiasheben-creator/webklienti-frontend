@@ -62,3 +62,25 @@ export function AboutTeaser({ lang }) {
     </div>
   );
 }
+
+// Mobil: namiesto celého cenníka jeden kompaktný pás s cenami (DESIGN-011). Na desktope skrytý.
+const PRICE_STRIP = {
+  sk: { label: 'Ceny', items: [['Web-vizitka', 'od 249 €'], ['Biznis web', 'od 499 €'], ['E-shop', 'od 999 €']], cta: 'Pozrieť cenník →' },
+  cz: { label: 'Ceny', items: [['Web-vizitka', '6 225 Kč'], ['Biznis web', '12 500 Kč'], ['E-shop', 'od 25 000 Kč']], cta: 'Zobrazit ceník →' },
+  en: { label: 'Prices', items: [['Business card site', 'from €249'], ['Business website', 'from €499'], ['E-shop', 'from €999']], cta: 'See pricing →' },
+};
+
+export function MobilePriceStrip({ lang }) {
+  const p = PRICE_STRIP[lang] || PRICE_STRIP.sk;
+  return (
+    <section className="m-price sec-dark" aria-label={p.label}>
+      <p className="section-label">{p.label}</p>
+      <ul className="m-price-list">
+        {p.items.map(([name, price]) => (
+          <li key={name}><span>{name}</span><b>{price}</b></li>
+        ))}
+      </ul>
+      <Link to="/cennik" className="btn-primary m-price-cta">{p.cta}</Link>
+    </section>
+  );
+}
