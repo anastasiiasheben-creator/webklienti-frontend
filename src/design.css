@@ -635,3 +635,13 @@
 .care-list li::before { content: '✓'; position: absolute; left: 0; color: var(--gold); font-weight: 800; }
 .care-box .btn-ghost { flex-shrink: 0; }
 @media (max-width: 760px) { .care-box { flex-direction: column; align-items: stretch; padding: 24px 20px; margin-top: 48px; } }
+
+/* Mobil hero: čísla 2 × 2, tlačidlá na celú šírku, menej prázdneho miesta (2026-12-03) */
+@media (max-width: 560px) {
+  .hero-ctas { display: flex; flex-direction: column; gap: 12px; }
+  .hero-ctas .btn-lg { width: 100%; justify-content: center; }
+  .hero-ctas { margin-bottom: 24px; }
+  .hero-proof { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 16px; padding-top: 20px; margin-top: 0; }
+  .hero-proof b { font-size: 24px; }
+  .hero-stack { height: 250px; margin-top: 0; }
+}

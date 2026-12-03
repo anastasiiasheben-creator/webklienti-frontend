@@ -2164,6 +2164,7 @@ Viac dopytov väčšinou neprinesie krajší dizajn, ale jasnejší web. Povedzt
     excerpt: 'Koľko stojí správa webu mesačne a ročne? Doména, hosting, aktualizácie, zálohy, zmeny obsahu a SEO – čo platíte, čo potrebujete a kde netreba preplácať.',
     date: '31. októbra 2026',
     iso: '2026-10-31',
+    modified: '2026-12-03',
     readTime: '9 min čítania',
     content: `Keď je web hotový, väčšina majiteľov firiem si vydýchne. Potom príde prvá faktúra za doménu, ponuka „mesačného paušálu za správu“ a otázka: čo z toho naozaj potrebujem a koľko by to malo stáť?
 
@@ -2283,6 +2284,8 @@ Pri bežných paušáloch väčšinou nie, alebo iba v základnej podobe. Ak chc
 
 Správa webu nemusí byť drahá. Pri jednoduchom webe platíte hlavne doménu a hosting a pár hodín práce ročne. Pri WordPresse a e-shopoch dáva zmysel paušál s aktualizáciami a zálohami. Vždy si však overte, čo presne je v cene, a majte doménu aj hosting na svoje meno.
 
+**Koľko stojí správa webu u nás?** Od 25 € mesačne – v cene sú aktualizácie, záloha raz týždenne, kontrola, či web funguje, a drobné zmeny textov alebo fotiek do 30 minút mesačne. [Pozrieť správu webu v cenníku](/cennik#sprava-webu).
+
 **Chcete web, ktorého prevádzka vás nebude stáť zbytočné peniaze? [Napíšte nám](/kontakt) – povieme vám vopred, koľko bude stáť nielen tvorba, ale aj prevádzka.**`
   },
   {
@@ -2292,6 +2295,7 @@ Správa webu nemusí byť drahá. Pri jednoduchom webe platíte hlavne doménu a
     excerpt: 'Správca webu udržuje váš web bezpečný, rýchly a aktuálny. Zistite, čo konkrétne robí, kedy ho vaša firma potrebuje a koľko stojí správa webu na Slovensku.',
     date: '6. novembra 2026',
     iso: '2026-11-06',
+    modified: '2026-12-03',
     readTime: '9 min čítania',
     content: `Správca webu je človek alebo agentúra, ktorá sa stará o technickú prevádzku vášho webu — aktualizácie, zálohy, bezpečnosť a drobné zmeny obsahu. Na Slovensku sa bežná správa webu pohybuje od 20 do 80 € mesačne. Ak váš web beží na WordPresse alebo inej aktívne vyvíjanej platforme, bez pravidelnej starostlivosti riskujete bezpečnostné diery, pomalý web a stratu zákazníkov.
   
@@ -2402,7 +2406,7 @@ Správa webu nemusí byť drahá. Pri jednoduchom webe platíte hlavne doménu a
   
   Skôr ako sa rozhodnete podľa ceny, zamyslite sa: koľko vás stojí jedna zákazka, ktorú stratíte kvôli nefunkčnému webu? Oproti tomu je mesačná správa dobrá investícia.
   
-  **Nie ste si istí, čo váš web konkrétne potrebuje? [Napíšte nám](/kontakt) — pozrieme sa na váš web a povieme vám, čo mu chýba.**
+  **Správu webu u nás máte od 25 € mesačne** – aktualizácie, záloha raz týždenne, kontrola, či web funguje, a drobné zmeny textov alebo fotiek do 30 minút mesačne. [Pozrieť správu webu v cenníku](/cennik#sprava-webu) alebo nám [napíšte](/kontakt) a pozrieme sa, čo váš web potrebuje.
   
   ## FAQ
   

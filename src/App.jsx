@@ -353,10 +353,10 @@ function SitePage({ page = 'home' }) {
         left: 0, 
         right: 0, 
         zIndex: 998, 
-        background: C.white, 
-        borderTop: `1px solid ${C.border}`, 
+        background: 'rgba(11,16,32,0.96)', backdropFilter: 'blur(8px)', 
+        borderTop: '1px solid rgba(251,191,36,0.25)', 
         padding: '12px 16px 20px', 
-        boxShadow: '0 -4px 20px rgba(0,0,0,0.08)', 
+        boxShadow: '0 -6px 20px rgba(0,0,0,0.35)', 
         visibility: (heroVisible || contactVisible || finalCtaVisible || (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 100)) ? 'hidden' : 'visible', 
         opacity: (heroVisible || contactVisible || finalCtaVisible || (window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 100)) ? 0 : 1, 
         transition: 'opacity .2s, visibility .2s' 
