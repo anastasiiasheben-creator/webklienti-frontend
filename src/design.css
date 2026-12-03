@@ -645,3 +645,6 @@
   .hero-proof b { font-size: 24px; }
   .hero-stack { height: 250px; margin-top: 0; }
 }
+.pack-extra { font-size: 13px; color: var(--muted); margin: -4px 0 18px; line-height: 1.5; }
+.care-bonus { margin-top: 28px; max-width: 860px; padding: 16px 22px; border: 1px dashed rgba(251, 191, 36, 0.45); border-radius: 14px; color: var(--text-d); font-size: 15px; }
+#sprava-webu .pack-price { font-size: 36px; white-space: nowrap; }

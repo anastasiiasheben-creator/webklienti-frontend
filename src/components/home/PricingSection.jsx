@@ -12,12 +12,13 @@ function Pack({ card, t, onSelectPackage }) {
       <ul>
         {card.features.map((f) => <li key={f}>{f}</li>)}
       </ul>
+      {card.extra && <p className="pack-extra">{card.extra}</p>}
       <button
         onClick={() => onSelectPackage(card.name + ' — ' + card.price)}
         className={card.featured ? 'btn-primary' : 'btn-ghost'}
         style={{ width: '100%' }}
       >
-        {t.orderBtn}
+        {card.btn || t.orderBtn}
       </button>
     </div>
   );
@@ -55,16 +56,14 @@ export default function PricingSection({ t, onSelectPackage, home = false }) {
           </section>
         )}
 
-        {!home && t.careTitle && (
-          <section id="sprava-webu" className="price-group care-box">
-            <div>
-              <p className="pack-tag">{t.careGroup}</p>
-              <h3 style={{ fontSize: 24, fontWeight: 800, color: '#fff', margin: '4px 0 10px' }}>{t.careTitle}</h3>
-              <p className="sec-sub" style={{ fontSize: 15, marginBottom: 16 }}>{t.careNote}</p>
-              <ul className="care-list">{t.careFeatures.map((f) => <li key={f}>{f}</li>)}</ul>
-              <p className="sec-sub" style={{ fontSize: 14, marginTop: 12 }}>{t.careExtra}</p>
+        {!home && t.careCards && (
+          <section id="sprava-webu" className="price-group" style={{ borderTop: '1px solid var(--line)', marginTop: 72, paddingTop: 72 }}>
+            <h3 className="price-group-h">{t.careGroup}</h3>
+            <p className="sec-sub" style={{ fontSize: 16, margin: '-24px 0 40px', maxWidth: 680 }}>{t.careNote}</p>
+            <div className="pack-grid pack-grid--2">
+              {t.careCards.map((card) => <Pack key={card.name} card={{ ...card, forWhom: card.lead, btn: t.careBtn }} t={t} onSelectPackage={onSelectPackage} />)}
             </div>
-            <button onClick={() => onSelectPackage(t.careTitle)} className="btn-ghost">{t.careBtn}</button>
+            <p className="care-bonus">🎁 {t.careBonus}</p>
           </section>
         )}
       </div>

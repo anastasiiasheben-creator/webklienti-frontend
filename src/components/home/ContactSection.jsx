@@ -100,22 +100,22 @@ export default function ContactSection({ t, lang, form, setForm, formStatus, set
                 </div>
               </fieldset>
 
-              {t.careTitle && (
+              {t.careCards && (
                 <fieldset className="cf-group">
                   <legend className="cf-group-label">{t.careGroup}</legend>
                   <div className="cf-cards">
-                    <label className={`cf-card${form.package === t.careTitle ? ' cf-card--selected' : ''}`}>
-                      <input
-                        type="radio"
-                        name="cf-package"
-                        value={t.careTitle}
-                        checked={form.package === t.careTitle}
-                        onChange={() => setForm(p => ({ ...p, package: t.careTitle }))}
-                        className="cf-radio-input"
-                      />
-                      <span className="cf-card-name">{t.careGroup}</span>
-                      <span className="cf-card-price">{t.careTitle.replace(/^.*?(od|from) /, '$1 ')}</span>
-                    </label>
+                    {t.careCards.map((card) => {
+                      const cardValue = card.name + ' — ' + card.price;
+                      const isSelected = form.package === cardValue;
+                      return (
+                        <label key={cardValue} className={`cf-card${isSelected ? ' cf-card--selected' : ''}`}>
+                          <input type="radio" name="cf-package" value={cardValue} checked={isSelected}
+                            onChange={() => setForm(p => ({ ...p, package: cardValue }))} className="cf-radio-input" />
+                          <span className="cf-card-name">{card.name}</span>
+                          <span className="cf-card-price">{card.price}</span>
+                        </label>
+                      );
+                    })}
                   </div>
                 </fieldset>
               )}

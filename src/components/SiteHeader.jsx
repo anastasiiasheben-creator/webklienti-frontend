@@ -13,7 +13,7 @@ export const SITE_LINKS = [
   { to: '/kontakt', label: 'Kontakt' },
 ];
 
-const PRICE_SUB = [['/cennik#weby', 'Weby'], ['/cennik#eshopy', 'E-shopy']];
+const PRICE_SUB = [['/cennik#weby', 'Weby'], ['/cennik#eshopy', 'E-shopy'], ['/cennik#sprava-webu', 'Správa webu']];
 
 const CSS = `
   .sh-link { color: #CBD5E1; font-size: 15px; font-weight: 500; text-decoration: none; padding: 8px 12px; border-radius: 8px; transition: color .15s, background .15s; }

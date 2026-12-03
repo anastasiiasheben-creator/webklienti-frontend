@@ -104,11 +104,10 @@ const en = {
   "eshopTeaser": "Selling products? Online stores from 999 €",
   "eshopTeaserLink": "See online store prices →",
   "careGroup": "Website care",
-  "careTitle": "Website care from €25 per month",
-  "careNote": "We keep your website secure, backed up and up to date.",
-  "careFeatures": ["WordPress, plugin and theme updates", "Weekly website backup", "Uptime check", "Small text or photo changes up to 30 minutes per month"],
-  "careExtra": "Work beyond 30 minutes by agreement.",
-  "careBtn": "I am interested in website care →",
+  "careNote": "No commitment, cancel anytime.",
+  "careCards": [{"name":"Care Start","price":"from €25 / month","lead":"We take care of the technical side of your website.","features":["WordPress, plugin and theme updates","Weekly website backup","Uptime check","Reply within 2 working days"],"extra":"Text and photo changes: €35 / hour."},{"name":"Care Plus","price":"from €49 / month","badge":"Recommended","featured":true,"lead":"Everything in Start + room for changes.","features":["Small text and photo changes up to 1 hour per month","Reply within 1 working day","Monthly website traffic overview"],"extra":"Work over 1 hour: €35 / hour. Unused time does not roll over."}],
+  "careBonus": "Order a new website and get the first month of Care Plus free.",
+  "careBtn": "I am interested →",
   "eshopCards": [
     {
       "tag": "Store Start",

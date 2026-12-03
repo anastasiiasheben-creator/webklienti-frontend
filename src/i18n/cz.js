@@ -103,12 +103,11 @@ const cz = {
   "eshopNote": "Cena e-shopu závisí hlavně na počtu produktů a propojeních (platby, doprava, účetnictví, sklad). Přesnou cenu vám řekneme po krátkém rozhovoru.",
   "eshopTeaser": "Prodáváte produkty? E-shopy od 25 000 Kč",
   "eshopTeaserLink": "Zobrazit ceny e-shopů →",
-  "careGroup": "Správa webu",
-  "careTitle": "Správa webu od 625 Kč měsíčně",
-  "careNote": "Postaráme se, aby byl váš web bezpečný, zálohovaný a aktuální.",
-  "careFeatures": ["Aktualizace WordPressu, pluginů a šablony", "Záloha webu jednou týdně", "Kontrola, zda web funguje", "Drobné změny textů nebo fotek do 30 minut měsíčně"],
-  "careExtra": "Práce nad rámec 30 minut po dohodě.",
-  "careBtn": "Mám zájem o správu webu →",
+  "careGroup": "Správa a údržba webu",
+  "careNote": "Bez závazku, zrušit můžete kdykoli.",
+  "careCards": [{"name":"Správa Start","price":"od 625 Kč / měsíc","lead":"Postaráme se o technickou stránku vašeho webu.","features":["Aktualizace WordPressu, pluginů a šablony","Záloha webu každý týden","Kontrola, zda web funguje","Odpověď do 2 pracovních dnů"],"extra":"Změny textů a fotek: 875 Kč / hod."},{"name":"Správa Plus","price":"od 1 225 Kč / měsíc","badge":"Doporučujeme","featured":true,"lead":"Vše ze Startu + prostor na změny.","features":["Drobné změny textů a fotek do 1 hodiny měsíčně","Odpověď do 1 pracovního dne","Měsíční přehled návštěvnosti webu"],"extra":"Práce nad 1 hodinu: 875 Kč / hod. Nevyčerpaný čas se nepřevádí."}],
+  "careBonus": "Při objednání nového webu máte první měsíc Správy Plus zdarma.",
+  "careBtn": "Mám zájem →",
   "eshopCards": [
     {
       "tag": "E-shop Start",

@@ -2284,7 +2284,7 @@ Pri bežných paušáloch väčšinou nie, alebo iba v základnej podobe. Ak chc
 
 Správa webu nemusí byť drahá. Pri jednoduchom webe platíte hlavne doménu a hosting a pár hodín práce ročne. Pri WordPresse a e-shopoch dáva zmysel paušál s aktualizáciami a zálohami. Vždy si však overte, čo presne je v cene, a majte doménu aj hosting na svoje meno.
 
-**Koľko stojí správa webu u nás?** Od 25 € mesačne – v cene sú aktualizácie, záloha raz týždenne, kontrola, či web funguje, a drobné zmeny textov alebo fotiek do 30 minút mesačne. [Pozrieť správu webu v cenníku](/cennik#sprava-webu).
+**Koľko stojí správa webu u nás?** Máme dva balíky bez viazanosti: **Správa Štart od 25 € mesačne** – aktualizácie, záloha každý týždeň a kontrola, či web funguje. **Správa Plus od 49 € mesačne** – navyše drobné zmeny textov a fotiek do 1 hodiny mesačne, odpoveď do 1 pracovného dňa a mesačný prehľad návštevnosti. Práca navyše stojí 35 € za hodinu. [Pozrieť správu webu v cenníku](/cennik#sprava-webu).
 
 **Chcete web, ktorého prevádzka vás nebude stáť zbytočné peniaze? [Napíšte nám](/kontakt) – povieme vám vopred, koľko bude stáť nielen tvorba, ale aj prevádzka.**`
   },
@@ -2406,7 +2406,7 @@ Správa webu nemusí byť drahá. Pri jednoduchom webe platíte hlavne doménu a
   
   Skôr ako sa rozhodnete podľa ceny, zamyslite sa: koľko vás stojí jedna zákazka, ktorú stratíte kvôli nefunkčnému webu? Oproti tomu je mesačná správa dobrá investícia.
   
-  **Správu webu u nás máte od 25 € mesačne** – aktualizácie, záloha raz týždenne, kontrola, či web funguje, a drobné zmeny textov alebo fotiek do 30 minút mesačne. [Pozrieť správu webu v cenníku](/cennik#sprava-webu) alebo nám [napíšte](/kontakt) a pozrieme sa, čo váš web potrebuje.
+  **Správu webu u nás máte v dvoch balíkoch:** Správa Štart od 25 € mesačne (aktualizácie, záloha každý týždeň, kontrola, či web funguje) a Správa Plus od 49 € mesačne (navyše drobné zmeny textov a fotiek do 1 hodiny mesačne, odpoveď do 1 pracovného dňa a mesačný prehľad návštevnosti). Bez viazanosti. [Pozrieť správu webu v cenníku](/cennik#sprava-webu) alebo nám [napíšte](/kontakt) a pozrieme sa, čo váš web potrebuje.
   
   ## FAQ
   

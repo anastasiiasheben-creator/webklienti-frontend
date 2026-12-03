@@ -42,9 +42,9 @@ const EMPTY_FORM = { name: '', email: '', phone: '', website: '', package: '', m
 const NAV_PAGES = ['o-nas', 'referencie', 'cennik'];
 const HOME_LABEL = { sk: 'Domov', cz: 'Domů', en: 'Home' };
 const PRICE_SUB = {
-  sk: [['/cennik#weby', 'Weby'], ['/cennik#eshopy', 'E-shopy']],
-  cz: [['/cennik#weby', 'Weby'], ['/cennik#eshopy', 'E-shopy']],
-  en: [['/cennik#weby', 'Websites'], ['/cennik#eshopy', 'Online stores']],
+  sk: [['/cennik#weby', 'Weby'], ['/cennik#eshopy', 'E-shopy'], ['/cennik#sprava-webu', 'Správa webu']],
+  cz: [['/cennik#weby', 'Weby'], ['/cennik#eshopy', 'E-shopy'], ['/cennik#sprava-webu', 'Správa webu']],
+  en: [['/cennik#weby', 'Websites'], ['/cennik#eshopy', 'Online stores'], ['/cennik#sprava-webu', 'Website care']],
 };
 const Chevron = () => <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" /></svg>;
 
