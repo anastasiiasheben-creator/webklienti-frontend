@@ -322,86 +322,120 @@ Vo WebKlienti vám pomôžeme skontrolovať dostupnosť, nastaviť doménu a pre
   },
   {
     slug: 'co-je-webhosting-a-preco-na-nom-zalezi',
-    title: 'Čo je webhosting a prečo na ňom záleží',
-    metaTitle: 'Čo je webhosting a prečo na ňom záleží?',
-    excerpt: 'Webhosting ukladá súbory webstránky a sprístupňuje ich návštevníkom. Vysvetľujeme typy hostingu, výkon, bezpečnosť, cenu a výber pre malú firmu.',
+    title: 'Čo je webhosting: typy, ceny a výber pre malú firmu',
+    metaTitle: 'Čo je webhosting a ako si vybrať ten správny?',
+    excerpt: 'Webhosting uchováva súbory vášho webu a sprístupňuje ich návštevníkom. Porovnanie typov, ceny webhostingov na Slovensku a checklist výberu pre malú firmu.',
     date: '31. augusta 2026',
     iso: '2026-08-31',
+    modified: '2026-12-06',
     readTime: '8 min čítania',
-    content: `Webhosting je služba, ktorá poskytuje priestor a technické zázemie pre webstránku. Keď návštevník zadá vašu doménu, hosting odošle jeho prehliadaču súbory, z ktorých sa stránka zobrazí.
+    content: `Webhosting je služba, ktorá prenajíma priestor na serveri, kde sú uložené všetky súbory vašej webstránky. Keď návštevník zadá vašu doménu do prehliadača, hosting mu tieto súbory odošle a stránka sa zobrazí.
 
-Doména je teda adresa a hosting je miesto, kde web býva. Potrebujete oboje. Samotná doména bez hostingu návštevníkovi nič nezobrazí.
+Doména je adresa, hosting je miesto, kde web fyzicky býva. Potrebujete oboje — doména bez hostingu nezobrazí nič. V tomto článku vysvetlíme, čo jednotlivé typy webhostingov znamenajú, koľko stoja na Slovensku a podľa čoho si vybrať.
 
-Pri výbere služby si najprv prečítajte aj [ako si vybrať správnu doménu](/blog/ako-si-vybrat-spravnu-domenu), aby ste si doménu a hosting nezamieňali.
+## Typy hostingu: zdieľaný, VPS, cloud a spravovaný WordPress
 
-## Čo hosting ovplyvňuje
+Každý typ hostingu sa hodí na niečo iné. Než si vyberiete, oplatí sa pochopiť rozdiely — platíte zaň každý mesiac, takže voľba má dlhodobý dopad.
 
-Hosting ovplyvňuje rýchlosť načítania, dostupnosť stránky, bezpečnosť, zálohy a možnosti budúceho rozšírenia. Pri malej firemnej stránke nemusíte kupovať najdrahší balík, ale najlacnejšia ponuka nie je vždy najlepšia.
+**Zdieľaný hosting** je najlacnejší vstupný variant. Váš web beží na tom istom serveri ako desiatky alebo stovky iných webov. Stačí na prezentačnú stránku s nízkou návštevnosťou. Problém nastane, keď sused na tom istom serveri preťaží zdroje — váš web spomalí.
 
-Pomalý web môže znížiť počet návštevníkov, najmä na mobile. Nedostupný hosting znamená, že zákazník v dôležitom momente neuvidí služby ani kontakt. Chýbajúce zálohy môžu zmeniť malú chybu na dlhý výpadok.
+**VPS (Virtual Private Server)** je virtuálny súkromný server. Fyzický server je rozdelený na izolované časti a každý klient dostane garantovaný výkon. Je drahší než zdieľaný hosting, ale stabilnejší a predvídateľnejší. Hodí sa, keď váš web rastie alebo ak prevádzkujete e-shop s rastúcim počtom objednávok.
 
-## Aké typy hostingu existujú
+**Cloud hosting** distribuuje váš web medzi viacero serverov. Ak jeden vypadne, web beží ďalej z iného. Je flexibilný — platíte za skutočne spotrebované zdroje. Pre malú firmu je to zvyčajne zbytočne drahé riešenie, pokiaľ nemáte výrazné špičky návštevnosti.
 
-### Zdieľaný hosting
-Viac webov používa jeden server. Je cenovo dostupný a pre menšiu prezentáciu často úplne postačuje. Výkon však môže byť ovplyvnený inými stránkami na rovnakom serveri.
+**Spravovaný WordPress hosting** je špeciálna kategória zameraná na weby postavené na WordPresse. Poskytovateľ riadi aktualizácie, zálohy a bezpečnostnú stránku za vás. Cena je vyššia než pri zdieľanom hostingu, ale šetríte čas a zodpovednosť. Ak nechcete riešiť techniku vôbec, pozrite sa na [správu webu](/cennik#sprava-webu) — zálohy a aktualizácie WordPressu môžu byť súčasťou mesačného balíka.
 
-### VPS hosting
-Virtuálny server poskytuje väčšiu kontrolu a oddelené zdroje. Hodí sa pre weby s vyššou návštevnosťou alebo špecifickými technickými požiadavkami, no vyžaduje viac správy.
+Ako orientačné pravidlo platí: ak vaša stránka má menej ako 10 000 návštev mesačne a nebeží na nej žiadna vlastná aplikácia, zdieľaný hosting vám s najväčšou pravdepodobnosťou postačí. Ak si nie ste istí, začnite so zdieľaným a prejdite na VPS až vtedy, keď narazíte na jeho limity — ušetríte peniaze a nebudete platiť za kapacitu, ktorú nepotrebujete.
 
-### Cloud hosting
-Web využíva infraštruktúru viacerých serverov. Môže lepšie zvládať zmeny záťaže, ale cena a nastavenie závisia od poskytovateľa.
+## Koľko stojí webhosting na Slovensku
 
-Pre väčšinu malých firemných webov je dôležitejší kvalitný servis, SSL certifikát, zálohy a stabilita než technický názov balíka.
+Ceny nižšie sú najlacnejšie vstupné plány, ako boli zverejnené na webe poskytovateľa (ceny k decembru 2026):
 
-## Na čo sa pýtať poskytovateľa
+| Poskytovateľ | Plán | Cena |
+|---|---|---|
+| Forpsi.sk | Webhosting | od 1,30 €/mes. (1. rok, bez DPH) |
+| Hostinger.com/sk | Premium | od 1,99 €/mes. (promo, 48-mes. záväzok) |
+| WebSupport.sk | Hosting | od 2,99 €/mes. (ročná platba vopred) |
 
-- Je v cene SSL certifikát?
-- Ako často vznikajú zálohy a ako dlho sa uchovávajú?
-- Aká je technická podpora?
-- Je možné vytvoriť firemné e-mailové schránky?
-- Sú v cene databázy a automatické aktualizácie?
-- Ako sa dá hosting zmeniť alebo preniesť?
-- Sú jasne uvedené ceny po prvom roku?
+Dôležité upozornenie: niektoré z týchto cien platia len pre prvý rok, pri viacročnom záväzku alebo ide o promo akciu. Po skončení zvýhodneného obdobia cena stúpa — niekedy výrazne. Pred objednaním si vždy overte obnovovaciu cenu.
 
-Sledujte najmä obnovovaciu cenu. Niektoré ponuky sú lacné pri registrácii, ale po roku výrazne zdražejú.
+Pre orientáciu: reálna dlhodobá cena kvalitného zdieľaného hostingu na Slovensku sa pohybuje medzi 3 € a 8 € mesačne. VPS začína zhruba od 10–15 € mesačne, spravovaný WordPress hosting od 15–30 €. Tieto čísla nie sú ceny konkrétnych poskytovateľov — slúžia ako orientácia pri tvorbe rozpočtu webu. Pri porovnávaní plánov sledujte aj to, čo konkrétne je v cene zahrnuté: počet domén, databáz, e-mailových schránok a miesto na disku.
 
-## Bezpečnosť nie je voliteľný doplnok
+Hosting pre e-shop s väčším tokom objednávok si zvyčajne vyžaduje výkonnejšiu infraštruktúru. Cloudový hosting alebo VPS v tomto prípade začína od 15–40 € mesačne, pričom táto investícia dáva zmysel až vtedy, keď zdieľaný hosting opakovane nestíha záťaž.
 
-Web by mal používať HTTPS. SSL certifikát chráni komunikáciu medzi prehliadačom a serverom a pre návštevníka je základným signálom dôvery.
+Viac o celkových nákladoch na web sa dočítate v článku [koľko stojí správa webu](/blog/kolko-stoji-sprava-webu).
 
-Rovnako dôležité sú pravidelné zálohy, aktualizácie a obmedzenie prístupov. Heslo k hostingu by nemalo byť rovnaké ako heslo do e-mailu. Ak web spravuje externý dodávateľ, dohodnite si, kto rieši incident a ako sa obnoví posledná funkčná verzia.
+## Webhosting a doména: rozdiel a prečo ich mať na svoje meno
 
-## Hosting a výkon webu
+Toto je chyba, ktorú vidíme pravidelne. Firma si objedná web u agentúry a tá zaregistruje doménu aj hosting na seba. Klient roky platí bez toho, aby vedel, kde jeho web beží alebo komu doména patrí.
 
-Hosting nie je jediná príčina pomalej stránky. Výkon ovplyvňujú aj veľké obrázky, zbytočné skripty a nekvalitný kód. Dobrý hosting však poskytne stabilný základ, z ktorého sa dá web optimalizovať.
+Doména a hosting sú dve oddelené služby. Doménu (napr. mojafirma.sk) si kupujete od registrátora a platíte za ňu raz ročne. Hosting si prenajímate od hostingovej spoločnosti a platíte mesačne alebo ročne. Technicky ich prepojíte cez DNS záznamy — to zvládne každý poskytovateľ za pár minút.
 
-Pri výbere nového webu sa pýtajte na meranie výkonu na mobile. Práve mobilní návštevníci často rozhodujú o tom, či zákazník odošle formulár. Súvisí to aj s tým, [čo musí mať dobrý firemný web](/blog/co-musi-mat-dobry-firemny-web).
+Doména a hosting by mali byť vždy registrované na vás — na IČO alebo vaše meno. Nie na agentúru, nie na freelancera, ktorý vám web robil. Ak sa rozídete s dodávateľom, potrebujete prístup k doméne, aby ste mohli previesť web inam. Stav, keď firma potrebuje prístupy k vlastnej doméne a zistí, že ich nemá, môže znamenať zdĺhavú obnovu, ktorá trvá dni alebo týždne.
 
-Pred spustením novej verzie si prejdite aj [Checklist pred spustením webstránky](/blog/checklist-pred-spustenim-webstranky), aby ste nezabudli na presmerovania a meranie.
+Viac o výbere domény nájdete v článku [ako si vybrať správnu doménu](/blog/ako-si-vybrat-spravnu-domenu).
 
-## Praktický príklad
+## Ako vybrať hosting pre malú firmu: checklist
 
-Malá poradenská firma s niekoľkými stovkami návštev mesačne nepotrebuje vlastný server. Potrebuje stabilný hosting s HTTPS, zálohami, e-mailom a podporou. Naopak, e-shop s tisíckami produktov a špičkou počas kampane bude potrebovať výkonnejšiu infraštruktúru a monitorovanie.
+Pred objednaním si skontrolujte týchto šesť vecí:
+
+**1. Kde sú servery?**
+Pre slovenský alebo český trh chcete server v EÚ, ideálne v strednej Európe. Fyzická vzdialenosť servera ovplyvňuje rýchlosť načítania stránky a môže mať dopad aj na GDPR súlad s umiestnením dát.
+
+**2. Je v cene SSL certifikát?**
+SSL (zámok v adresnom riadku) je dnes povinnosť, nie bonus. Väčšina hostingov ho ponúka zadarmo cez Let's Encrypt. Ak SSL nie je v cene, hľadajte iného poskytovateľa.
+
+**3. Aké zálohy robí poskytovateľ a ako často?**
+Ideálne denné zálohy, ktoré viete sami obnoviť cez administračné rozhranie. Ak zálohu robíte len vy ručne, jeden zabudnutý výpadok môže zničiť mesiace práce.
+
+**4. Aký je SLA (uptime) a podpora?**
+Hľadajte aspoň 99,9 % uptime a podporu, ktorá odpovedá do niekoľkých hodín. Podpora len cez ticket systém bez telefónu je pri urgentnom probléme nepríjemná — overte si to pred kúpou.
+
+**5. Aká je obnovovacia cena po prvom roku?**
+Ako sme uviedli vyššie — promo ceny sú zavádzajúce. Vždy sa opýtajte na cenu po skončení zvýhodneného obdobia a prepočítajte si skutočné ročné náklady.
+
+**6. Máte vlastný prístup do administrácie hostingu?**
+Overte, že dostanete vlastné prihlasovacie údaje do administračného rozhrania (cPanel, Plesk alebo vlastný panel). Bez nich nemôžete riešiť problémy ani preniesť web k inému poskytovateľovi.
+
+Pred spustením webu máte aj ďalšie veci na zozname — celý [checklist pred spustením webstránky](/blog/checklist-pred-spustenim-webstranky) vám pomôže nič nevynechať.
+
+## Najčastejšie chyby pri výbere hostingu
+
+**Vybrať hosting len podľa ceny.** Najlacnejší plán za 1 – 2 € mesačne môže mať nízke limity výkonu, pomalú podporu a žiadne zálohy. Pre web, ktorý generuje príjmy, to nie je rozumná úspora — niekoľko eur ročne navyše za kvalitný hosting sa oplatí.
+
+**Nechať hosting na agentúre.** Ako sme písali vyššie — doménu a hosting si spravujte sami alebo dôkladne skontrolujte, na koho sú registrované. Toto zistite ešte pred podpisom zmluvy.
+
+**Ignorovať rýchlosť.** Pomalý hosting priamo ovplyvňuje pozície vo vyhľadávači. Google hodnotí rýchlosť načítania ako jeden z rankingových faktorov. Ak vaša stránka načítava viac ako 3 sekundy, prichádzate o návštevníkov — a o zákazníkov.
+
+**Zabudnúť na e-mailové konto.** Mnohé malé firmy riešia hosting až vtedy, keď zistia, že potrebujú firemný e-mail. Overte, či hosting obsahuje e-mailové schránky a aká je ich kapacita — niektoré plány ich nemajú vôbec.
+
+**Príliš časté zmeny hostingu.** Každý presun webu na iný hosting je technická operácia s rizikom výpadku a chybami v nastavení DNS. Dôkladným výberom na začiatku si ušetríte starosti neskôr.
+
+Ak nechcete riešiť hosting, zálohy ani aktualizácie sami, práve to pokrýva [správa webu](/blog/spravca-webu-co-to-je-a-co-robi) — externý správca to urobí za vás za pevný mesačný poplatok.
 
 ## FAQ
 
-### Koľko stojí hosting?
-Cena závisí od poskytovateľa a balíka. Pri bežnom firemnom webe ide často o desiatky eur ročne, pričom treba sledovať aj cenu obnovy.
+### Čo je webhosting jednou vetou?
 
-### Môže byť doména u jedného poskytovateľa a hosting u druhého?
-Áno. Technicky je to bežné, hoci pre menšiu firmu môže byť jednoduchšie spravovať obe služby na jednom účte.
+Webhosting je prenájom priestoru na serveri, kde sú uložené súbory vašej webstránky a odkiaľ sú doručované návštevníkom.
 
-### Potrebujem hosting pri webstránke na mieru?
-Áno, každý verejne dostupný web musí byť niekde hostovaný. Dodávateľ môže hosting zabezpečiť alebo nastaviť.
+### Môžem mať web bez vlastného hostingu?
 
-### Čo ak hosting vypadne?
-Kontaktujte podporu a overte stav služby. Ak sa výpadky opakujú, vyžiadajte si vysvetlenie alebo zvážte presun.
+Áno — existujú platformy ako Webnode, Wix alebo Squarespace, kde je hosting v cene predplatného. Výhodou je jednoduchosť a nízka vstupná cena. Kompromis je menšia flexibilita, obmedzenejšie SEO možnosti a závislosť od danej platformy — ak platforma zanikne alebo zmení podmienky, váš web môže byť ohrozený. Pre vážnu firemnú prezentáciu odporúčame vlastný hosting s vlastnou doménou a plnou kontrolou nad obsahom.
 
-## Záver
+### Ako dlho trvá presun webu na iný hosting?
 
-Pri hostingu hľadajte stabilitu, bezpečnosť, zálohy a podporu. Pre malú firmu je dobrý hosting ten, ktorý web spoľahlivo obslúži a nenechá vás bez pomoci pri probléme.
+Technicky 1–4 hodiny aktívnej práce. Reálne počítajte s 24–48 hodinami, kým sa DNS záznamy propagujú po celom internete a web je dostupný všade. Počas toho môže web krátkodobo nefungovať — preto sa presun plánuje vopred a mimo hlavnej pracovnej doby.
 
-Vo WebKlienti tvoríme firemné weby a pri odovzdaní vám vysvetlíme, aké technické služby web potrebuje. Hosting si môžete vybrať a platiť priamo u vlastného poskytovateľa, aby ste nad ním mali kontrolu.`
+### Potrebujem VPS, alebo stačí zdieľaný hosting?
+
+Pre prezentačnú webstránku malej firmy s návštevnosťou do niekoľkých tisíc mesačných návštev zdieľaný hosting stačí. VPS odporúčame pri e-shope, pri webe s vlastnou aplikáciou alebo ak zdieľaný hosting opakovane nestíha záťaž. Prechod medzi plánmi je väčšinou možný aj počas prevádzky.
+
+### Čo sa stane, ak hosting vypadne?
+
+Ak hosting vypadne, váš web je nedostupný — návštevníci uvidia chybovú stránku. Kvalitní poskytovatelia garantujú 99,9 % dostupnosť, čo zodpovedá maximálne asi 8,7 hodinám výpadku za rok. Pri výbere hostingu si vždy prečítajte SLA podmienky a overte, ako poskytovateľ komunikuje výpadky.
+
+**Hľadáte web, o ktorý sa nebudete musieť starať sami? Prezrite si naše [ceny za správu webu](/cennik#sprava-webu) alebo nás [kontaktujte](/kontakt) — radi poradíme, aký hosting a aká správa dáva zmysel pre váš konkrétny prípad.**`,
   },
   {
     slug: 'redizajn-webu-kedy-je-spravny-cas',
@@ -1740,8 +1774,8 @@ Dobrého tvorcu webu nespoznáte podľa najkrajšieho portfólia ani najnižšej
   {
     slug: 'kolko-stoji-eshop-na-slovensku',
     title: 'Koľko stojí e-shop na Slovensku v roku 2026?',
-    metaTitle: 'Koľko stojí e-shop na Slovensku v roku 2026? | Ceny',
-    excerpt: 'Koľko stojí e-shop na Slovensku? Porovnanie prenájmu, WordPress/WooCommerce a e-shopu na mieru, skryté mesačné náklady a za čo sa oplatí zaplatiť.',
+    metaTitle: 'Cena e-shopu 2026: založenie a prevádzka e-shopu',
+    excerpt: 'Koľko stojí založenie e-shopu na Slovensku? Prenájom, WooCommerce alebo e-shop na mieru, mesačné náklady a za čo sa oplatí zaplatiť. E-shop u nás od 999 €.',
     date: '30. októbra 2026',
     iso: '2026-10-30',
     readTime: '10 min čítania',
@@ -2160,8 +2194,8 @@ Viac dopytov väčšinou neprinesie krajší dizajn, ale jasnejší web. Povedzt
   {
     slug: 'kolko-stoji-sprava-webu',
     title: 'Koľko stojí správa webu a čo do nej patrí',
-    metaTitle: 'Koľko stojí správa webu? Ceny a čo do nej patrí',
-    excerpt: 'Koľko stojí správa webu mesačne a ročne? Doména, hosting, aktualizácie, zálohy, zmeny obsahu a SEO – čo platíte, čo potrebujete a kde netreba preplácať.',
+    metaTitle: 'Spravovanie web stránky: cena a čo patrí do správy',
+    excerpt: 'Koľko stojí spravovanie web stránky mesačne a ročne? Doména, hosting, aktualizácie, zálohy a zmeny obsahu. U nás správa webu od 25 € mesačne, bez viazanosti.',
     date: '31. októbra 2026',
     iso: '2026-10-31',
     modified: '2026-12-03',
