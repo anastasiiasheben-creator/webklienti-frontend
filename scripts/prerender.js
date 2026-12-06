@@ -171,7 +171,12 @@ for (const [from, to] of legacySlugs) {
 }
 
 // --- zápis ---
-const template = fs.readFileSync(path.join(BUILD, 'index.html'), 'utf8');
+// CSS vložené priamo do HTML – súbor štýlov neblokuje prvé vykreslenie (PageSpeed mobil). CSS nemá url(), takže cesty sa nemenia.
+const inlineCss = (html) => html.replace(/<link href="(\/static\/css\/main\.[a-f0-9]+\.css)" rel="stylesheet">/, (m, href) => {
+  const css = fs.readFileSync(path.join(BUILD, href), 'utf8').replace(/\/\*# sourceMappingURL=[^*]*\*\//, '');
+  return `<style>${css}</style>`;
+});
+const template = inlineCss(fs.readFileSync(path.join(BUILD, 'index.html'), 'utf8'));
 
 const FAQ_SCHEMA = /<script type="application\/ld\+json">(?:(?!<\/script>)[\s\S])*"FAQPage"(?:(?!<\/script>)[\s\S])*<\/script>/;
 
