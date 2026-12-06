@@ -287,7 +287,7 @@ export default function Web149() {
 
             {/* Result bar */}
             <div style={{ background: 'rgba(251,191,36,0.10)', border: `1px solid rgba(180,83,9,0.25)`, borderRadius: 12, padding: '14px 20px' }}>
-              <span style={{ fontSize: 14, fontWeight: 700, color: C.blue }}>🎯 Montwell.sk spustený od 3 pracovných dní · profesionálny web, ktorý buduje dôveru</span>
+              <span style={{ fontSize: 14, fontWeight: 700, color: C.blue }}>🎯 Montwell.sk spustený do 5 dní · profesionálny web, ktorý buduje dôveru</span>
             </div>
             <Link to="/blog/spolupraca-s-montwell-webstranka" style={{ display: 'inline-block', marginTop: 16, color: C.blue, fontWeight: 700, textDecoration: 'none' }}>
               Prečítať case study o spolupráci s Montwell →

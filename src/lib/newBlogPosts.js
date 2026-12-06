@@ -772,21 +772,21 @@ Vo WebKlienti odovzdávame web až po kontrole kľúčových bodov. Ak chcete ma
   },
   {
     slug: 'spolupraca-s-montwell-webstranka',
-    title: 'Montwell: web za 3 dni a 822 zobrazení v Google bez reklamy',
-    metaTitle: 'Montwell: web za 3 dni a 822 zobrazení bez reklamy',
-    excerpt: 'Prípadová štúdia Montwell: z Instagramu na vlastný web za 3 dni. Slovenská a nemecká verzia, 822 zobrazení a 93 kliknutí v Google za 5 mesiacov bez reklamy.',
+    title: 'Montwell: web za 5 dní a 822 zobrazení v Google bez reklamy',
+    metaTitle: 'Montwell: web za 5 dní a 822 zobrazení bez reklamy',
+    excerpt: 'Prípadová štúdia Montwell: z Instagramu na vlastný web za 5 dní. Slovenská a nemecká verzia, 822 zobrazení a 93 kliknutí v Google za 5 mesiacov bez reklamy.',
     date: '21. septembra 2026',
     iso: '2026-09-21',
     modified: '2026-12-02',
     readTime: '8 min čítania',
-    content: `Montwell s.r.o. nemal webstránku – zákazníkov oslovoval hlavne cez Instagram. Web montwell.sk sme spustili do 3 dní a od 27. júna do 28. novembra 2026 sa bez jediného eura za reklamu zobrazil v Google **822-krát** a priniesol **93 kliknutí**. Táto prípadová štúdia ukazuje, z čoho sme vychádzali, čo sme postavili, aké čísla web dosiahol a čo si z toho môže zobrať aj vaša firma.
+    content: `Montwell s.r.o. nemal webstránku – zákazníkov oslovoval hlavne cez Instagram. Web montwell.sk sme spustili do 5 dní a od 27. júna do 28. novembra 2026 sa bez jediného eura za reklamu zobrazil v Google **822-krát** a priniesol **93 kliknutí**. Táto prípadová štúdia ukazuje, z čoho sme vychádzali, čo sme postavili, aké čísla web dosiahol a čo si z toho môže zobrať aj vaša firma.
 
 ## Montwell v skratke
 
 - **Klient:** Montwell s.r.o., Bratislava – montáž nábytku, preprava, ekologická likvidácia odpadu a zastrešenie projektu od A do Z po celom Slovensku aj v zahraničí
 - **Pred spoluprácou:** žiadny web, komunikácia hlavne cez Instagram
 - **Čo vzniklo:** web montwell.sk v slovenčine a nemčine, stránka objednávky, realizácie, tím, blog s 8 článkami
-- **Termín:** spustený do 3 dní, online od 27. júna 2026
+- **Termín:** spustený do 5 dní, online od 27. júna 2026
 - **Výsledok za 5 mesiacov:** 822 zobrazení a 93 kliknutí z Google, priemerná pozícia okolo 8, bez Google Ads
 - **Web:** [montwell.sk](https://www.montwell.sk)
 
@@ -821,7 +821,7 @@ Zo situácie vyplynulo, čo musí web zvládnuť:
 
 ## Priebeh realizácie
 
-Web bol spustený do 3 dní. Kľúčom nebola rýchlosť písania kódu, ale to, že štruktúra bola jasná od prvého dňa: ktoré stránky web potrebuje, čo bude na každej z nich a kam má návštevník kliknúť ďalej.
+Web bol spustený do 5 dní. Kľúčom nebola rýchlosť písania kódu, ale to, že štruktúra bola jasná od prvého dňa: ktoré stránky web potrebuje, čo bude na každej z nich a kam má návštevník kliknúť ďalej.
 
 Postup v skratke:
 
@@ -880,7 +880,7 @@ Všetky čísla sú z Google Search Console za obdobie 27. 6. – 28. 11. 2026. 
 ## FAQ
 
 ### Ako dlho trvalo vytvorenie webu Montwell?
-Web bol spustený do 3 dní. Rýchlosť umožnila jasná štruktúra stránok dohodnutá na začiatku.
+Web bol spustený do 5 dní. Rýchlosť umožnila jasná štruktúra stránok dohodnutá na začiatku.
 
 ### Koľko návštev web získal z Google?
 Za päť mesiacov (27. 6. – 28. 11. 2026) 93 kliknutí pri 822 zobrazeniach, priemerná pozícia okolo 8.
