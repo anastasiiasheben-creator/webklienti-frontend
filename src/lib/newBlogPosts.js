@@ -777,7 +777,7 @@ Vo WebKlienti odovzdávame web až po kontrole kľúčových bodov. Ak chcete ma
     excerpt: 'Prípadová štúdia Montwell: z Instagramu na vlastný web za 5 dní. Slovenská a nemecká verzia, 822 zobrazení a 93 kliknutí v Google za 5 mesiacov bez reklamy.',
     date: '21. septembra 2026',
     iso: '2026-09-21',
-    modified: '2026-12-02',
+    modified: '2026-12-07',
     readTime: '8 min čítania',
     content: `Montwell s.r.o. nemal webstránku – zákazníkov oslovoval hlavne cez Instagram. Web montwell.sk sme spustili do 5 dní a od 27. júna do 28. novembra 2026 sa bez jediného eura za reklamu zobrazil v Google **822-krát** a priniesol **93 kliknutí**. Táto prípadová štúdia ukazuje, z čoho sme vychádzali, čo sme postavili, aké čísla web dosiahol a čo si z toho môže zobrať aj vaša firma.
 
@@ -785,7 +785,7 @@ Vo WebKlienti odovzdávame web až po kontrole kľúčových bodov. Ak chcete ma
 
 - **Klient:** Montwell s.r.o., Bratislava – montáž nábytku, preprava, ekologická likvidácia odpadu a zastrešenie projektu od A do Z po celom Slovensku aj v zahraničí
 - **Pred spoluprácou:** žiadny web, komunikácia hlavne cez Instagram
-- **Čo vzniklo:** web montwell.sk v slovenčine a nemčine, stránka objednávky, realizácie, tím, blog s 8 článkami
+- **Čo vzniklo:** web montwell.sk v slovenčine a nemčine, stránka objednávky, realizácie, tím a blog – 9 článkov, nové pribúdajú pravidelne
 - **Termín:** spustený do 5 dní, online od 27. júna 2026
 - **Výsledok za 5 mesiacov:** 822 zobrazení a 93 kliknutí z Google, priemerná pozícia okolo 8, bez Google Ads
 - **Web:** [montwell.sk](https://www.montwell.sk)
@@ -836,7 +836,9 @@ Ak vás zaujíma, ako dlho trvajú iné typy webov a čo projekt zrýchli, pozri
 
 **Rýchle statické stránky.** Web nestojí na ťažkom stavebnicovom systéme s desiatkami pluginov. Stránky sú ľahké, rýchlo sa načítajú na mobile aj na počítači a majú menej vecí, ktoré sa môžu pokaziť alebo potrebujú neustále aktualizácie.
 
-**Slovenská verzia – 7 stránok a blog:** domov, služby, o nás, náš tím, realizácie, objednávka a kontakt. K tomu blog s 8 článkami, napríklad o tom, čo preveriť pred výberom montážnej firmy alebo ako predísť poškodeniu nábytku počas montáže.
+**Slovenská verzia – 7 stránok a blog:** domov, služby, o nás, náš tím, realizácie, objednávka a kontakt. K tomu blog, do ktorého pravidelne pribúdajú nové články – od augusta do decembra 2026 ich vyšlo 9, napríklad o tom, čo preveriť pred výberom montážnej firmy, ako predísť poškodeniu nábytku počas montáže alebo ako zabezpečiť nábytok v domácnosti s deťmi.
+
+**Prečo blog:** každý článok odpovedá na otázku, ktorú ľudia hľadajú v Google. Web tak má stále viac stránok, cez ktoré ho môžu nájsť noví zákazníci z organického (neplateného) vyhľadávania – bez reklamy.
 
 **Nemecká verzia – 7 stránok:** úvod, Leistungen, Über uns, Unser Team, Anfrage, Referenzen a Kontakt. Každá stránka má vlastnú adresu, titulok a popis v nemčine, takže ju Google môže zobraziť nemecky hovoriacim ľuďom.
 
