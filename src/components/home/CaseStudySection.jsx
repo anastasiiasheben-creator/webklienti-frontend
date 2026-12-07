@@ -3,12 +3,24 @@ import montwellImgSm from '../../assets/montwell-preview-sm.webp';
 import { Link } from 'react-router-dom';
 import { C } from '../../lib/constants';
 
+import imajstriImg from '../../assets/imajstri-preview.webp';
+import imajstriImgSm from '../../assets/imajstri-preview-sm.webp';
+
+// iMajstri – overené fakty (records/CASE-IMAJSTRI): starý web na kúpenej šablóne, nový web spustený 6. 12. 2026,
+// PageSpeed 100/100 (mobil aj PC), stránka 2,0 MB → 0,77 MB (meranie za rovnakých podmienok 6. 12. 2026).
+const IMAJSTRI_BLOG = '/blog/spolupraca-s-imajstri-web-pre-nabytok-na-mieru';
+const IMAJSTRI = {
+  sk: { beforeTitle: 'Web na kúpenej šablóne', beforePoints: ['Pomalý na mobile', '16 pluginov a ťažký editor', 'Ukážkové recenzie zo šablóny'], afterTitle: 'Nový web: imajstri.sk', afterPoints: ['8 stránok služieb + 19 realizácií', 'Skutočné recenzie z Google', 'Google PageSpeed 100/100', 'Dopyt s fotkou priestoru'], result: '🎯 imajstri.sk spustený 6. 12. 2026 · stránka 2,5× ľahšia a výrazne rýchlejšia na mobile', linkText: 'Prečítať celý príbeh o spolupráci s iMajstri →' },
+  cz: { beforeTitle: 'Web na koupené šabloně', beforePoints: ['Pomalý na mobilu', '16 pluginů a těžký editor', 'Ukázkové recenze ze šablony'], afterTitle: 'Nový web: imajstri.sk', afterPoints: ['8 stránek služeb + 19 realizací', 'Skutečné recenze z Googlu', 'Google PageSpeed 100/100', 'Poptávka s fotkou prostoru'], result: '🎯 imajstri.sk spuštěn 6. 12. 2026 · stránka 2,5× lehčí a výrazně rychlejší na mobilu', linkText: '' },
+  en: { beforeTitle: 'Website on a bought theme', beforePoints: ['Slow on mobile', '16 plugins and a heavy builder', 'Demo reviews from the theme'], afterTitle: 'New website: imajstri.sk', afterPoints: ['8 service pages + 19 projects', 'Real Google reviews', 'Google PageSpeed 100/100', 'Inquiry with a room photo'], result: '🎯 imajstri.sk launched on 6 Dec 2026 · page 2.5× lighter and much faster on mobile', linkText: '' },
+};
+
 const GOOGLE_REVIEW_LINK = 'https://maps.app.goo.gl/tDf7dRkYB2eZ3j9d7';
 
 // Všetky jazyky sú teraz sémanticky 1:1 so slovenským originálom
 const translations = {
   en: {
-    label: 'Verified project',
+    label: 'Verified projects',
     viewBtn: 'View client\'s website →',
     beforeLabel: 'BEFORE',
     afterLabel: 'AFTER',
@@ -26,7 +38,7 @@ const translations = {
     caseStudyLinkText: 'Read the full story about our work with Montwell →'
   },
   cz: {
-    label: 'Ověřený projekt', 
+    label: 'Ověřené projekty',
     viewBtn: 'Zobrazit web klienta →',
     beforeLabel: 'PŘED',
     afterLabel: 'PO',
@@ -44,7 +56,7 @@ const translations = {
     caseStudyLinkText: 'Přečíst celý příběh o spolupráci s Montwell →'
   },
   sk: {
-    label: 'Overený projekt',
+    label: 'Overené projekty',
     viewBtn: 'Pozrieť web klienta →',
     beforeLabel: 'PRED',
     afterLabel: 'PO',
@@ -63,8 +75,81 @@ const translations = {
   }
 };
 
+function CaseCard({ c, localT, lang }) {
+  return (
+    <div className="card case-card" style={{ padding: 32, marginBottom: 24 }}>
+      <div className="montwell-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 40, alignItems: 'stretch', marginBottom: 28 }}>
+        
+        <div style={{ borderRadius: 12, overflow: 'hidden', border: `1px solid ${C.border}`, display: 'flex' }}>
+          <a href={c.url} target="_blank" rel="noopener noreferrer" style={{ display: 'block', width: '100%' }}>
+            <img src={c.img} srcSet={`${c.imgSm} 960w, ${c.img} 1200w`} sizes="(max-width: 640px) 480px, 600px" alt={c.name + ' – webstránka'} width="600" height="324" style={{ width: '100%', height: '100%', display: 'block', objectFit: 'cover', objectPosition: 'left center' }} loading="lazy" />
+          </a>
+        </div>
+
+        <div style={{ display: 'flex', flexDirection: 'column' }}>              
+          <p style={{ fontSize: 14, color: C.textSub, marginBottom: 12 }}>
+            {localT.subImageText}
+          </p>
+          <h3 style={{ fontSize: 24, fontWeight: 700, marginBottom: 20 }}>{c.name}</h3>
+
+          <div className="ba-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, flexGrow: 1, alignItems: 'stretch' }}>
+            {/* PRED */}
+            <div style={{ background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: 12, padding: '20px 18px', display: 'flex', flexDirection: 'column' }}>
+              <div style={{ display: 'inline-block', background: '#E2E8F0', color: '#475569', padding: '2px 10px', borderRadius: 100, fontSize: 11, fontWeight: 700, letterSpacing: 1, marginBottom: 14, alignSelf: 'flex-start' }}>
+                {localT.beforeLabel}
+              </div>
+              <p style={{ fontSize: 14, fontWeight: 700, color: C.text, marginBottom: 16 }}>{c.beforeTitle}</p>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 10, flexGrow: 1, justifyContent: 'center' }}>
+                {c.beforePoints.map((pt, index) => (
+                  <div key={index} style={{ fontSize: 13, color: C.textSub, display: 'flex', gap: 8, alignItems: 'center' }}>
+                    <span style={{ color: '#B91C1C', fontWeight: 700, flexShrink: 0 }}>✕</span> {pt}
+                  </div>
+                ))}
+              </div>
+            </div>
+
+            {/* PO */}
+            <div style={{ background: '#FFFBEB', border: '1.5px solid #FCD34D', borderRadius: 12, padding: '20px 18px', display: 'flex', flexDirection: 'column' }}>
+              <div style={{ display: 'inline-block', background: '#FEF3C7', color: '#92400E', padding: '2px 10px', borderRadius: 100, fontSize: 11, fontWeight: 700, letterSpacing: 1, marginBottom: 14, alignSelf: 'flex-start' }}>
+                {localT.afterLabel}
+              </div>
+              <p style={{ fontSize: 14, fontWeight: 700, marginBottom: 16 }}>
+                <a href={c.url} target="_blank" rel="noopener noreferrer" style={{ color: '#B45309', textDecoration: 'none' }}>
+                  {c.afterTitle} ↗
+                </a>
+              </p>
+              <div style={{ display: 'flex', flexDirection: 'column', gap: 10, flexGrow: 1, justifyContent: 'center' }}>
+                {c.afterPoints.map((pt, index) => (
+                  <div key={index} style={{ fontSize: 13, color: '#166534', display: 'flex', gap: 8, alignItems: 'center' }}>
+                    <span style={{ color: '#B45309', fontWeight: 700, flexShrink: 0 }}>✓</span> {pt}
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      {/* Result bar */}
+      <div style={{ background: 'rgba(251,191,36,0.10)', border: '1px solid rgba(180,83,9,0.25)', borderRadius: 12, padding: '14px 20px' }}>
+        <span style={{ fontSize: 14, fontWeight: 700, color: '#B45309' }}>{c.result}</span>
+      </div>
+      {lang === 'sk' && c.blog && (
+        <Link to={c.blog} style={{ display: 'inline-block', marginTop: 16, color: '#B45309', fontWeight: 700, textDecoration: 'none' }}>
+          {c.linkText}
+        </Link>
+      )}
+    </div>
+  );
+}
+
 export default function CaseStudySection({ t, lang }) {
   const localT = translations[lang] || translations.sk;
+  const cases = [
+    { name: 'Montwell', url: 'https://montwell.sk', img: montwellImg, imgSm: montwellImgSm, beforeTitle: localT.beforeTitle, beforePoints: localT.beforePoints, afterTitle: localT.afterTitle, afterPoints: localT.afterPoints, result: localT.result, blog: '/blog/spolupraca-s-montwell-webstranka', linkText: localT.caseStudyLinkText },
+    { name: 'iMajstri', url: 'https://www.imajstri.sk', img: imajstriImg, imgSm: imajstriImgSm, ...(IMAJSTRI[lang] || IMAJSTRI.sk), blog: IMAJSTRI_BLOG },
+  ];
 
   return (
     <div id="reviews" style={{ background: C.bg, padding: '96px 40px', borderBottom: `1px solid ${C.border}` }}>
@@ -76,71 +161,7 @@ export default function CaseStudySection({ t, lang }) {
           {t.caseStudyTitle || localT.label}
         </h2>
 
-        {/* ── MONTWELL PRED / PO ── */}
-        <div className="card case-card" style={{ padding: 32, marginBottom: 24 }}>
-          <div className="montwell-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 40, alignItems: 'stretch', marginBottom: 28 }}>
-            
-            <div style={{ borderRadius: 12, overflow: 'hidden', border: `1px solid ${C.border}`, display: 'flex' }}>
-              <a href="https://montwell.sk" target="_blank" rel="noopener noreferrer" style={{ display: 'block', width: '100%' }}>
-                <img src={montwellImg} srcSet={`${montwellImgSm} 960w, ${montwellImg} 1200w`} sizes="(max-width: 640px) 480px, 600px" alt="Montwell webstránka" width="600" height="324" style={{ width: '100%', height: '100%', display: 'block', objectFit: 'cover', objectPosition: 'left center' }} loading="lazy" />
-              </a>
-            </div>
-
-            <div style={{ display: 'flex', flexDirection: 'column' }}>              
-              <p style={{ fontSize: 14, color: C.textSub, marginBottom: 12 }}>
-                {localT.subImageText}
-              </p>
-              <h3 style={{ fontSize: 24, fontWeight: 700, marginBottom: 20 }}>Montwell</h3>
-
-              <div className="ba-grid" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 10, flexGrow: 1, alignItems: 'stretch' }}>
-                {/* PRED */}
-                <div style={{ background: '#F8FAFC', border: '1px solid #E2E8F0', borderRadius: 12, padding: '20px 18px', display: 'flex', flexDirection: 'column' }}>
-                  <div style={{ display: 'inline-block', background: '#E2E8F0', color: '#475569', padding: '2px 10px', borderRadius: 100, fontSize: 11, fontWeight: 700, letterSpacing: 1, marginBottom: 14, alignSelf: 'flex-start' }}>
-                    {localT.beforeLabel}
-                  </div>
-                  <p style={{ fontSize: 14, fontWeight: 700, color: C.text, marginBottom: 16 }}>{localT.beforeTitle}</p>
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: 10, flexGrow: 1, justifyContent: 'center' }}>
-                    {localT.beforePoints.map((pt, index) => (
-                      <div key={index} style={{ fontSize: 13, color: C.textSub, display: 'flex', gap: 8, alignItems: 'center' }}>
-                        <span style={{ color: '#B91C1C', fontWeight: 700, flexShrink: 0 }}>✕</span> {pt}
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                {/* PO */}
-                <div style={{ background: '#FFFBEB', border: '1.5px solid #FCD34D', borderRadius: 12, padding: '20px 18px', display: 'flex', flexDirection: 'column' }}>
-                  <div style={{ display: 'inline-block', background: '#FEF3C7', color: '#92400E', padding: '2px 10px', borderRadius: 100, fontSize: 11, fontWeight: 700, letterSpacing: 1, marginBottom: 14, alignSelf: 'flex-start' }}>
-                    {localT.afterLabel}
-                  </div>
-                  <p style={{ fontSize: 14, fontWeight: 700, marginBottom: 16 }}>
-                    <a href="https://montwell.sk" target="_blank" rel="noopener noreferrer" style={{ color: '#B45309', textDecoration: 'none' }}>
-                      {localT.afterTitle} ↗
-                    </a>
-                  </p>
-                  <div style={{ display: 'flex', flexDirection: 'column', gap: 10, flexGrow: 1, justifyContent: 'center' }}>
-                    {localT.afterPoints.map((pt, index) => (
-                      <div key={index} style={{ fontSize: 13, color: '#166534', display: 'flex', gap: 8, alignItems: 'center' }}>
-                        <span style={{ color: '#B45309', fontWeight: 700, flexShrink: 0 }}>✓</span> {pt}
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-
-            </div>
-          </div>
-
-          {/* Result bar */}
-          <div style={{ background: 'rgba(251,191,36,0.10)', border: '1px solid rgba(180,83,9,0.25)', borderRadius: 12, padding: '14px 20px' }}>
-            <span style={{ fontSize: 14, fontWeight: 700, color: '#B45309' }}>{localT.result}</span>
-          </div>
-          {lang === 'sk' && (
-            <Link to="/blog/spolupraca-s-montwell-webstranka" style={{ display: 'inline-block', marginTop: 16, color: '#B45309', fontWeight: 700, textDecoration: 'none' }}>
-              {localT.caseStudyLinkText}
-            </Link>
-          )}
-        </div>
+        {cases.map((c) => <CaseCard key={c.name} c={c} localT={localT} lang={lang} />)}
 
         {/* ── REVIEWS ── */}
         <p style={{ fontSize: 12, fontWeight: 600, color: C.textSub, letterSpacing: 2, textTransform: 'uppercase', marginBottom: 16, marginTop: 48 }}>

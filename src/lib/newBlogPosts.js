@@ -2786,4 +2786,132 @@ Správa webu nemusí byť drahá. Pri jednoduchom webe platíte hlavne doménu a
   
   **Zvažujete redizajn alebo nový web pre svoju firmu? Napíšte nám na [/kontakt](/kontakt) – spoločne posúdime, čo pre váš web dáva väčší zmysel. Všetky aktuálne balíky nájdete aj na [/cennik](/cennik).**`
   },
+  {
+    slug: 'spolupraca-s-imajstri-web-pre-nabytok-na-mieru',
+    title: 'iMajstri: nový web pre nábytok na mieru a PageSpeed 100/100',
+    metaTitle: 'iMajstri: web pre nábytok na mieru, PageSpeed 100/100',
+    excerpt: 'Prípadová štúdia iMajstri: pomalý šablónový web sme nahradili vlastnou témou WordPress, dosiahli 100/100 v PageSpeed a 8 stránok služieb. Spustené 6. 12. 2026.',
+    date: '7. decembra 2026',
+    iso: '2026-12-07',
+    readTime: '8 min čítania',
+    content: `Firma BK Creative s.r.o. robí kuchyne a nábytok na mieru pod značkou iMajstri a za sebou má približne 100 vlastných realizácií v Bratislave a okolí, plus viac ako 300 projektov pre iné firmy. Ich web — postavený na zakúpenej téme s page builderom a šestnástimi pluginmi — za tými realizáciami zaostával vo viacerých smeroch: mal štyri stránky, na mobile sa načítaval pomaly a recenzie na ňom pochádzali z demo šablóny s anglickými menami, nie od skutočných zákazníkov. Nový web [imajstri.sk](https://www.imajstri.sk) sme spustili 6. decembra 2026 a v teste Google PageSpeed Insights dosiahol skóre 100 zo 100 vo všetkých štyroch kategóriách, na mobile aj na počítači. Táto prípadová štúdia ukazuje, čo sme spravili, prečo sme to spravili tak a čo si z toho môže vziať každá firma s podobným webom.
+
+## iMajstri v skratke
+
+- **Klient:** BK Creative s.r.o. pod značkou iMajstri — kuchyne a nábytok na mieru, vstavané skrine, kompletné interiéry; Bratislava a okolie
+- **Skúsenosti:** ~100 vlastných realizácií plus 300 a viac projektov z predchádzajúcej práce pre iné firmy
+- **Záruka:** 5 rokov na nábytok, doživotná záruka na kovanie Blum
+- **Pred spoluprácou:** zakúpená WordPress téma, page builder, 16 pluginov, 4 stránky, demo recenzie v šablóne
+- **Čo vzniklo:** vlastná WordPress téma, 8 stránok služieb, 19 realizácií, skutočné Google recenzie, dopytový formulár s GDPR
+- **Spustené:** 6. decembra 2026
+- **Web:** [imajstri.sk](https://www.imajstri.sk)
+
+## Cieľ projektu
+
+iMajstri má čo ukázať: približne 100 vlastných realizácií, 5-ročnú záruku na nábytok, doživotnú záruku na kovanie Blum a hodnotenie 5,0 v Google. Problém bol, že web toto všetko neukazoval — iba štyri stránky s desiatimi projektmi v portfóliu a bez jedinej overiteľnej recenzie.
+
+Cieľ bol jasný: postaviť web, ktorý zodpovedá rozsahu práce firmy. Zákazník, ktorý hľadá kuchyne na mieru alebo vstavané skrine v Bratislave, musí na jednom mieste nájsť prehľad všetkých služieb, galériu skutočných realizácií, podmienky záruky a jednoduchú cestu, ako sa opýtať na cenu. A web musí byť dostatočne rýchly a technicky správne nastavený na to, aby ho Google mohol zobraziť pri relevantnom hľadaní.
+
+## Situácia pred spoluprácou
+
+Pôvodný web stál na WordPresse so zakúpenou témou Xinterio, postavenou pomocou page buildera Elementor a doplnenou o Revolution Slider. Celkovo bolo nainštalovaných šestnásť pluginov vrátane WooCommerce, ktorý nikdy nebol v prevádzke. Výsledkom bola stránka s veľkým množstvom nainštalovaného kódu a s merateľnými dôsledkami: pri porovnávacom meraní nástrojom Lighthouse (6. 12. 2026) mala stránka výkon 40 zo 100 na mobile a 75 na počítači. Largest Contentful Paint — čas, kedy sa načíta hlavný obsah stránky — bol na mobile 7,9 sekundy. Stránka vážila 2,0 MB a prehliadač pri jej otvorení sťahoval 101 súborov.
+
+Obsahovo mal web štyri stránky a desať projektov v portfóliu. Na webe boli recenzie, ktoré na prvý pohľad vyzerali ako skutočné hodnotenia zákazníkov — ale boli to demo texty z kúpenej šablóny s anglickými menami. Reálne recenzie zákazníkov neboli na webe nikde.
+
+## Požiadavky
+
+Zo stavu webu a rozsahu firmy sme odvodili, čo nový web musí zvládnuť:
+
+- **Pokryť celý rozsah služieb** — kuchyne, skrine, obývačky, detské izby, kúpeľne, chodby, kompletné interiéry a komerčné priestory majú mať každý vlastnú stránku so samostatnou adresou a titulkom, nie jeden spoločný text.
+- **Ukázať skutočné realizácie** — nie 10, ale 19 projektov so samostatnými galériami a kategóriami.
+- **Postaviť dôveru na skutočných recenziách** — Google recenzie priamo na webe, každá odkazuje na originál v Google.
+- **Sprístupniť záručné podmienky** — vlastná stránka s podmienkami záruky na nábytok a kovanie Blum.
+- **Mať funkčný dopytový formulár** — s možnosťou priložiť fotku miestnosti, automatickým potvrdením zákazníkovi a ochranou pred spamom.
+- **Zvládnuť migráciu bez straty pozícií** — 25 adries z Google musí presmerovať na nové stránky.
+
+## Priebeh realizácie
+
+Návrh dizajnu sme predložili 23. októbra 2026. Samotná tvorba vlastnej WordPress témy prebiehala od 6. do 19. novembra 2026. Po predložení hotovej stránky klient poslal pripomienky k obsahu: aktualizácia počtov realizácií, doplnenie záručnej stránky, zapojenie Google recenzií a nové logo. Na základe toho sme zapracovali ďalšie úpravy a 6. decembra 2026 prebehlo spustenie.
+
+Pred prepnutím domény sme urobili úplnú zálohu starého webu — súbory aj databázu. Potom sme nastavili 25 presmerovaní 301 zo starých adries, ktoré Google indexoval (napríklad /nasa-praca/ alebo /portfolio/...), na zodpovedajúce nové stránky. Po spustení sme web prepojili s Google Search Console, odoslali sitemap a požiadali o indexovanie.
+
+Ak vás zaujíma, čo reálne ovplyvňuje dĺžku projektu, prečítajte si článok [Koľko trvá vytvorenie webstránky](/blog/kolko-trva-vytvorenie-webstranky).
+
+## Použité riešenia
+
+**Vlastná WordPress téma bez page buildera.** Namiesto zakúpenej témy s desiatkami vrstiev sme napísali tému priamo pre potreby iMajstri. Žiadny page builder, žiadne nepotrebné pluginy — iba kód, ktorý web skutočne využíva. To sa priamo odrazilo na rýchlosti a udržiavateľnosti.
+
+**Osem stránok služieb.** Každá kategória nábytku má vlastnú stránku: kuchyne, vstavané skrine, obývačky a TV steny, detské izby a spálne, kúpeľňový nábytok, chodby a predsiene, kompletné interiéry a komerčné interiéry. Prehľadová stránka Služby ich zastrešuje. Každá stránka má vlastnú URL adresu, titulok a popis — základ pre to, aby ju Google mohol zobraziť pri relevantnom hľadaní.
+
+**Realizácie s galériami a kategóriami.** Devätnásť projektov s fotogalériami, pomenovaných a zaradených do kategórií. Zákazník si môže pozrieť napríklad len kuchyne alebo len skrine.
+
+**Skutočné Google recenzie.** Recenzie z Google profilu firmy (7 recenzií, priemer 5,0) priamo na úvodnej stránke. Každá karta odkazuje priamo na originálnu recenziu v Google. Každý návštevník si ich tak môže overiť.
+
+**Dopytový formulár a GDPR.** Formulár umožňuje priložiť fotku miestnosti a zákazník dostane automatické potvrdenie s číslom dopytu. Ochrana pred spamom cez Cloudflare Turnstile — bez CAPTCHA obrázkov. Web má stránku ochrany osobných údajov aj stránku na vyžiadanie vymazania dát.
+
+**Záručná stránka.** Vlastné záručné podmienky iMajstri sú na samostatnej stránke — 5 rokov na nábytok, doživotná záruka na kovanie Blum.
+
+**Blog a logo pre tlač.** Blog je pripravený na pridávanie obsahu. K webu pribudla aj CMYK verzia loga v troch variantoch — farebné, biele a jednofarebné — pre tlačové materiály.
+
+## Výsledný web
+
+Hotový web nájdete na [imajstri.sk](https://www.imajstri.sk). Na úvodnej stránke návštevník hneď vidí, čo firma robí, v akom regióne pôsobí a aké má hodnotenia od zákazníkov. Z navigácie sa dostane na prehľad služieb, konkrétnu kategóriu nábytku, do realizácií alebo priamo na dopytový formulár. Ukážku projektu nájdete aj v našom [portfóliu](/portfolio).
+
+Ak rozmýšľate, kedy má zmysel vymeniť existujúci web za nový namiesto jeho úpravy, prečítajte si [Redizajn webu: kedy je správny čas](/blog/redizajn-webu-kedy-je-spravny-cas).
+
+## Výsledky
+
+Web imajstri.sk bol spustený 6. decembra 2026. Čísla z Google Search Console, počet dopytov a návštevnosť z Google doplníme po 1–3 mesiacoch prevádzky — skôr by boli zavádzajúce.
+
+Čo sme zmerali v deň spustenia, sú technické parametre. Staré a nové hodnoty sme merali pod rovnakými podmienkami: nástroj Lighthouse, rovnaký počítač, rovnaký deň (6. 12. 2026). Toto sú výsledky porovnávacieho merania — nie čísla z Google PageSpeed Insights.
+
+| Ukazovateľ | Starý web | Nový web |
+|---|---|---|
+| Výkon na mobile (Lighthouse) | 40 | 87 |
+| Výkon na počítači (Lighthouse) | 75 | 99 |
+| Načítanie hlavného obsahu na mobile (LCP) | 7,9 s | 4,0 s |
+| Váha stránky | 2,0 MB | 0,77 MB |
+| Počet stiahnutých súborov | 101 | 18 |
+| Prístupnosť (Lighthouse) | 92 | 100 |
+
+**Google PageSpeed Insights** (oficiálny test od Google): nový web dosiahol **100 zo 100 vo všetkých štyroch kategóriách** — výkon, prístupnosť, osvedčené postupy a SEO — a to na mobile aj na počítači.
+
+Pre porovnanie s projektom, kde web vznikal od nuly, pozrite si prípadovú štúdiu [Montwell: web za 5 dní a 822 zobrazení v Google](/blog/spolupraca-s-montwell-webstranka).
+
+## Čo z toho plynie pre vašu firmu
+
+**1. Zakúpená téma je štartovací bod, nie riešenie na roky.** Mnoho firiem začína s WordPress témou z trhu — a to je v poriadku. S rastom firmy však téma zaostáva: pribúdajú pluginy, stránka spomaľuje a štruktúra sa ťažko mení. Keď firma dorástla, web by mal dorásť s ňou.
+
+**2. Demo recenzie sú horšie ako žiadne recenzie.** Ak zákazník zistí, že hodnotenia pochádzajú zo šablóny, stratí dôveru k celému webu. Skutočné Google recenzie — aj keď ich je len sedem — sú overiteľné a presvedčia viac ako desiatky vymyslených hviezdičiek.
+
+**3. Každá služba si zaslúži vlastnú stránku.** Zákazník, ktorý hľadá "kuchyne na mieru Bratislava", chce vidieť stránku o kuchyniach — nie všeobecný text o "nábytku na mieru". Vlastná URL a vlastný popis pre každú kategóriu dáva Googlu aj zákazníkovi jasný signál.
+
+**4. Migrácia sa oplatí urobiť poriadne.** Ak staré adresy z Google nikam nepresmerujete, môžete prísť o pozície, ktoré si web roky budoval. Dvadsaťpäť presmerovaní 301 chráni históriu webu a zabezpečuje, že zákazník, ktorý klikol na starý odkaz, sa dostane na správnu novú stránku.
+
+**5. Technická kvalita webu je dnes merateľná a porovnateľná.** Google PageSpeed Insights zadarmo zmeria akýkoľvek web. Ak má váš web na mobile skóre okolo 40, zákazníci naň čakajú dlhšie ako na web konkurencie — a rýchlosť patrí aj medzi signály, ktoré Google pri hodnotení stránok zohľadňuje. Prezrite si [cenník](/cennik) a zistite, aké možnosti máte.
+
+## FAQ
+
+### Prečo sme starý web neupravili, ale postavili nový?
+
+Pôvodný web bol postavený na zakúpenej téme s page builderom a šestnástimi pluginmi. Upravovanie takéhoto základu by riešilo symptómy, nie príčinu pomalosti a obmedzenosti štruktúry. Vlastná téma napísaná priamo pre potreby iMajstri dáva plnú kontrolu nad kódom, rýchlosťou aj dizajnom.
+
+### Čo znamená 100/100 v Google PageSpeed Insights?
+
+Je to výsledok z oficiálneho Googlovho nástroja PageSpeed Insights, ktorý testuje technickú kvalitu webu v štyroch oblastiach: výkon, prístupnosť, osvedčené postupy a SEO. Skóre 100 je maximum. Web imajstri.sk dosiahol 100 vo všetkých štyroch kategóriách — na mobile aj na počítači.
+
+### Prečo sú čísla v tabuľke iné ako 100/100?
+
+Tabuľka zachytáva porovnanie starého a nového webu merané rovnakou metódou — nástroj Lighthouse, ten istý počítač, ten istý deň. Ide o porovnateľné meranie stavu pred a po. Číslo 100/100 je výsledok samostatného oficiálneho Google testu.
+
+### Koľko trvalo vytvorenie webu iMajstri?
+
+Návrh bol predložený 23. októbra 2026, vlastná téma sa stavala od 6. do 19. novembra 2026 a po zapracovaní pripomienok bol web spustený 6. decembra 2026.
+
+### Kedy budú viditeľné výsledky v Google?
+
+Web je napojený na Google Search Console a sitemap bol odoslaný v deň spustenia. Prvé čísla z organického vyhľadávania doplníme po 1–3 mesiacoch prevádzky. Ako Google indexovanie a viditeľnosť fungujú, vysvetľujeme v článku [Ako získať zákazníkov z Google bez reklamy](/blog/ako-ziskat-zakaznikov-z-google-bez-reklamy).
+
+**Chcete web, ktorý zodpovedá rozsahu vašej firmy a nestratí sa v Google? [Napíšte nám](/kontakt) — návrh pripravíme do 24 hodín zdarma.**`
+  },
 ];

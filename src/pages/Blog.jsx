@@ -78,6 +78,7 @@ const POST_CATEGORY = {
   'spravca-webu-co-to-je-a-co-robi': 'ceny',
   'tvorba-webu-trnava': 'odvetvia',
   'spolupraca-s-montwell-webstranka': 'referencie',
+  'spolupraca-s-imajstri-web-pre-nabytok-na-mieru': 'referencie',
 };
 
 const categoryLabel = (slug) => CATEGORIES.find(c => c.id === POST_CATEGORY[slug])?.label;
