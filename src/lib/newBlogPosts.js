@@ -2802,7 +2802,7 @@ Správa webu nemusí byť drahá. Pri jednoduchom webe platíte hlavne doménu a
 - **Skúsenosti:** ~100 vlastných realizácií plus 300 a viac projektov z predchádzajúcej práce pre iné firmy
 - **Záruka:** 5 rokov na nábytok, doživotná záruka na kovanie Blum
 - **Pred spoluprácou:** zakúpená WordPress téma, page builder, 16 pluginov, 4 stránky, demo recenzie v šablóne
-- **Čo vzniklo:** vlastná WordPress téma, 8 stránok služieb, 19 realizácií, skutočné Google recenzie, dopytový formulár s GDPR
+- **Čo vzniklo:** vlastná WordPress téma, 8 stránok služieb, 19 realizácií, skutočné Google recenzie, dopytový formulár s GDPR, blog a vlastná administrácia na pridávanie realizácií
 - **Spustené:** 6. decembra 2026
 - **Web:** [imajstri.sk](https://www.imajstri.sk)
 
@@ -2814,7 +2814,7 @@ Cieľ bol jasný: postaviť web, ktorý zodpovedá rozsahu práce firmy. Zákazn
 
 ## Situácia pred spoluprácou
 
-Pôvodný web stál na WordPresse so zakúpenou témou Xinterio, postavenou pomocou page buildera Elementor a doplnenou o Revolution Slider. Celkovo bolo nainštalovaných šestnásť pluginov vrátane WooCommerce, ktorý nikdy nebol v prevádzke. Výsledkom bola stránka s veľkým množstvom nainštalovaného kódu a s merateľnými dôsledkami: pri porovnávacom meraní nástrojom Lighthouse (6. 12. 2026) mala stránka výkon 40 zo 100 na mobile a 75 na počítači. Largest Contentful Paint — čas, kedy sa načíta hlavný obsah stránky — bol na mobile 7,9 sekundy. Stránka vážila 2,0 MB a prehliadač pri jej otvorení sťahoval 101 súborov.
+Pôvodný web stál na WordPresse so zakúpenou témou Xinterio, postavenou pomocou page buildera Elementor a doplnenou o Revolution Slider. Celkovo bolo nainštalovaných šestnásť pluginov vrátane WooCommerce, ktorý nikdy nebol v prevádzke. Výsledkom bola stránka s veľkým množstvom nainštalovaného kódu a s merateľnými dôsledkami: pri porovnávacom meraní nástrojom Lighthouse (6. 12. 2026) mala stránka výkon **40 zo 100 na mobile** a **75 na počítači**. Largest Contentful Paint — čas, kedy sa načíta hlavný obsah stránky — bol na mobile **7,9 sekundy**. Stránka vážila **2,0 MB** a prehliadač pri jej otvorení sťahoval **101 súborov**.
 
 Obsahovo mal web štyri stránky a desať projektov v portfóliu. Na webe boli recenzie, ktoré na prvý pohľad vyzerali ako skutočné hodnotenia zákazníkov — ale boli to demo texty z kúpenej šablóny s anglickými menami. Reálne recenzie zákazníkov neboli na webe nikde.
 
@@ -2843,7 +2843,7 @@ Ak vás zaujíma, čo reálne ovplyvňuje dĺžku projektu, prečítajte si čl�
 
 **Osem stránok služieb.** Každá kategória nábytku má vlastnú stránku: kuchyne, vstavané skrine, obývačky a TV steny, detské izby a spálne, kúpeľňový nábytok, chodby a predsiene, kompletné interiéry a komerčné interiéry. Prehľadová stránka Služby ich zastrešuje. Každá stránka má vlastnú URL adresu, titulok a popis — základ pre to, aby ju Google mohol zobraziť pri relevantnom hľadaní.
 
-**Realizácie s galériami a kategóriami.** Devätnásť projektov s fotogalériami, pomenovaných a zaradených do kategórií. Zákazník si môže pozrieť napríklad len kuchyne alebo len skrine.
+**Realizácie s galériami a kategóriami.** Devätnásť projektov s fotogalériami, pomenovaných a zaradených do kategórií. Zákazník si môže pozrieť napríklad len kuchyne alebo len skrine. Nové realizácie si firma pridáva sama v administrácii webu — názov, kategóriu a fotky do galérie, bez programátora.
 
 **Skutočné Google recenzie.** Recenzie z Google profilu firmy (7 recenzií, priemer 5,0) priamo na úvodnej stránke. Každá karta odkazuje priamo na originálnu recenziu v Google. Každý návštevník si ich tak môže overiť.
 
@@ -2863,7 +2863,9 @@ Ak rozmýšľate, kedy má zmysel vymeniť existujúci web za nový namiesto jeh
 
 Web imajstri.sk bol spustený 6. decembra 2026. Čísla z Google Search Console, počet dopytov a návštevnosť z Google doplníme po 1–3 mesiacoch prevádzky — skôr by boli zavádzajúce.
 
-Čo sme zmerali v deň spustenia, sú technické parametre. Staré a nové hodnoty sme merali pod rovnakými podmienkami: nástroj Lighthouse, rovnaký počítač, rovnaký deň (6. 12. 2026). Toto sú výsledky porovnávacieho merania — nie čísla z Google PageSpeed Insights.
+**Oficiálny test Google PageSpeed Insights:** nový web dosiahol **100 zo 100 vo všetkých štyroch kategóriách** — výkon, prístupnosť, osvedčené postupy a SEO — na mobile aj na počítači.
+
+**Porovnanie starého a nového webu.** Starý web už nebeží, preto sme ho ešte pred vypnutím porovnali s novým vo vlastnom teste: nástroj Lighthouse (ten istý, na ktorom stojí test od Google), rovnaký počítač, rovnaký deň (6. 12. 2026). Výsledky takéhoto testu závisia od výkonu počítača a vychádzajú nižšie ako na serveroch Google, preto má nový web v tabuľke 87, a nie 100. Dôležitý je rozdiel medzi starým a novým webom, lebo oba sme merali úplne rovnako:
 
 | Ukazovateľ | Starý web | Nový web |
 |---|---|---|
@@ -2873,8 +2875,6 @@ Web imajstri.sk bol spustený 6. decembra 2026. Čísla z Google Search Console,
 | Váha stránky | 2,0 MB | 0,77 MB |
 | Počet stiahnutých súborov | 101 | 18 |
 | Prístupnosť (Lighthouse) | 92 | 100 |
-
-**Google PageSpeed Insights** (oficiálny test od Google): nový web dosiahol **100 zo 100 vo všetkých štyroch kategóriách** — výkon, prístupnosť, osvedčené postupy a SEO — a to na mobile aj na počítači.
 
 Pre porovnanie s projektom, kde web vznikal od nuly, pozrite si prípadovú štúdiu [Montwell: web za 5 dní a 822 zobrazení v Google](/blog/spolupraca-s-montwell-webstranka).
 
@@ -2888,7 +2888,7 @@ Pre porovnanie s projektom, kde web vznikal od nuly, pozrite si prípadovú št�
 
 **4. Migrácia sa oplatí urobiť poriadne.** Ak staré adresy z Google nikam nepresmerujete, môžete prísť o pozície, ktoré si web roky budoval. Dvadsaťpäť presmerovaní 301 chráni históriu webu a zabezpečuje, že zákazník, ktorý klikol na starý odkaz, sa dostane na správnu novú stránku.
 
-**5. Technická kvalita webu je dnes merateľná a porovnateľná.** Google PageSpeed Insights zadarmo zmeria akýkoľvek web. Ak má váš web na mobile skóre okolo 40, zákazníci naň čakajú dlhšie ako na web konkurencie — a rýchlosť patrí aj medzi signály, ktoré Google pri hodnotení stránok zohľadňuje. Prezrite si [cenník](/cennik) a zistite, aké možnosti máte.
+**5. Technická kvalita webu je dnes merateľná a porovnateľná.** Google PageSpeed Insights zadarmo zmeria akýkoľvek web. Ak má váš web na mobile **skóre okolo 40**, zákazníci naň **čakajú dlhšie ako na web konkurencie** — a **rýchlosť patrí aj medzi signály, ktoré Google pri hodnotení stránok zohľadňuje**. Prezrite si [cenník](/cennik) a zistite, aké možnosti máte.
 
 ## FAQ
 
@@ -2902,7 +2902,7 @@ Je to výsledok z oficiálneho Googlovho nástroja PageSpeed Insights, ktorý te
 
 ### Prečo sú čísla v tabuľke iné ako 100/100?
 
-Tabuľka zachytáva porovnanie starého a nového webu merané rovnakou metódou — nástroj Lighthouse, ten istý počítač, ten istý deň. Ide o porovnateľné meranie stavu pred a po. Číslo 100/100 je výsledok samostatného oficiálneho Google testu.
+Ide o dva rôzne testy. 100/100 je oficiálny test Google PageSpeed Insights nového webu. Tabuľka je naše vlastné porovnanie starého a nového webu na jednom počítači v ten istý deň — takéto meranie vychádza nižšie, ale ukazuje férový rozdiel, lebo oba weby sme merali rovnako. Starý web už nebeží, takže v Google ho dnes porovnať nemožno.
 
 ### Koľko trvalo vytvorenie webu iMajstri?
 
