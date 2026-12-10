@@ -588,98 +588,174 @@ Vo WebKlienti navrhujeme štruktúru tak, aby bola jednoduchá pre návštevník
   },
   {
     slug: 'ako-napisat-texty-na-web-ktore-predavaju',
-    title: 'Ako napísať texty na web, ktoré predávajú',
-    metaTitle: 'Ako napísať texty na web, ktoré predávajú',
-    excerpt: 'Praktický návod na texty pre web, ktoré hovoria jazykom zákazníka. Naučte sa písať titulky, služby, dôkazy a výzvy k akcii bez prázdnych fráz.',
+    title: 'Texty na web, ktoré predávajú: praktický sprievodca',
+    metaTitle: 'Texty na web, ktoré predávajú: ako ich písať',
+    excerpt: 'Ako písať texty na web pre malú firmu: štruktúra úvodnej stránky, stránky služby, tón, dĺžka textu a checklist. Praktický sprievodca bez prázdnych fráz.',
     date: '14. septembra 2026',
     iso: '2026-09-14',
+    modified: '2026-12-10',
     readTime: '10 min čítania',
-    content: `Text na webe nepredáva preto, že znie profesionálne. Predáva vtedy, keď návštevník pochopí svoj problém, uvidí riešenie a získa dôvod urobiť ďalší krok.
-
-Najčastejšia chyba je písať o firme z pohľadu firmy. „Sme dynamická spoločnosť s individuálnym prístupom“ môže byť pravda, ale zákazník stále nevie, čo pre neho urobíte.
+    content: `Text na webe nepredáva preto, že znie profesionálne. Predáva vtedy, keď návštevník pochopí svoj problém, uvidí riešenie a dostane jasný dôvod urobiť ďalší krok. Ak vám web prináša menej dopytov, než čakáte, problém je často v texte — nielen v dizajne.
 
 ## Začnite zákazníkom, nie firmou
 
-Pred písaním si odpovedzte: Kto číta tento text? Čo práve rieši? Čoho sa obáva? Aký výsledok chce? Čo potrebuje vedieť pred kontaktom?
+Najčastejšia chyba je písať o firme z pohľadu firmy. „Sme dynamická spoločnosť s individuálnym prístupom" môže byť pravda, ale zákazník stále nevie, čo konkrétne pre neho urobíte.
 
-Účtovník môže písať pre živnostníka, ktorý nechce zabudnúť na termín a bojí sa chýb. Webtvorca môže písať pre majiteľa malej firmy, ktorý potrebuje viac dopytov, ale nemá čas riešiť technické detaily.
+Pred každou stránkou si odpovedzte na päť otázok: Kto tento text číta? Čo práve rieši? Čoho sa obáva? Aký výsledok chce? Čo potrebuje vedieť pred tým, než vás kontaktuje?
 
-Jeden text nemôže rovnako dobre hovoriť ku každému. Čím presnejšie určíte publikum, tým konkrétnejšie môžete písať.
+Čím presnejšie určíte, pre koho píšete, tým konkrétnejšie môžete formulovať ponuku. Jeden text nemôže rovnako dobre hovoriť ku každému.
 
-## Ako vytvoriť hlavný nadpis
+## Ako písať texty na web pre malú firmu
 
-Dobrý nadpis povie, čo ponúkate a pre koho. Namiesto „Digitálne riešenia pre budúcnosť“ skúste „Firemný web, ktorý vysvetlí vašu ponuku a prinesie viac dopytov“.
+Malá firma nemá oddelenie marketingu. Texty väčšinou píše sám majiteľ — a práve to môže byť výhoda, pretože nikto nepozná zákazníka lepšie. Problém je, že majiteľ vie príliš veľa, a preto vynecháva informácie, ktoré zákazník ešte nemá.
 
-Pod nadpisom doplňte krátke vysvetlenie a jednu výzvu k akcii. Návštevník nemá hádať, či je stránka pre neho.
+Postup krok za krokom:
 
-## Píšte o výsledku, nie iba o funkcii
+1. **Vypíšte, komu slúžite.** Nie „každému". Konkrétne: živnostník, malá stavebná firma, kaderníčka v meste s 10 000 obyvateľmi.
+2. **Vypíšte tri najčastejšie otázky zákazníkov.** Tie sú základ vašich textov — odpovedzte na ne priamo na webe.
+3. **Napíšte, čo zákazník dostane, nie iba čo robíte.** Rozdiel: „robíme elektroinštalácie" vs. „zákazník dostane funkčnú elektroinštaláciu s odovzdávacím protokolom do 48 hodín".
+4. **Doplňte dôkazy.** Fotografie realizácií, konkrétne čísla alebo referencie od zákazníkov.
+5. **Pridajte jednu výzvu k akcii.** Čo má zákazník urobiť: zavolať, vypísať formulár, napísať správu.
 
-Funkcia je to, čo služba obsahuje. Prínos je to, čo zákazník získa. „Responzívny dizajn“ je funkcia. „Vaši zákazníci vás pohodlne nájdu aj z telefónu“ je prínos.
+Ak neviete, kde začať, prečítajte si [ako pripraviť podklady na tvorbu webu](/blog/ako-pripravit-podklady-na-tvorbu-webu) — platí to rovnako pre texty.
 
-Pri každej vlastnosti doplňte odpoveď na otázku „Prečo na tom záleží?“ Tak vzniká text, ktorý má pre čitateľa význam.
+## Štruktúra textu úvodnej stránky
+
+Úvodná stránka má jednu úlohu: presvedčiť správneho návštevníka, že je na správnom mieste. Každá sekcia má konkrétnu funkciu.
+
+### Hlavný nadpis (H1)
+
+Povie, čo robíte a pre koho. Namiesto „Digitálne riešenia pre budúcnosť" napíšte „Firemný web pre malú firmu, ktorý vysvetlí vašu ponuku a prinesie viac dopytov". Konkrétny nadpis funguje lepšie ako poetický.
+
+### Podnadpis a úvodný text
+
+Doplňte jednu až dve vety, ktoré rozvedú nadpis. Vysvetlite hlavný prínos a pridajte výzvu k akcii — tlačidlo alebo odkaz na kontakt.
+
+### Sekcia „Ako pomáhame"
+
+Tri až päť krátkych blokov s ikonou alebo nadpisom. Každý blok pomenúva jeden prínos, nie funkciu. „Rýchle načítanie" je funkcia. „Zákazník počká menej, neprejde ku konkurencii" je prínos.
+
+### Referencie alebo ukážky práce
+
+Konkrétne príklady sú presvedčivejšie ako všeobecné tvrdenia. Fotografia realizácie alebo citát zákazníka funguje lepšie než päť prázdnych hviezd bez kontextu.
+
+### Záverečná výzva k akcii
+
+Zopakujte výzvu k akcii na konci stránky. Návštevník, ktorý dočíta až sem, je vážny záujemca.
 
 ## Štruktúra stránky služby
 
+Stránka každej jednotlivej služby musí zodpovedať otázky, ktoré zákazník má ešte pred tým, než odošle dopyt. Funguje najlepšie v tomto poradí:
+
 ### Problém
-Pomenujte situáciu, v ktorej sa zákazník nachádza. Nepreháňajte a nestrašte. Stačí presne ukázať, že rozumiete jeho realite.
+
+Pomenujte situáciu zákazníka. Nie dramaticky — stačí ukázať, že rozumiete jeho realite. „Hľadáte elektrikára, ktorý príde načas a odovzdá prácu s protokolom?" je lepší začiatok než „Sme profesionáli v oblasti elektro."
 
 ### Riešenie
-Vysvetlite, čo dodáte, ako to funguje a čo zákazník dostane. Vyhnite sa technickému žargónu, ak ho klient nepotrebuje.
 
-### Proces
-Opíšte kroky spolupráce. Ľudia sa ľahšie rozhodnú, keď vedia, čo sa stane po odoslaní formulára.
+Vysvetlite, čo konkrétne dodáte, ako to funguje a čo zákazník dostane. Vyhnite sa technickému žargónu, ktorý klient nepotrebuje.
+
+### Proces spolupráce
+
+Opíšte kroky — napríklad: obhliadka, cenová ponuka, realizácia, odovzdanie. Ľudia sa ľahšie rozhodujú, keď vedia, čo sa stane po odoslaní formulára.
 
 ### Dôkazy
-Použite referencie, fotografie, čísla, ukážky práce alebo skúsenosti. Tvrdenie bez dôkazu má menšiu váhu.
+
+Použite fotografie, referencie, čísla alebo ukážky hotových prác. Tvrdenie bez dôkazu má menšiu váhu. Ak máte certifikát, ocenenie alebo dlhú históriu, uveďte ho tu.
 
 ### Výzva k akcii
-Povedzte, čo má návštevník urobiť: zavolať, poslať dopyt, rezervovať konzultáciu alebo si pozrieť ukážky.
+
+Povedzte, čo má zákazník urobiť: zavolať, poslať dopyt, rezervovať konzultáciu. Jedna jasná výzva je lepšia ako tri rôzne možnosti bez priority.
+
+## Ako dlhý má byť text na webe
+
+Kratší text neznamená lepší text — a dlhší text neznamená viac informácií. Dĺžka má zodpovedať tomu, koľko informácií zákazník potrebuje pred rozhodnutím.
+
+Orientačné odporúčania:
+
+- **Úvodná stránka:** 300–600 slov v hlavných sekciách. Viac je v poriadku, ak každá sekcia plní konkrétnu funkciu.
+- **Stránka služby:** 400–800 slov. Komplexná alebo drahá služba si zaslúži viac priestoru — zákazník potrebuje viac istoty.
+- **Blog článok:** 1 000–2 000 slov pri odbornej téme. Kratší text na silnú tému vyzerá nedotiahnutý.
+
+Ak si nie ste istí, či je text príliš dlhý: odstráňte každú vetu, ktorá neprináša novú informáciu ani nepomáha zákazníkovi rozhodnúť sa. Čo zostane, to je správna dĺžka.
+
+## Tón textu a mobilní čitatelia
+
+Veľká časť návštevníkov číta web na telefóne. To mení aj to, ako treba písať.
+
+Na mobile ľudia nečítajú, prehľadávajú. Zastavia sa pri nadpise alebo prvej vete odseku. Preto:
+
+- Píšte krátke odseky — maximálne tri až štyri vety.
+- Dôležité informácie dajte na začiatok odseku, nie na koniec.
+- Používajte zoznamy tam, kde by ste inak napísali dlhú vetu so šiestimi bodmi.
+- Vyhýbajte sa odborným skratkám bez vysvetlenia.
+
+Tón textu závisí od odvetvia a zákazníka. Kaderníctvo môže písať priateľsky a osobne. Advokátska kancelária potrebuje dôstojnejší tón. V oboch prípadoch platí: píšte ako človek, ktorý hovorí so zákazníkom tvárou v tvár — nie ako úradný dokument.
+
+Ak vaši zákazníci hovoria „oprava kotla", nepíšte všade iba „tepelno-technický servis". Prečítajte si ich e-maily a správy — ich slovník obsahuje lepšie kľúčové slová než váš interný názov služby.
+
+## Príklad pred a po — ilustratívny príklad
+
+Nasledujúci príklad je vymyslený a slúži len na ukážku rozdielu.
+
+Predstavte si elektrikára, ktorý má na webe túto vetu:
+
+**Pred:** „Ponúkame profesionálne elektrikárske služby s individuálnym prístupom pre súkromných aj firemných klientov."
+
+**Po:** „Robíme elektroinštalácie v rodinných domoch a bytoch v Bratislave. Prídem na obhliadku do 48 hodín, cenovú ponuku dostanete ešte ten deň."
+
+Druhá verzia povie, kto je zákazník, kde pôsobíte, čo zákazník dostane a do kedy. To isté odporúčame pri každej vete, ktorá začína slovami „ponúkame" alebo „poskytujeme".
+
+## Checklist: texty na web pred spustením
+
+Pred spustením webu skontrolujte každú stránku podľa tohto zoznamu:
+
+- Hlavný nadpis povie, čo robíte a pre koho.
+- Úvod každej stránky odpovedá na otázku zákazníka hneď v prvej vete.
+- Každá vlastnosť je doplnená prínosom — „prečo na tom záleží?"
+- Text neobsahuje prázdne frázy (kvalita, spoľahlivosť, individuálny prístup) bez konkrétneho príkladu.
+- Stránka služby má popis procesu — zákazník vie, čo sa stane po kontakte.
+- Každá stránka má jednu jasnú výzvu k akcii.
+- Text je čitateľný na mobile — krátke odseky, žiadne husté bloky.
+- Dôkazy sú konkrétne — fotografie, referencie, čísla.
+
+Podrobnejší kontrolný zoznam nájdete v článku [checklist pred spustením webstránky](/blog/checklist-pred-spustenim-webstranky).
 
 ## Konkrétnosť namiesto prázdnych fráz
 
-Slová ako kvalita, spoľahlivosť, komplexnosť a individuálny prístup nie sú zakázané, ale samy o sebe nič nedokazujú. Doplňte ich konkrétnym príkladom.
+Slová ako kvalita, spoľahlivosť, komplexnosť a individuálny prístup nie sú zakázané — ale samy o sebe nič nedokazujú. Doplňte ich vždy konkrétnym príkladom.
 
-„Spoľahlivý servis“ zmeňte na „Na dopyt odpovedáme do jedného pracovného dňa a termín vždy potvrdíme e-mailom.“ Takýto text sa dá overiť a zákazník vie, čo očakávať.
+„Spoľahlivý servis" zmeňte na „Na dopyt odpovedáme do jedného pracovného dňa a termín vždy potvrdíme e-mailom." Takýto text sa dá overiť a zákazník vie, čo môže očakávať.
 
-## Píšte tak, ako ľudia hovoria
+## SEO: kľúčové slovo prirodzene, nie všade
 
-Prečítajte si e-maily a správy od zákazníkov. Ich slovník často obsahuje lepšie kľúčové slová než interný marketingový názov služby. Ak ľudia hovoria „oprava kotla“, nepíšte všade iba „tepelno-technický servis“.
+Vyberte jednu hlavnú tému stránky a použite ju prirodzene v nadpise, prvom odseku a v jednom až dvoch podnadpisoch. Nestrkajte rovnaké kľúčové slovo do každej vety — Google to pozná a text stráca zmysel pre čitateľa.
 
-To neznamená písať nespisovne. Znamená to používať zrozumiteľné slová a vysvetliť odborný pojem, keď je potrebný.
-
-## Praktický príklad úpravy textu
-
-Slabý text: „Ponúkame profesionálnu tvorbu moderných webových stránok na mieru.“
-
-Konkrétnejší text: „Vytvoríme firemný web pre malú firmu, ktorý na mobile rýchlo vysvetlí vaše služby, ukáže referencie a umožní zákazníkovi poslať dopyt.“
-
-Druhá verzia nie je iba krajšia. Odpovedá, čo sa vytvorí, pre koho a s akým účelom.
-
-## SEO bez neprirodzeného opakovania
-
-Vyberte jednu hlavnú tému stránky a prirodzene ju použite v titulku, nadpise, úvode a relevantných podnadpisoch. Nepchajte rovnaké kľúčové slovo do každej vety.
-
-Prepojte text s ďalšími stránkami. Čitateľ, ktorý sa zaujíma o web, môže pokračovať na [Koľko trvá vytvorenie webstránky?](/blog/kolko-trva-vytvorenie-webstranky) alebo [Koľko stojí webstránka na Slovensku](/blog/kolko-stoji-webstranka-na-slovensku).
+Prepojte text s ďalšími relevantnými stránkami. Zákazník, ktorý číta o textoch na web, sa možno zaujíma aj o to, [koľko trvá vytvorenie webstránky](/blog/kolko-trva-vytvorenie-webstranky) alebo [koľko stojí webstránka na Slovensku](/blog/kolko-stoji-webstranka-na-slovensku).
 
 ## FAQ
 
-### Ako dlhý má byť text na úvodnej stránke?
-Taký dlhý, aby zodpovedal otázky potrebné na rozhodnutie. Dôležitejšia je jasnosť a štruktúra než presný počet slov.
+### Čo sú texty na web?
 
-### Môžem použiť text od konkurencie ako inšpiráciu?
-Môžete sledovať štruktúru a otázky, ale text musí byť váš a vychádzať z vašej skúsenosti. Kopírovanie poškodzuje dôveru aj SEO.
+Texty na web sú všetky písané obsahy na webovej stránke — nadpisy, popisy služieb, o firme, kontakt, blog. Ich úloha nie je len informovať, ale viesť zákazníka k rozhodnutiu: zavolať, napísať alebo objednať.
 
-### Má text písať majiteľ firmy?
-Majiteľ má najlepšie know-how. Copywriter ho môže premeniť na zrozumiteľný text. Najlepší výsledok vzniká spoluprácou.
+### Kto píše texty na web?
 
-### Koľko výziev k akcii má byť na stránke?
-Jedna hlavná výzva môže byť zopakovaná na logických miestach. Nemiešajte však päť rôznych cieľov bez priority.
+Texty môže písať sám majiteľ firmy, copywriter alebo kombinácia oboch. Majiteľ pozná najlepšie zákazníka a odvetvie — copywriter premení túto znalosť na zrozumiteľný a presvedčivý text. Ak chcete ušetriť, napíšte prvú verziu sami a nechajte ju skorigovať.
+
+### Koľko textu má mať stránka?
+
+Závisí od stránky. Úvodná stránka funguje aj s 300–600 slovami v hlavných sekciách, pokiaľ každá sekcia plní konkrétnu funkciu. Stránka služby si zaslúži 400–800 slov. Blog článok na odbornú tému by mal mať aspoň 1 000 slov, aby bol pre čitateľa a Google skutočne užitočný. Dôležitejšia ako počet slov je odpoveď na otázku: zodpovedá text všetko, čo zákazník potrebuje vedieť pred kontaktom?
+
+### Koľko stojí tvorba webu s textami?
+
+Prezentačný web vo WebKlienti stojí od 499 €. Texty si pripravíte sami alebo ich štruktúru spolu preberieme pri príprave návrhu. Konečná cena závisí od rozsahu projektu. Viac nájdete na [cenníku](/cennik).
 
 ## Záver
 
-Text, ktorý predáva, nevytvára tlak. Pomáha správnemu človeku pochopiť, že jeho problém poznáte a máte preň konkrétne riešenie. Píšte jednoducho, používajte dôkazy a veďte návštevníka k jasnému kroku.
+Text, ktorý predáva, nevytvára tlak. Pomáha správnemu človeku pochopiť, že jeho problém poznáte a máte preň konkrétne riešenie. Začnite zákazníkom, píšte konkrétne, doplňte dôkazy a veďte návštevníka k jasnému kroku.
 
-Vo WebKlienti vám pomôžeme nastaviť štruktúru aj obsah tak, aby web nebol iba vizitkou, ale pracoval pre vaše podnikanie.`
+**Vo WebKlienti vám pomôžeme nastaviť štruktúru aj obsah tak, aby web nebol iba vizitkou, ale pracoval pre vaše podnikanie. [Napíšte nám](/kontakt) a preberieme to spolu.**`
   },
   {
     slug: 'checklist-pred-spustenim-webstranky',
@@ -1343,7 +1419,7 @@ Web elektrikára má dve úlohy: rýchlo pomôcť človeku, ktorému niečo nefu
   {
     slug: 'ako-dostat-firmu-na-google-mapy',
     title: 'Ako dostať firmu na Google Mapy: návod na Google Business Profile',
-    metaTitle: 'Ako dostať firmu na Google Mapy | Návod krok za krokom',
+    metaTitle: 'Ako pridať firmu na Google Mapy – návod krok za krokom',
     excerpt: 'Ako pridať firmu na Google Mapy a založiť Google Business Profile? Návod krok za krokom: overenie, kategórie, fotky, recenzie a chyby, ktoré vás stoja zákazníkov.',
     date: '21. októbra 2026',
     iso: '2026-10-21',

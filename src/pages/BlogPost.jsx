@@ -368,8 +368,8 @@ Firmy, ktoré SEO zanedbajú, zostávajú neviditeľné. Firmy, ktoré doň inve
   },
   'google-search-console-a-google-analytics': {
     title: 'Google Search Console a Google Analytics: Prečo sú nevyhnutné pre moderný web',
-    metaTitle: 'Google Search Console a Google Analytics: Prečo ich potrebuje každý web',
-    excerpt: 'Zistite, prečo sú Google Search Console a Google Analytics nevyhnutné pre úspešný web. Naučte sa sledovať návštevnosť, SEO výsledky a správanie zákazníkov.',
+    metaTitle: 'Čo je Google Search Console a ako sa líši od Analytics',
+    excerpt: 'Čo je Google Search Console a čo Google Analytics? Jednoduché vysvetlenie, čo ktorý nástroj ukazuje, ako spolupracujú a čoho sa pri ich používaní vyvarovať.',
     date: '28. júna 2025',
     iso: '2025-06-28',
     readTime: '8 min čítania',
