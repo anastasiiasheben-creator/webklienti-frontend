@@ -648,3 +648,15 @@
 .pack-extra { font-size: 13px; color: var(--muted); margin: -4px 0 18px; line-height: 1.5; }
 .care-bonus { margin-top: 28px; max-width: 860px; padding: 16px 22px; border: 1px dashed rgba(251, 191, 36, 0.45); border-radius: 14px; color: var(--text-d); font-size: 15px; }
 #sprava-webu .pack-price { font-size: 36px; white-space: nowrap; }
+
+/* Mobil: úvodná sekcia podstránok (O nás, Portfólio, Cenník, Kontakt…) rovnako kompaktná ako Domov (2026-12-10) */
+@media (max-width: 560px) {
+  .page-header { padding: 48px 20px 40px !important; }
+  .page-header .hero-h1 { margin-bottom: 14px !important; }
+  .page-header .hero-sub { margin-bottom: 22px !important; }
+  .page-header .ph-ctas { flex-direction: column; gap: 10px !important; margin-bottom: 22px !important; }
+  .page-header .ph-ctas > * { width: 100%; justify-content: center; }
+  .page-header .trust-bullets { flex-direction: column; align-items: center; gap: 8px !important; }
+  .page-header + div { padding-top: 48px !important; }
+  .page-header + div > div > .section-label + h2, .page-header + div h2:first-of-type { margin-bottom: 20px; }
+}
