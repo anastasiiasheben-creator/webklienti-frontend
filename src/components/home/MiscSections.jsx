@@ -11,8 +11,8 @@ export function RiskSection({ t }) {
   }, []);
 
   return (
-    <div style={{ 
-      background: C.bg, 
+    <div className="risk-sec" style={{
+      background: C.bg,
       padding: '96px 40px',
       borderBottom: `1px solid ${C.border}`,
     }}>

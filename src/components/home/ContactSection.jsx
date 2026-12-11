@@ -3,7 +3,7 @@ import { C } from '../../lib/constants';
 
 export default function ContactSection({ t, lang, form, setForm, formStatus, setFormStatus, consentError, setConsentError, onSubmit }) {
   return (
-    <div id="contact" style={{ background: C.bg, padding: '96px 40px 140px' }}>
+    <div id="contact" className="contact-sec" style={{ background: C.bg, padding: '96px 40px 140px' }}>
       <div style={{ maxWidth: 600, margin: '0 auto' }}>
         <p className="section-label">{t.formLabel}</p>
         <h2 style={{ fontSize: 'clamp(26px, 3vw, 36px)', fontWeight: 700, letterSpacing: '-0.01em', marginBottom: 12 }}>{t.formTitle}</h2>
@@ -44,8 +44,29 @@ export default function ContactSection({ t, lang, form, setForm, formStatus, set
             </div>
             {/* Package picker — DESIGN-004 */}
             <div>
-              <p className="cf-picker-note">{t.intentNote}</p>
+              <label htmlFor="field-package" className="cf-picker-note">{t.intentNote}</label>
 
+              {/* Mobil: výber služby v rozbaľovacom zozname (2026-12-11) */}
+              <select
+                id="field-package" className="cf-picker-mobile"
+                value={form.package} onChange={e => setForm(p => ({ ...p, package: e.target.value }))}
+              >
+                <option value="">{lang === 'en' ? '— choose a service —' : '— vyberte službu —'}</option>
+                <optgroup label={t.pickerWebGroup}>
+                  {t.cards.map((card) => <option key={card.name} value={card.name + ' — ' + card.price}>{card.name} · {card.price}</option>)}
+                </optgroup>
+                <optgroup label={t.pickerEshopGroup}>
+                  {t.eshopCards.map((card) => <option key={card.name} value={card.name + ' — ' + card.price}>{card.name} · {card.price}</option>)}
+                </optgroup>
+                {t.careCards && (
+                  <optgroup label={t.careGroup}>
+                    {t.careCards.map((card) => <option key={card.name} value={card.name + ' — ' + card.price}>{card.name} · {card.price}</option>)}
+                  </optgroup>
+                )}
+                <option value={t.pickerAdviseValue}>{t.pickerAdviseLabel}</option>
+              </select>
+
+              <div className="cf-picker-desktop">
               <fieldset className="cf-group">
                 <legend className="cf-group-label">{t.pickerWebGroup}</legend>
                 <div className="cf-cards">
@@ -136,6 +157,7 @@ export default function ContactSection({ t, lang, form, setForm, formStatus, set
                   <span className="cf-card-name">{t.pickerAdviseLabel}</span>
                 </label>
               </fieldset>
+              </div>
             </div>
             {/* Message */}
             <div>
@@ -172,7 +194,7 @@ export default function ContactSection({ t, lang, form, setForm, formStatus, set
             </button>
 
             {/* Trust bullets presunuté pod odosielacie tlačidlo */}
-            <div className="trust-bullets" style={{ display: 'flex', gap: 24, justifyContent: 'center', flexWrap: 'wrap', marginTop: '12px' }}>
+            <div className="trust-bullets cf-trust" style={{ display: 'flex', gap: 24, justifyContent: 'center', flexWrap: 'wrap', marginTop: '12px' }}>
               {[
                 { en: 'First draft free', sk: 'Návrh zdarma', cz: 'Návrh zdarma' },
                 { en: 'Reply in 24h', sk: 'Odpovieme do 24h', cz: 'Odpovíme do 24h' },

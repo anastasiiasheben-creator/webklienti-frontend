@@ -660,3 +660,27 @@
   .page-header + div { padding-top: 48px !important; }
   .page-header + div > div > .section-label + h2, .page-header + div h2:first-of-type { margin-bottom: 20px; }
 }
+
+/* 2026-12-11: výber služby – mobil rozbaľovací zoznam, desktop karty */
+.cf-picker-mobile { display: none; }
+.cf-picker-note { display: block; }
+@media (max-width: 560px) {
+  .cf-picker-desktop { display: none; }
+  .cf-picker-mobile { display: block; width: 100%; padding: 12px 40px 12px 16px; border: 1.5px solid #E5E7EB; border-radius: 10px; font-size: 16px; color: #111827; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236B7280' stroke-width='2' fill='none'/%3E%3C/svg%3E") no-repeat right 16px center; -webkit-appearance: none; appearance: none; font-family: inherit; }
+  .cf-picker-note { font-size: 14px; font-weight: 600; color: #111827; margin-bottom: 8px; }
+  /* menej miesta pod formulárom */
+  .contact-sec { padding: 48px 20px 64px !important; }
+  .cf-trust { gap: 6px 16px !important; margin-top: 4px !important; }
+  /* Cenník: menšie medzery medzi časťami */
+  #pricing { padding-top: 48px !important; padding-bottom: 56px !important; }
+  #pricing .sec-sub { margin-bottom: 28px !important; }
+  #pricing .price-group-h { margin-bottom: 20px; }
+  #eshopy, #sprava-webu { margin-top: 40px !important; padding-top: 40px !important; }
+  #eshopy > .sec-sub, #sprava-webu > .sec-sub { margin: -12px 0 24px !important; }
+  #pricing .pack-grid { gap: 20px; }
+  #pricing .pack-grid .pack { padding-top: 32px; }
+  #pricing .care-bonus { margin-top: 20px; }
+  .risk-sec, #faq { padding: 48px 20px !important; }
+  /* Domov: čísla v úvodnej sekcii na stred */
+  .hero-proof { text-align: center; justify-items: center; }
+}
