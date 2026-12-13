@@ -10,7 +10,9 @@ function Pack({ card, t, onSelectPackage }) {
       <p className="pack-for">{card.forWhom}</p>
       <div className={`pack-price${/\d/.test(card.price) ? '' : ' pack-price-text'}`}>{card.price}</div>
       <ul>
-        {card.features.map((f) => <li key={f}>{f}</li>)}
+        {card.features.map((f) => f.startsWith('✕ ')
+          ? <li key={f} className="pack-no">{f.slice(2)}</li>
+          : f.startsWith('**') ? <li key={f} className="pack-strong">{f.slice(2)}</li> : <li key={f}>{f}</li>)}
       </ul>
       {card.extra && <p className="pack-extra">{card.extra}</p>}
       <button
@@ -63,6 +65,7 @@ export default function PricingSection({ t, onSelectPackage, home = false }) {
             <div className="pack-grid pack-grid--2">
               {t.careCards.map((card) => <Pack key={card.name} card={{ ...card, forWhom: card.lead, btn: t.careBtn }} t={t} onSelectPackage={onSelectPackage} />)}
             </div>
+            {t.careRate && <p className="care-rate">{t.careRate}</p>}
             <p className="care-bonus">🎁 {t.careBonus}</p>
           </section>
         )}

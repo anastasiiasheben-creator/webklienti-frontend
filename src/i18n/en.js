@@ -105,7 +105,8 @@ const en = {
   "eshopTeaserLink": "See online store prices →",
   "careGroup": "Website care",
   "careNote": "No commitment, cancel anytime.",
-  "careCards": [{"name":"Care Start","price":"from €25 / month","lead":"We take care of the technical side of your website.","features":["WordPress, plugin and theme updates","Weekly website backup","Uptime check","Reply within 2 working days"],"extra":"Text and photo changes: €35 / hour."},{"name":"Care Plus","price":"from €49 / month","badge":"Recommended","featured":true,"lead":"Everything in Start + room for changes.","features":["Small text and photo changes up to 1 hour per month","Reply within 1 working day","Monthly website traffic overview"],"extra":"Work over 1 hour: €35 / hour. Unused time does not roll over."}],
+  "careCards": [{"name":"Care Start","price":"from €25 / month","lead":"We take care of the technical side of your website.","features":["WordPress, plugin and theme updates","Weekly website backup","Uptime check","Reply within 2 working days","✕ Text and photo changes are not included"]},{"name":"Care Plus","price":"from €49 / month","badge":"Recommended","featured":true,"lead":"Everything in Start + room for changes.","features":["**Small text and photo changes included – up to 1 hour per month","Reply within 1 working day","Monthly website traffic overview"],"extra":"Unused time does not roll over."}],
+  "careRate": "Work beyond the package: €35 / hour.",
   "careBonus": "Order a new website and get the first month of Care Plus free.",
   "careBtn": "I am interested →",
   "eshopCards": [

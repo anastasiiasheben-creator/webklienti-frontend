@@ -684,3 +684,10 @@
   /* Domov: čísla v úvodnej sekcii na stred */
   .hero-proof { text-align: center; justify-items: center; }
 }
+
+/* DESIGN-014 (2026-12-13): Správa webu – čo je / nie je v cene */
+.pack li.pack-strong { font-weight: 700; color: #fff; }
+.pack li.pack-no { color: var(--muted); }
+.pack li.pack-no::before { content: '✕'; color: var(--muted); }
+.care-rate { margin: 24px auto 0; max-width: 860px; text-align: center; font-size: 14px; color: var(--muted); }
+#sprava-webu .care-bonus { margin-left: auto; margin-right: auto; text-align: center; }
