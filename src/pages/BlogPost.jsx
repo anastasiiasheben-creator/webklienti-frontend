@@ -591,7 +591,7 @@ Google Search Console a Google Analytics poskytujú informácie, ktoré pomáhaj
   },
   'kolko-stoji-webstranka-na-slovensku': {
     title: 'Koľko stojí webstránka? Cena webu na Slovensku 2026',
-    metaTitle: 'Cena webstránky 2026: tvorba webu podľa 38 cenníkov',
+    metaTitle: 'Cena webstránky 2026: Koľko stojí web na Slovensku?',
     excerpt: 'Koľko stojí tvorba web stránky na Slovensku? Porovnali sme 38 cenníkov: landing page medián 299 €, web-vizitka 520 €. Čo je v cene a na čo si dať pozor.',
     date: '30. mája 2026',
     iso: '2026-05-30',
